@@ -1,0 +1,4 @@
+Chromium 144.0.7559.96
+PASS Python/JS candidate scores, posterior, marginals: 96 steps, 10623 scalar comparisons, max absolute error 1.11e-15
+PASS 8 complete browser sessions: 4 simulated + 4 manual; compare, reset, export, feedback and budget checks
+PASS mobile viewport, no horizontal document overflow, no JS exceptions, zero HTTP requests
