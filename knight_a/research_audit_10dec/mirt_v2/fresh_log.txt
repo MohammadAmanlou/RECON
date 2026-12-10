@@ -1,0 +1,4 @@
+Completed fresh matched
+Completed fresh noisy
+Completed fresh mismatch
+Primary contrast {'mean': 0.07999999999999999, 'ci95': [0.06766458333333332, 0.09191666666666667], 'n_worlds': 20}
