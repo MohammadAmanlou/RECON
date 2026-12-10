@@ -14,7 +14,7 @@ def main():
     p.add_argument('--no-browser',action='store_true')
     a=p.parse_args();env=os.environ.copy();env['OPENBLAS_NUM_THREADS']='1'
     if a.verify:
-        subprocess.run([sys.executable,'session.py','verify','--previous'],cwd=AUDIT/'uncertainty_v3',env=env,check=True)
+        subprocess.run([sys.executable,'verify_portable.py'],cwd=AUDIT/'workbench',env=env,check=True)
         subprocess.run([sys.executable,'-m','unittest','-v','test_workbench'],cwd=AUDIT/'workbench',env=env,check=True)
     else:
         cmd=[sys.executable,str(AUDIT/'workbench'/'server.py'),'--port',str(a.port)]

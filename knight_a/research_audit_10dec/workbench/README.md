@@ -31,7 +31,7 @@ From the repository root:
 python run_knight.py --verify
 ```
 
-This runs V3 lineage checks, earlier integrated/original suites and the seven new real-engine acceptance tests. It includes a 14-mode complete simulation, 64 V3 direct API steps, manual no-oracle/replay checks, K=6/100 benchmark, review gate, evidence schema and HTTP origin/host checks. No fitting or held-out evaluation is rerun. Unit checks use illustrative seeds rather than selecting new test-set results. For optional real-browser checks:
+This runs V3 lineage checks, earlier integrated/original suites and the eight new acceptance tests. It includes a 14-mode complete simulation, 64 V3 direct API steps, manual no-oracle/replay checks, K=6/100 benchmark, review gate, evidence schema and HTTP origin/host checks. The portable verifier normalizes only OS-specific path keys from the two V3 computed manifests; all byte-level SHA-256 values are still checked unchanged. Git attributes preserve frozen KNIGHT-A bytes across platforms. No fitting or held-out evaluation is rerun. Unit checks use illustrative seeds rather than selecting new test-set results. For optional real-browser checks:
 
 ```powershell
 python -m pip install playwright

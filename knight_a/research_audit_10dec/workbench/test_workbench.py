@@ -8,6 +8,11 @@ from server import Research, MODELS, V3, make_server
 class WorkbenchTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):cls.r=Research()
+    def test_portable_manifest_keys(self):
+        from verify_portable import portable_keys
+        self.assertEqual(portable_keys({r'uncertainty_v3\refine.py':'digest'}),{'uncertainty_v3/refine.py':'digest'})
+        with self.assertRaises(ValueError):
+            portable_keys({r'a\b':'one','a/b':'two'})
     def test_all_models_and_shared_world(self):
         x=self.r.compare({'seed':17,'regime':'mismatch','budget':8})
         self.assertEqual(len(x['rows']),14)

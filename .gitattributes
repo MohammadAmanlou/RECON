@@ -1,0 +1,2 @@
+# Preserve frozen KNIGHT-A source and evidence bytes on every checkout.
+knight_a/** -text
