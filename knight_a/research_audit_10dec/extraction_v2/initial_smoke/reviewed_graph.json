@@ -1,0 +1,15 @@
+{
+  "skills": [
+    "diagonalization",
+    "eigenvectors",
+    "linear_independence",
+    "linear_transformation",
+    "matrix_equation",
+    "matrix_representation",
+    "matrix_transformation"
+  ],
+  "parents": {},
+  "evidence": {},
+  "policy": "explicitly approved directional evidence only; no automatic prerequisite validation",
+  "unreviewed_count": 3
+}

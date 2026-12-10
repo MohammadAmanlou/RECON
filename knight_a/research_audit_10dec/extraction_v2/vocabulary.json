@@ -1,0 +1,40 @@
+{
+  "linear_independence": [
+    "linear independence",
+    "linearly independent"
+  ],
+  "matrix_equation": [
+    "matrix equation",
+    "matrix equatiion"
+  ],
+  "linear_transformation": [
+    "linear transformation",
+    "linear transformations"
+  ],
+  "matrix_transformation": [
+    "matrix transformation",
+    "matrix transformations"
+  ],
+  "matrix_representation": [
+    "matrix of a linear transformation"
+  ],
+  "diagonalization": [
+    "diagonalizable",
+    "diagonalization"
+  ],
+  "eigenvectors": [
+    "eigenvector",
+    "eigenvectors"
+  ],
+  "eigenvalues": [
+    "eigenvalues",
+    "eigenvalue"
+  ],
+  "characteristic_polynomial": [
+    "characteristic polynomial",
+    "characterestic polynomial"
+  ],
+  "determinant": [
+    "determinant"
+  ]
+}

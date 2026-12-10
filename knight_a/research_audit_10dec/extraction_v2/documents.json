@@ -1,0 +1,27 @@
+[
+  {
+    "id": "gt-2.5-recipe",
+    "source": "https://textbooks.math.gatech.edu/ila/linear-independence.html",
+    "text": "Solving the matrix equatiion will either verify that the columns are linearly independent"
+  },
+  {
+    "id": "gt-3.3-objective",
+    "source": "https://textbooks.math.gatech.edu/ila/linear-transformations.html",
+    "text": "Understand the relationship between linear transformations and matrix transformations."
+  },
+  {
+    "id": "gt-5.4-theorem",
+    "source": "https://textbooks.math.gatech.edu/ila/diagonalization.html",
+    "text": "An matrix is diagonalizable if and only if has linearly independent eigenvectors."
+  },
+  {
+    "id": "gt-5.4-recipe",
+    "source": "https://textbooks.math.gatech.edu/ila/diagonalization.html",
+    "text": "Find the eigenvalues of using the characteristic polynomial."
+  },
+  {
+    "id": "gt-5.2-regression",
+    "source": "https://textbooks.math.gatech.edu/ila/characteristic-polynomial.html",
+    "text": "characterestic polynomial means computing the determinant"
+  }
+]

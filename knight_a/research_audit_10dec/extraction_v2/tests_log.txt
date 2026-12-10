@@ -1,0 +1,14 @@
+test_conservative (test_extract.Tests.test_conservative) ... ok
+test_cycle (test_extract.Tests.test_cycle) ... ok
+test_direction (test_extract.Tests.test_direction) ... ok
+test_engine_integration (test_extract.Tests.test_engine_integration) ... ok
+test_joint (test_extract.Tests.test_joint) ... ok
+test_no_implicit_union (test_extract.Tests.test_no_implicit_union) ... ok
+test_offsets (test_extract.Tests.test_offsets) ... ok
+test_review_gate (test_extract.Tests.test_review_gate) ... ok
+test_unknown (test_extract.Tests.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.004s
+
+OK

@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "uncertain": 1,
+    "association": 1,
+    "mathematical_condition": 1,
+    "functional_dependency": 2
+  },
+  "approved_edges": 0,
+  "hashes": {
+    "extract.py": "b8f0bfd1f658b4edf077ea59aca2f6a2d6f6194088e9776bf1ab9e6e57cd1351",
+    "test_extract.py": "401deccca365b84c20efaf6c077aee048e46f27bc48c83724bd7deeb7a569784",
+    "vocabulary.json": "e4a721f6f35fff5494e89a9da2ee93a6a0335e7751621691c2bf7293c109c910",
+    "documents.json": "fcebcb07fe29f912ab3e64ef0e102e39eddf81acb9ab161cadca52ff25cab92a",
+    "reviews_pending.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "PROTOCOL.md": "2e0cb12de68926cb7946b44ae3e247c050c21d7cb85af695efc202756bbf7c99"
+  }
+}

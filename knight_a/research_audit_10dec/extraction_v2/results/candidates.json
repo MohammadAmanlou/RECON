@@ -1,0 +1,152 @@
+[
+  {
+    "id": "1ef606da6921f42fba07",
+    "document": "gt-2.5-recipe",
+    "source": "https://textbooks.math.gatech.edu/ila/linear-independence.html",
+    "start": 0,
+    "end": 89,
+    "evidence": "Solving the matrix equatiion will either verify that the columns are linearly independent",
+    "mentions": [
+      {
+        "concept": "matrix_equation",
+        "start": 12,
+        "end": 28,
+        "text": "matrix equatiion"
+      },
+      {
+        "concept": "linear_independence",
+        "start": 69,
+        "end": 89,
+        "text": "linearly independent"
+      }
+    ],
+    "kind": "uncertain",
+    "cue": "will either verify",
+    "reason": "negation, modality, or disjunction in evidence",
+    "parents": [],
+    "child": null,
+    "review_required": true
+  },
+  {
+    "id": "5f15eb71ba0555481545",
+    "document": "gt-3.3-objective",
+    "source": "https://textbooks.math.gatech.edu/ila/linear-transformations.html",
+    "start": 0,
+    "end": 86,
+    "evidence": "Understand the relationship between linear transformations and matrix transformations.",
+    "mentions": [
+      {
+        "concept": "linear_transformation",
+        "start": 36,
+        "end": 58,
+        "text": "linear transformations"
+      },
+      {
+        "concept": "matrix_transformation",
+        "start": 63,
+        "end": 85,
+        "text": "matrix transformations"
+      }
+    ],
+    "kind": "association",
+    "cue": "relationship between",
+    "reason": "explicit textual cue; review required",
+    "parents": [],
+    "child": null,
+    "review_required": true
+  },
+  {
+    "id": "9a00a575dc107bea5bd0",
+    "document": "gt-5.4-theorem",
+    "source": "https://textbooks.math.gatech.edu/ila/diagonalization.html",
+    "start": 0,
+    "end": 81,
+    "evidence": "An matrix is diagonalizable if and only if has linearly independent eigenvectors.",
+    "mentions": [
+      {
+        "concept": "diagonalization",
+        "start": 13,
+        "end": 27,
+        "text": "diagonalizable"
+      },
+      {
+        "concept": "linear_independence",
+        "start": 47,
+        "end": 67,
+        "text": "linearly independent"
+      },
+      {
+        "concept": "eigenvectors",
+        "start": 68,
+        "end": 80,
+        "text": "eigenvectors"
+      }
+    ],
+    "kind": "mathematical_condition",
+    "cue": "if and only if",
+    "reason": "explicit textual cue; review required",
+    "parents": [],
+    "child": null,
+    "review_required": true
+  },
+  {
+    "id": "289e5265eb6ae3b9386d",
+    "document": "gt-5.4-recipe",
+    "source": "https://textbooks.math.gatech.edu/ila/diagonalization.html",
+    "start": 0,
+    "end": 60,
+    "evidence": "Find the eigenvalues of using the characteristic polynomial.",
+    "mentions": [
+      {
+        "concept": "eigenvalues",
+        "start": 9,
+        "end": 20,
+        "text": "eigenvalues"
+      },
+      {
+        "concept": "characteristic_polynomial",
+        "start": 34,
+        "end": 59,
+        "text": "characteristic polynomial"
+      }
+    ],
+    "kind": "functional_dependency",
+    "cue": "using",
+    "reason": "explicit textual cue; review required",
+    "parents": [
+      "characteristic_polynomial"
+    ],
+    "child": "eigenvalues",
+    "review_required": true
+  },
+  {
+    "id": "0d52157f1c4d2b6f03e3",
+    "document": "gt-5.2-regression",
+    "source": "https://textbooks.math.gatech.edu/ila/characteristic-polynomial.html",
+    "start": 0,
+    "end": 57,
+    "evidence": "characterestic polynomial means computing the determinant",
+    "mentions": [
+      {
+        "concept": "characteristic_polynomial",
+        "start": 0,
+        "end": 25,
+        "text": "characterestic polynomial"
+      },
+      {
+        "concept": "determinant",
+        "start": 46,
+        "end": 57,
+        "text": "determinant"
+      }
+    ],
+    "kind": "functional_dependency",
+    "cue": "means computing",
+    "reason": "explicit textual cue; review required",
+    "parents": [
+      "determinant"
+    ],
+    "child": "characteristic_polynomial",
+    "review_required": true
+  }
+]
