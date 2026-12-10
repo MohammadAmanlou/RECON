@@ -1,0 +1,1 @@
+PASS Chromium 144.0.7559.96 | UI fixture only | HTTP bridge | assessment, manual, comparison, evidence, scaling, extraction, three exports, mobile layout, no page errors or external requests
