@@ -1,0 +1,6914 @@
+[
+  {
+    "seed": 4100,
+    "cell": "0000",
+    "method": "hyperedge_shared",
+    "hamming": 0.24333333333333335,
+    "exact": 0.24,
+    "brier": 0.16623044681395038,
+    "seconds": 0.0021096320001561253
+  },
+  {
+    "seed": 4100,
+    "cell": "0000",
+    "method": "pairwise_shared",
+    "hamming": 0.26,
+    "exact": 0.24,
+    "brier": 0.18347762240168428,
+    "seconds": 0.0008299969999825407
+  },
+  {
+    "seed": 4100,
+    "cell": "0000",
+    "method": "compensatory_shared",
+    "hamming": 0.25666666666666665,
+    "exact": 0.26,
+    "brier": 0.1726928562852896,
+    "seconds": 0.0007034380000732199
+  },
+  {
+    "seed": 4100,
+    "cell": "0000",
+    "method": "pairwise_frozen",
+    "hamming": 0.26666666666666666,
+    "exact": 0.24,
+    "brier": 0.18760939308520483,
+    "seconds": 0.0005348039999262255
+  },
+  {
+    "seed": 4100,
+    "cell": "0001",
+    "method": "hyperedge_shared",
+    "hamming": 0.25333333333333335,
+    "exact": 0.2,
+    "brier": 0.1698287191812261,
+    "seconds": 0.000658330000078422
+  },
+  {
+    "seed": 4100,
+    "cell": "0001",
+    "method": "pairwise_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.24,
+    "brier": 0.17782548856498515,
+    "seconds": 0.0004669320001084998
+  },
+  {
+    "seed": 4100,
+    "cell": "0001",
+    "method": "compensatory_shared",
+    "hamming": 0.23666666666666666,
+    "exact": 0.26,
+    "brier": 0.16663732327418168,
+    "seconds": 0.0006577590002052602
+  },
+  {
+    "seed": 4100,
+    "cell": "0001",
+    "method": "pairwise_frozen",
+    "hamming": 0.2733333333333333,
+    "exact": 0.22,
+    "brier": 0.1948454633118485,
+    "seconds": 0.0006290449996413372
+  },
+  {
+    "seed": 4100,
+    "cell": "0010",
+    "method": "hyperedge_shared",
+    "hamming": 0.25,
+    "exact": 0.24,
+    "brier": 0.16865782880093705,
+    "seconds": 0.00047928999993018806
+  },
+  {
+    "seed": 4100,
+    "cell": "0010",
+    "method": "pairwise_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.22,
+    "brier": 0.18647969076804025,
+    "seconds": 0.000672521000069537
+  },
+  {
+    "seed": 4100,
+    "cell": "0010",
+    "method": "compensatory_shared",
+    "hamming": 0.25666666666666665,
+    "exact": 0.26,
+    "brier": 0.1726928562852896,
+    "seconds": 0.0006360060001497914
+  },
+  {
+    "seed": 4100,
+    "cell": "0010",
+    "method": "pairwise_frozen",
+    "hamming": 0.27,
+    "exact": 0.22,
+    "brier": 0.19923553210771494,
+    "seconds": 0.0005631760000142094
+  },
+  {
+    "seed": 4100,
+    "cell": "0011",
+    "method": "hyperedge_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.18,
+    "brier": 0.18724213736203268,
+    "seconds": 0.0006422760002351424
+  },
+  {
+    "seed": 4100,
+    "cell": "0011",
+    "method": "pairwise_shared",
+    "hamming": 0.28,
+    "exact": 0.22,
+    "brier": 0.19192227857150235,
+    "seconds": 0.0005127809999976307
+  },
+  {
+    "seed": 4100,
+    "cell": "0011",
+    "method": "compensatory_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.16,
+    "brier": 0.1867051081461075,
+    "seconds": 0.000601603999712097
+  },
+  {
+    "seed": 4100,
+    "cell": "0011",
+    "method": "pairwise_frozen",
+    "hamming": 0.2866666666666667,
+    "exact": 0.14,
+    "brier": 0.21749263200444602,
+    "seconds": 0.0005125900001985428
+  },
+  {
+    "seed": 4100,
+    "cell": "0100",
+    "method": "hyperedge_shared",
+    "hamming": 0.25333333333333335,
+    "exact": 0.18,
+    "brier": 0.1713984321678553,
+    "seconds": 0.000951349999922968
+  },
+  {
+    "seed": 4100,
+    "cell": "0100",
+    "method": "pairwise_shared",
+    "hamming": 0.25333333333333335,
+    "exact": 0.2,
+    "brier": 0.17588881546602161,
+    "seconds": 0.0005229959997450351
+  },
+  {
+    "seed": 4100,
+    "cell": "0100",
+    "method": "compensatory_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.22,
+    "brier": 0.16833032981109403,
+    "seconds": 0.0006427359999179316
+  },
+  {
+    "seed": 4100,
+    "cell": "0100",
+    "method": "pairwise_frozen",
+    "hamming": 0.26666666666666666,
+    "exact": 0.16,
+    "brier": 0.18606130430481083,
+    "seconds": 0.00047744799985594
+  },
+  {
+    "seed": 4100,
+    "cell": "0101",
+    "method": "hyperedge_shared",
+    "hamming": 0.25333333333333335,
+    "exact": 0.14,
+    "brier": 0.16945001831730247,
+    "seconds": 0.000515834999987419
+  },
+  {
+    "seed": 4100,
+    "cell": "0101",
+    "method": "pairwise_shared",
+    "hamming": 0.24,
+    "exact": 0.2,
+    "brier": 0.16979596751139045,
+    "seconds": 0.0009026769998854434
+  },
+  {
+    "seed": 4100,
+    "cell": "0101",
+    "method": "compensatory_shared",
+    "hamming": 0.23333333333333334,
+    "exact": 0.22,
+    "brier": 0.16194386505488859,
+    "seconds": 0.000592169999890757
+  },
+  {
+    "seed": 4100,
+    "cell": "0101",
+    "method": "pairwise_frozen",
+    "hamming": 0.26666666666666666,
+    "exact": 0.16,
+    "brier": 0.19316250822973255,
+    "seconds": 0.0007651599999007885
+  },
+  {
+    "seed": 4100,
+    "cell": "0110",
+    "method": "hyperedge_shared",
+    "hamming": 0.26,
+    "exact": 0.18,
+    "brier": 0.17576907866543148,
+    "seconds": 0.0017492189999757102
+  },
+  {
+    "seed": 4100,
+    "cell": "0110",
+    "method": "pairwise_shared",
+    "hamming": 0.26,
+    "exact": 0.18,
+    "brier": 0.1788908838323776,
+    "seconds": 0.0006050289998711378
+  },
+  {
+    "seed": 4100,
+    "cell": "0110",
+    "method": "compensatory_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.22,
+    "brier": 0.16833032981109403,
+    "seconds": 0.0006298470002548129
+  },
+  {
+    "seed": 4100,
+    "cell": "0110",
+    "method": "pairwise_frozen",
+    "hamming": 0.27666666666666667,
+    "exact": 0.14,
+    "brier": 0.20050064385990415,
+    "seconds": 0.0005181689998607908
+  },
+  {
+    "seed": 4100,
+    "cell": "0111",
+    "method": "hyperedge_shared",
+    "hamming": 0.27,
+    "exact": 0.14,
+    "brier": 0.1849621556268452,
+    "seconds": 0.0007539429998359992
+  },
+  {
+    "seed": 4100,
+    "cell": "0111",
+    "method": "pairwise_shared",
+    "hamming": 0.2833333333333333,
+    "exact": 0.18,
+    "brier": 0.19238572779408983,
+    "seconds": 0.0006076730001041142
+  },
+  {
+    "seed": 4100,
+    "cell": "0111",
+    "method": "compensatory_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.16,
+    "brier": 0.1816949709044072,
+    "seconds": 0.00597190700000283
+  },
+  {
+    "seed": 4100,
+    "cell": "0111",
+    "method": "pairwise_frozen",
+    "hamming": 0.3,
+    "exact": 0.08,
+    "brier": 0.23213734384686505,
+    "seconds": 0.00430301899996266
+  },
+  {
+    "seed": 4100,
+    "cell": "1000",
+    "method": "hyperedge_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.24,
+    "brier": 0.16874930631796267,
+    "seconds": 0.00051861000019926
+  },
+  {
+    "seed": 4100,
+    "cell": "1000",
+    "method": "pairwise_shared",
+    "hamming": 0.2633333333333333,
+    "exact": 0.24,
+    "brier": 0.18461098810312826,
+    "seconds": 0.0005467119999593706
+  },
+  {
+    "seed": 4100,
+    "cell": "1000",
+    "method": "compensatory_shared",
+    "hamming": 0.26,
+    "exact": 0.26,
+    "brier": 0.17494686286861263,
+    "seconds": 0.000526901999819529
+  },
+  {
+    "seed": 4100,
+    "cell": "1000",
+    "method": "pairwise_frozen",
+    "hamming": 0.27,
+    "exact": 0.22,
+    "brier": 0.18992556325557636,
+    "seconds": 0.000627822999831551
+  },
+  {
+    "seed": 4100,
+    "cell": "1001",
+    "method": "hyperedge_shared",
+    "hamming": 0.25333333333333335,
+    "exact": 0.2,
+    "brier": 0.17107952391755454,
+    "seconds": 0.0005390100000113307
+  },
+  {
+    "seed": 4100,
+    "cell": "1001",
+    "method": "pairwise_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.24,
+    "brier": 0.1780899881581924,
+    "seconds": 0.00046535899991795304
+  },
+  {
+    "seed": 4100,
+    "cell": "1001",
+    "method": "compensatory_shared",
+    "hamming": 0.23666666666666666,
+    "exact": 0.26,
+    "brier": 0.1664215846292936,
+    "seconds": 0.0005615640002361033
+  },
+  {
+    "seed": 4100,
+    "cell": "1001",
+    "method": "pairwise_frozen",
+    "hamming": 0.2733333333333333,
+    "exact": 0.22,
+    "brier": 0.19330153334659494,
+    "seconds": 0.0007195520001914701
+  },
+  {
+    "seed": 4100,
+    "cell": "1010",
+    "method": "hyperedge_shared",
+    "hamming": 0.25333333333333335,
+    "exact": 0.24,
+    "brier": 0.17117668830494936,
+    "seconds": 0.0008361870000044291
+  },
+  {
+    "seed": 4100,
+    "cell": "1010",
+    "method": "pairwise_shared",
+    "hamming": 0.27,
+    "exact": 0.22,
+    "brier": 0.18761305646948426,
+    "seconds": 0.0007350650002990733
+  },
+  {
+    "seed": 4100,
+    "cell": "1010",
+    "method": "compensatory_shared",
+    "hamming": 0.26,
+    "exact": 0.26,
+    "brier": 0.17494686286861263,
+    "seconds": 0.0005749939996348985
+  },
+  {
+    "seed": 4100,
+    "cell": "1010",
+    "method": "pairwise_frozen",
+    "hamming": 0.2733333333333333,
+    "exact": 0.2,
+    "brier": 0.2015517022780865,
+    "seconds": 0.0005062310001449077
+  },
+  {
+    "seed": 4100,
+    "cell": "1011",
+    "method": "hyperedge_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.18,
+    "brier": 0.18684911979561875,
+    "seconds": 0.0006699470000057772
+  },
+  {
+    "seed": 4100,
+    "cell": "1011",
+    "method": "pairwise_shared",
+    "hamming": 0.28,
+    "exact": 0.2,
+    "brier": 0.19101573204687858,
+    "seconds": 0.0006044490000931546
+  },
+  {
+    "seed": 4100,
+    "cell": "1011",
+    "method": "compensatory_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.16,
+    "brier": 0.1862760762727267,
+    "seconds": 0.0007074529999044898
+  },
+  {
+    "seed": 4100,
+    "cell": "1011",
+    "method": "pairwise_frozen",
+    "hamming": 0.2866666666666667,
+    "exact": 0.14,
+    "brier": 0.21735593665074143,
+    "seconds": 0.0008194419997380464
+  },
+  {
+    "seed": 4100,
+    "cell": "1100",
+    "method": "hyperedge_shared",
+    "hamming": 0.25333333333333335,
+    "exact": 0.18,
+    "brier": 0.1713984321678553,
+    "seconds": 0.0007426570000461652
+  },
+  {
+    "seed": 4100,
+    "cell": "1100",
+    "method": "pairwise_shared",
+    "hamming": 0.25333333333333335,
+    "exact": 0.2,
+    "brier": 0.17588881546602161,
+    "seconds": 0.000580001999878732
+  },
+  {
+    "seed": 4100,
+    "cell": "1100",
+    "method": "compensatory_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.22,
+    "brier": 0.16833032981109403,
+    "seconds": 0.0007286750001185283
+  },
+  {
+    "seed": 4100,
+    "cell": "1100",
+    "method": "pairwise_frozen",
+    "hamming": 0.26666666666666666,
+    "exact": 0.16,
+    "brier": 0.18606130430481083,
+    "seconds": 0.0005355749999580439
+  },
+  {
+    "seed": 4100,
+    "cell": "1101",
+    "method": "hyperedge_shared",
+    "hamming": 0.25333333333333335,
+    "exact": 0.14,
+    "brier": 0.1707008230536309,
+    "seconds": 0.0006301169996731915
+  },
+  {
+    "seed": 4100,
+    "cell": "1101",
+    "method": "pairwise_shared",
+    "hamming": 0.24,
+    "exact": 0.2,
+    "brier": 0.1700604671045977,
+    "seconds": 0.0009043489999385201
+  },
+  {
+    "seed": 4100,
+    "cell": "1101",
+    "method": "compensatory_shared",
+    "hamming": 0.23333333333333334,
+    "exact": 0.22,
+    "brier": 0.1617281264100005,
+    "seconds": 0.0008957059999374906
+  },
+  {
+    "seed": 4100,
+    "cell": "1101",
+    "method": "pairwise_frozen",
+    "hamming": 0.26666666666666666,
+    "exact": 0.16,
+    "brier": 0.191618578264479,
+    "seconds": 0.0007502579996980785
+  },
+  {
+    "seed": 4100,
+    "cell": "1110",
+    "method": "hyperedge_shared",
+    "hamming": 0.26,
+    "exact": 0.18,
+    "brier": 0.17576907866543148,
+    "seconds": 0.0005552239999815356
+  },
+  {
+    "seed": 4100,
+    "cell": "1110",
+    "method": "pairwise_shared",
+    "hamming": 0.26,
+    "exact": 0.18,
+    "brier": 0.1788908838323776,
+    "seconds": 0.0004808930002582201
+  },
+  {
+    "seed": 4100,
+    "cell": "1110",
+    "method": "compensatory_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.22,
+    "brier": 0.16833032981109403,
+    "seconds": 0.0004835869999624265
+  },
+  {
+    "seed": 4100,
+    "cell": "1110",
+    "method": "pairwise_frozen",
+    "hamming": 0.27666666666666667,
+    "exact": 0.14,
+    "brier": 0.20050064385990415,
+    "seconds": 0.00045161900015955325
+  },
+  {
+    "seed": 4100,
+    "cell": "1111",
+    "method": "hyperedge_shared",
+    "hamming": 0.27,
+    "exact": 0.14,
+    "brier": 0.18432205280741934,
+    "seconds": 0.0006887360000291665
+  },
+  {
+    "seed": 4100,
+    "cell": "1111",
+    "method": "pairwise_shared",
+    "hamming": 0.2833333333333333,
+    "exact": 0.16,
+    "brier": 0.19141326363990305,
+    "seconds": 0.0009175099999083614
+  },
+  {
+    "seed": 4100,
+    "cell": "1111",
+    "method": "compensatory_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.14,
+    "brier": 0.18121571602793932,
+    "seconds": 0.0008954360000643646
+  },
+  {
+    "seed": 4100,
+    "cell": "1111",
+    "method": "pairwise_frozen",
+    "hamming": 0.3,
+    "exact": 0.08,
+    "brier": 0.23053835724101077,
+    "seconds": 0.0011546350001481187
+  },
+  {
+    "seed": 4101,
+    "cell": "0000",
+    "method": "hyperedge_shared",
+    "hamming": 0.2,
+    "exact": 0.38,
+    "brier": 0.15819866697335822,
+    "seconds": 0.0007313589999284886
+  },
+  {
+    "seed": 4101,
+    "cell": "0000",
+    "method": "pairwise_shared",
+    "hamming": 0.20666666666666667,
+    "exact": 0.42,
+    "brier": 0.16273519843986045,
+    "seconds": 0.0005651500000567466
+  },
+  {
+    "seed": 4101,
+    "cell": "0000",
+    "method": "compensatory_shared",
+    "hamming": 0.21,
+    "exact": 0.38,
+    "brier": 0.16226482065791045,
+    "seconds": 0.0005718600000363949
+  },
+  {
+    "seed": 4101,
+    "cell": "0000",
+    "method": "pairwise_frozen",
+    "hamming": 0.25,
+    "exact": 0.24,
+    "brier": 0.1882439178575343,
+    "seconds": 0.0005243780001364939
+  },
+  {
+    "seed": 4101,
+    "cell": "0001",
+    "method": "hyperedge_shared",
+    "hamming": 0.23,
+    "exact": 0.34,
+    "brier": 0.1705581806275378,
+    "seconds": 0.000587402999826736
+  },
+  {
+    "seed": 4101,
+    "cell": "0001",
+    "method": "pairwise_shared",
+    "hamming": 0.20333333333333334,
+    "exact": 0.36,
+    "brier": 0.1639508431171931,
+    "seconds": 0.0005064619999757269
+  },
+  {
+    "seed": 4101,
+    "cell": "0001",
+    "method": "compensatory_shared",
+    "hamming": 0.19333333333333333,
+    "exact": 0.4,
+    "brier": 0.159554370825866,
+    "seconds": 0.0006764069999007916
+  },
+  {
+    "seed": 4101,
+    "cell": "0001",
+    "method": "pairwise_frozen",
+    "hamming": 0.2833333333333333,
+    "exact": 0.22,
+    "brier": 0.20114500524479983,
+    "seconds": 0.000466390999918076
+  },
+  {
+    "seed": 4101,
+    "cell": "0010",
+    "method": "hyperedge_shared",
+    "hamming": 0.20666666666666667,
+    "exact": 0.38,
+    "brier": 0.16072506240659293,
+    "seconds": 0.0009333630000583071
+  },
+  {
+    "seed": 4101,
+    "cell": "0010",
+    "method": "pairwise_shared",
+    "hamming": 0.20333333333333334,
+    "exact": 0.4,
+    "brier": 0.16264713335172348,
+    "seconds": 0.0007288259998858848
+  },
+  {
+    "seed": 4101,
+    "cell": "0010",
+    "method": "compensatory_shared",
+    "hamming": 0.20666666666666667,
+    "exact": 0.38,
+    "brier": 0.16184044909796114,
+    "seconds": 0.0005619849998765858
+  },
+  {
+    "seed": 4101,
+    "cell": "0010",
+    "method": "pairwise_frozen",
+    "hamming": 0.25,
+    "exact": 0.22,
+    "brier": 0.18836582363290863,
+    "seconds": 0.0006352750001497043
+  },
+  {
+    "seed": 4101,
+    "cell": "0011",
+    "method": "hyperedge_shared",
+    "hamming": 0.23333333333333334,
+    "exact": 0.34,
+    "brier": 0.1741790316288414,
+    "seconds": 0.0005295860000842367
+  },
+  {
+    "seed": 4101,
+    "cell": "0011",
+    "method": "pairwise_shared",
+    "hamming": 0.21,
+    "exact": 0.34,
+    "brier": 0.1702197279659403,
+    "seconds": 0.00045528500004365924
+  },
+  {
+    "seed": 4101,
+    "cell": "0011",
+    "method": "compensatory_shared",
+    "hamming": 0.20666666666666667,
+    "exact": 0.34,
+    "brier": 0.17101968928986244,
+    "seconds": 0.0006747139996150509
+  },
+  {
+    "seed": 4101,
+    "cell": "0011",
+    "method": "pairwise_frozen",
+    "hamming": 0.27666666666666667,
+    "exact": 0.18,
+    "brier": 0.2103728640342623,
+    "seconds": 0.0009100780002881947
+  },
+  {
+    "seed": 4101,
+    "cell": "0100",
+    "method": "hyperedge_shared",
+    "hamming": 0.23,
+    "exact": 0.3,
+    "brier": 0.17435764057550196,
+    "seconds": 0.000569837000057305
+  },
+  {
+    "seed": 4101,
+    "cell": "0100",
+    "method": "pairwise_shared",
+    "hamming": 0.23333333333333334,
+    "exact": 0.34,
+    "brier": 0.1755237281666,
+    "seconds": 0.0007111390000318352
+  },
+  {
+    "seed": 4101,
+    "cell": "0100",
+    "method": "compensatory_shared",
+    "hamming": 0.23333333333333334,
+    "exact": 0.32,
+    "brier": 0.1740684377456741,
+    "seconds": 0.0005105980003463628
+  },
+  {
+    "seed": 4101,
+    "cell": "0100",
+    "method": "pairwise_frozen",
+    "hamming": 0.28,
+    "exact": 0.22,
+    "brier": 0.20760271304361727,
+    "seconds": 0.000756507000005513
+  },
+  {
+    "seed": 4101,
+    "cell": "0101",
+    "method": "hyperedge_shared",
+    "hamming": 0.23333333333333334,
+    "exact": 0.28,
+    "brier": 0.1765554786342167,
+    "seconds": 0.0010001840000768425
+  },
+  {
+    "seed": 4101,
+    "cell": "0101",
+    "method": "pairwise_shared",
+    "hamming": 0.21,
+    "exact": 0.32,
+    "brier": 0.1696179881847162,
+    "seconds": 0.0007379389999186969
+  },
+  {
+    "seed": 4101,
+    "cell": "0101",
+    "method": "compensatory_shared",
+    "hamming": 0.20666666666666667,
+    "exact": 0.34,
+    "brier": 0.1709618643265057,
+    "seconds": 0.000517617999776121
+  },
+  {
+    "seed": 4101,
+    "cell": "0101",
+    "method": "pairwise_frozen",
+    "hamming": 0.2966666666666667,
+    "exact": 0.2,
+    "brier": 0.2124187999938329,
+    "seconds": 0.000623035999979038
+  },
+  {
+    "seed": 4101,
+    "cell": "0110",
+    "method": "hyperedge_shared",
+    "hamming": 0.24333333333333335,
+    "exact": 0.28,
+    "brier": 0.17954934685369095,
+    "seconds": 0.0005651299998135073
+  },
+  {
+    "seed": 4101,
+    "cell": "0110",
+    "method": "pairwise_shared",
+    "hamming": 0.23333333333333334,
+    "exact": 0.32,
+    "brier": 0.17668522664627606,
+    "seconds": 0.0006376480000653828
+  },
+  {
+    "seed": 4101,
+    "cell": "0110",
+    "method": "compensatory_shared",
+    "hamming": 0.23333333333333334,
+    "exact": 0.32,
+    "brier": 0.1740684377456741,
+    "seconds": 0.00048217499988822965
+  },
+  {
+    "seed": 4101,
+    "cell": "0110",
+    "method": "pairwise_frozen",
+    "hamming": 0.28,
+    "exact": 0.2,
+    "brier": 0.20771212313635568,
+    "seconds": 0.000730297999780305
+  },
+  {
+    "seed": 4101,
+    "cell": "0111",
+    "method": "hyperedge_shared",
+    "hamming": 0.25666666666666665,
+    "exact": 0.24,
+    "brier": 0.1885076217024312,
+    "seconds": 0.0005895169997529592
+  },
+  {
+    "seed": 4101,
+    "cell": "0111",
+    "method": "pairwise_shared",
+    "hamming": 0.22666666666666666,
+    "exact": 0.28,
+    "brier": 0.1811960504791137,
+    "seconds": 0.0005035969998061773
+  },
+  {
+    "seed": 4101,
+    "cell": "0111",
+    "method": "compensatory_shared",
+    "hamming": 0.22333333333333333,
+    "exact": 0.28,
+    "brier": 0.18496777991514787,
+    "seconds": 0.0007186600000750332
+  },
+  {
+    "seed": 4101,
+    "cell": "0111",
+    "method": "pairwise_frozen",
+    "hamming": 0.29,
+    "exact": 0.16,
+    "brier": 0.22206941667736477,
+    "seconds": 0.0009962280000763712
+  },
+  {
+    "seed": 4101,
+    "cell": "1000",
+    "method": "hyperedge_shared",
+    "hamming": 0.21333333333333335,
+    "exact": 0.36,
+    "brier": 0.16596462302851545,
+    "seconds": 0.0006351450001602643
+  },
+  {
+    "seed": 4101,
+    "cell": "1000",
+    "method": "pairwise_shared",
+    "hamming": 0.21666666666666667,
+    "exact": 0.4,
+    "brier": 0.16969767161229568,
+    "seconds": 0.0005719699997825956
+  },
+  {
+    "seed": 4101,
+    "cell": "1000",
+    "method": "compensatory_shared",
+    "hamming": 0.22,
+    "exact": 0.36,
+    "brier": 0.16844100959685687,
+    "seconds": 0.0006434169999920414
+  },
+  {
+    "seed": 4101,
+    "cell": "1000",
+    "method": "pairwise_frozen",
+    "hamming": 0.26,
+    "exact": 0.24,
+    "brier": 0.19726965602934732,
+    "seconds": 0.00046805400006633135
+  },
+  {
+    "seed": 4101,
+    "cell": "1001",
+    "method": "hyperedge_shared",
+    "hamming": 0.24333333333333335,
+    "exact": 0.32,
+    "brier": 0.18170936857055173,
+    "seconds": 0.0005256710001049214
+  },
+  {
+    "seed": 4101,
+    "cell": "1001",
+    "method": "pairwise_shared",
+    "hamming": 0.21666666666666667,
+    "exact": 0.34,
+    "brier": 0.17201914843910424,
+    "seconds": 0.0009480550002081145
+  },
+  {
+    "seed": 4101,
+    "cell": "1001",
+    "method": "compensatory_shared",
+    "hamming": 0.20666666666666667,
+    "exact": 0.36,
+    "brier": 0.16838405612701446,
+    "seconds": 0.000464397999621724
+  },
+  {
+    "seed": 4101,
+    "cell": "1001",
+    "method": "pairwise_frozen",
+    "hamming": 0.2966666666666667,
+    "exact": 0.22,
+    "brier": 0.21259468073964868,
+    "seconds": 0.0007154360000640736
+  },
+  {
+    "seed": 4101,
+    "cell": "1010",
+    "method": "hyperedge_shared",
+    "hamming": 0.22,
+    "exact": 0.36,
+    "brier": 0.16849101846175019,
+    "seconds": 0.0005241680000835913
+  },
+  {
+    "seed": 4101,
+    "cell": "1010",
+    "method": "pairwise_shared",
+    "hamming": 0.21333333333333335,
+    "exact": 0.38,
+    "brier": 0.16957780141111828,
+    "seconds": 0.001795859999674576
+  },
+  {
+    "seed": 4101,
+    "cell": "1010",
+    "method": "compensatory_shared",
+    "hamming": 0.21666666666666667,
+    "exact": 0.36,
+    "brier": 0.1679911403922892,
+    "seconds": 0.000788895999903616
+  },
+  {
+    "seed": 4101,
+    "cell": "1010",
+    "method": "pairwise_frozen",
+    "hamming": 0.26,
+    "exact": 0.22,
+    "brier": 0.1968608580165643,
+    "seconds": 0.0007513290001952555
+  },
+  {
+    "seed": 4101,
+    "cell": "1011",
+    "method": "hyperedge_shared",
+    "hamming": 0.24,
+    "exact": 0.32,
+    "brier": 0.1826739435307087,
+    "seconds": 0.0005553349997171608
+  },
+  {
+    "seed": 4101,
+    "cell": "1011",
+    "method": "pairwise_shared",
+    "hamming": 0.22,
+    "exact": 0.32,
+    "brier": 0.1766569005132215,
+    "seconds": 0.0006279839999479009
+  },
+  {
+    "seed": 4101,
+    "cell": "1011",
+    "method": "compensatory_shared",
+    "hamming": 0.22,
+    "exact": 0.32,
+    "brier": 0.17984848848920262,
+    "seconds": 0.0007018150004114432
+  },
+  {
+    "seed": 4101,
+    "cell": "1011",
+    "method": "pairwise_frozen",
+    "hamming": 0.29,
+    "exact": 0.18,
+    "brier": 0.2182127412203182,
+    "seconds": 0.0006755350000275939
+  },
+  {
+    "seed": 4101,
+    "cell": "1100",
+    "method": "hyperedge_shared",
+    "hamming": 0.23,
+    "exact": 0.3,
+    "brier": 0.17665030522629313,
+    "seconds": 0.0006033570002728084
+  },
+  {
+    "seed": 4101,
+    "cell": "1100",
+    "method": "pairwise_shared",
+    "hamming": 0.23333333333333334,
+    "exact": 0.36,
+    "brier": 0.1755933768239616,
+    "seconds": 0.0006604529999094666
+  },
+  {
+    "seed": 4101,
+    "cell": "1100",
+    "method": "compensatory_shared",
+    "hamming": 0.23666666666666666,
+    "exact": 0.32,
+    "brier": 0.17600934777262797,
+    "seconds": 0.0005958960000498337
+  },
+  {
+    "seed": 4101,
+    "cell": "1100",
+    "method": "pairwise_frozen",
+    "hamming": 0.27666666666666667,
+    "exact": 0.22,
+    "brier": 0.20581594113036947,
+    "seconds": 0.0010442600000715174
+  },
+  {
+    "seed": 4101,
+    "cell": "1101",
+    "method": "hyperedge_shared",
+    "hamming": 0.24,
+    "exact": 0.26,
+    "brier": 0.1846900092373843,
+    "seconds": 0.0009162970000033965
+  },
+  {
+    "seed": 4101,
+    "cell": "1101",
+    "method": "pairwise_shared",
+    "hamming": 0.21666666666666667,
+    "exact": 0.32,
+    "brier": 0.17299466655803186,
+    "seconds": 0.0004785900000570109
+  },
+  {
+    "seed": 4101,
+    "cell": "1101",
+    "method": "compensatory_shared",
+    "hamming": 0.22,
+    "exact": 0.32,
+    "brier": 0.177784828691104,
+    "seconds": 0.0005838279998897633
+  },
+  {
+    "seed": 4101,
+    "cell": "1101",
+    "method": "pairwise_frozen",
+    "hamming": 0.31,
+    "exact": 0.2,
+    "brier": 0.22268911270357375,
+    "seconds": 0.00045516399995904067
+  },
+  {
+    "seed": 4101,
+    "cell": "1110",
+    "method": "hyperedge_shared",
+    "hamming": 0.24333333333333335,
+    "exact": 0.28,
+    "brier": 0.18184201150448215,
+    "seconds": 0.0009534430000712746
+  },
+  {
+    "seed": 4101,
+    "cell": "1110",
+    "method": "pairwise_shared",
+    "hamming": 0.23333333333333334,
+    "exact": 0.34,
+    "brier": 0.17675487530363768,
+    "seconds": 0.0004821349998564983
+  },
+  {
+    "seed": 4101,
+    "cell": "1110",
+    "method": "compensatory_shared",
+    "hamming": 0.23666666666666666,
+    "exact": 0.32,
+    "brier": 0.17600934777262797,
+    "seconds": 0.0005319500000950939
+  },
+  {
+    "seed": 4101,
+    "cell": "1110",
+    "method": "pairwise_frozen",
+    "hamming": 0.27666666666666667,
+    "exact": 0.2,
+    "brier": 0.20539923266457993,
+    "seconds": 0.0005453899998428824
+  },
+  {
+    "seed": 4101,
+    "cell": "1111",
+    "method": "hyperedge_shared",
+    "hamming": 0.25666666666666665,
+    "exact": 0.24,
+    "brier": 0.19190824229299375,
+    "seconds": 0.0006321000000752974
+  },
+  {
+    "seed": 4101,
+    "cell": "1111",
+    "method": "pairwise_shared",
+    "hamming": 0.23,
+    "exact": 0.28,
+    "brier": 0.1824499834800522,
+    "seconds": 0.000677899000038451
+  },
+  {
+    "seed": 4101,
+    "cell": "1111",
+    "method": "compensatory_shared",
+    "hamming": 0.23,
+    "exact": 0.28,
+    "brier": 0.18858212815735442,
+    "seconds": 0.000475674999961484
+  },
+  {
+    "seed": 4101,
+    "cell": "1111",
+    "method": "pairwise_frozen",
+    "hamming": 0.2966666666666667,
+    "exact": 0.16,
+    "brier": 0.2247307886231505,
+    "seconds": 0.0013275449996399402
+  },
+  {
+    "seed": 4102,
+    "cell": "0000",
+    "method": "hyperedge_shared",
+    "hamming": 0.27666666666666667,
+    "exact": 0.26,
+    "brier": 0.18249087084252946,
+    "seconds": 0.0005924009997215762
+  },
+  {
+    "seed": 4102,
+    "cell": "0000",
+    "method": "pairwise_shared",
+    "hamming": 0.27666666666666667,
+    "exact": 0.26,
+    "brier": 0.19287165366350512,
+    "seconds": 0.000983348000318074
+  },
+  {
+    "seed": 4102,
+    "cell": "0000",
+    "method": "compensatory_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.18,
+    "brier": 0.18201771241507794,
+    "seconds": 0.0005162659999768948
+  },
+  {
+    "seed": 4102,
+    "cell": "0000",
+    "method": "pairwise_frozen",
+    "hamming": 0.26666666666666666,
+    "exact": 0.3,
+    "brier": 0.1936015840558917,
+    "seconds": 0.0006449100001191255
+  },
+  {
+    "seed": 4102,
+    "cell": "0001",
+    "method": "hyperedge_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.24,
+    "brier": 0.1842361454206962,
+    "seconds": 0.0007385110002360307
+  },
+  {
+    "seed": 4102,
+    "cell": "0001",
+    "method": "pairwise_shared",
+    "hamming": 0.2633333333333333,
+    "exact": 0.26,
+    "brier": 0.18564470635431707,
+    "seconds": 0.0005267419996926037
+  },
+  {
+    "seed": 4102,
+    "cell": "0001",
+    "method": "compensatory_shared",
+    "hamming": 0.2633333333333333,
+    "exact": 0.22,
+    "brier": 0.17946089854473124,
+    "seconds": 0.0005627249997814943
+  },
+  {
+    "seed": 4102,
+    "cell": "0001",
+    "method": "pairwise_frozen",
+    "hamming": 0.25666666666666665,
+    "exact": 0.28,
+    "brier": 0.18437158400578538,
+    "seconds": 0.0007195520001914701
+  },
+  {
+    "seed": 4102,
+    "cell": "0010",
+    "method": "hyperedge_shared",
+    "hamming": 0.27666666666666667,
+    "exact": 0.24,
+    "brier": 0.18513443843812133,
+    "seconds": 0.0006224960002327862
+  },
+  {
+    "seed": 4102,
+    "cell": "0010",
+    "method": "pairwise_shared",
+    "hamming": 0.27666666666666667,
+    "exact": 0.26,
+    "brier": 0.19608657567698493,
+    "seconds": 0.0005925000000388536
+  },
+  {
+    "seed": 4102,
+    "cell": "0010",
+    "method": "compensatory_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.18,
+    "brier": 0.18201771241507794,
+    "seconds": 0.000504787999943801
+  },
+  {
+    "seed": 4102,
+    "cell": "0010",
+    "method": "pairwise_frozen",
+    "hamming": 0.27666666666666667,
+    "exact": 0.28,
+    "brier": 0.20060597913598402,
+    "seconds": 0.0011163280000801024
+  },
+  {
+    "seed": 4102,
+    "cell": "0011",
+    "method": "hyperedge_shared",
+    "hamming": 0.29,
+    "exact": 0.2,
+    "brier": 0.2050004397638305,
+    "seconds": 0.000630217999969318
+  },
+  {
+    "seed": 4102,
+    "cell": "0011",
+    "method": "pairwise_shared",
+    "hamming": 0.2833333333333333,
+    "exact": 0.22,
+    "brier": 0.1974023350693046,
+    "seconds": 0.0005537619999813614
+  },
+  {
+    "seed": 4102,
+    "cell": "0011",
+    "method": "compensatory_shared",
+    "hamming": 0.27666666666666667,
+    "exact": 0.2,
+    "brier": 0.18614662864282594,
+    "seconds": 0.0005874630001017067
+  },
+  {
+    "seed": 4102,
+    "cell": "0011",
+    "method": "pairwise_frozen",
+    "hamming": 0.3,
+    "exact": 0.22,
+    "brier": 0.21009163640967152,
+    "seconds": 0.00048273599986714544
+  },
+  {
+    "seed": 4102,
+    "cell": "0100",
+    "method": "hyperedge_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.2,
+    "brier": 0.18556921872943036,
+    "seconds": 0.000606201000209694
+  },
+  {
+    "seed": 4102,
+    "cell": "0100",
+    "method": "pairwise_shared",
+    "hamming": 0.2833333333333333,
+    "exact": 0.2,
+    "brier": 0.19498098650589815,
+    "seconds": 0.0006165570002849563
+  },
+  {
+    "seed": 4102,
+    "cell": "0100",
+    "method": "compensatory_shared",
+    "hamming": 0.25666666666666665,
+    "exact": 0.22,
+    "brier": 0.18123591652844268,
+    "seconds": 0.0004498559997045959
+  },
+  {
+    "seed": 4102,
+    "cell": "0100",
+    "method": "pairwise_frozen",
+    "hamming": 0.26666666666666666,
+    "exact": 0.24,
+    "brier": 0.19481977170275078,
+    "seconds": 0.0005803930002912239
+  },
+  {
+    "seed": 4102,
+    "cell": "0101",
+    "method": "hyperedge_shared",
+    "hamming": 0.28,
+    "exact": 0.22,
+    "brier": 0.188977496623748,
+    "seconds": 0.00045816800002285163
+  },
+  {
+    "seed": 4102,
+    "cell": "0101",
+    "method": "pairwise_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.2,
+    "brier": 0.18907160804780132,
+    "seconds": 0.0007317600002352265
+  },
+  {
+    "seed": 4102,
+    "cell": "0101",
+    "method": "compensatory_shared",
+    "hamming": 0.26,
+    "exact": 0.2,
+    "brier": 0.182082454601662,
+    "seconds": 0.0005267219999041117
+  },
+  {
+    "seed": 4102,
+    "cell": "0101",
+    "method": "pairwise_frozen",
+    "hamming": 0.26,
+    "exact": 0.3,
+    "brier": 0.19063778947515275,
+    "seconds": 0.0010428279997540812
+  },
+  {
+    "seed": 4102,
+    "cell": "0110",
+    "method": "hyperedge_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.18,
+    "brier": 0.1877955504432495,
+    "seconds": 0.00048448799998368486
+  },
+  {
+    "seed": 4102,
+    "cell": "0110",
+    "method": "pairwise_shared",
+    "hamming": 0.28,
+    "exact": 0.2,
+    "brier": 0.19821563789754434,
+    "seconds": 0.0009266729998671508
+  },
+  {
+    "seed": 4102,
+    "cell": "0110",
+    "method": "compensatory_shared",
+    "hamming": 0.25666666666666665,
+    "exact": 0.22,
+    "brier": 0.18123591652844268,
+    "seconds": 0.0005301670003063919
+  },
+  {
+    "seed": 4102,
+    "cell": "0110",
+    "method": "pairwise_frozen",
+    "hamming": 0.26666666666666666,
+    "exact": 0.22,
+    "brier": 0.1976675065660001,
+    "seconds": 0.0004879029997937323
+  },
+  {
+    "seed": 4102,
+    "cell": "0111",
+    "method": "hyperedge_shared",
+    "hamming": 0.2966666666666667,
+    "exact": 0.2,
+    "brier": 0.21129041437744947,
+    "seconds": 0.0006100870000409486
+  },
+  {
+    "seed": 4102,
+    "cell": "0111",
+    "method": "pairwise_shared",
+    "hamming": 0.27666666666666667,
+    "exact": 0.18,
+    "brier": 0.19670218788624036,
+    "seconds": 0.0005007019999538898
+  },
+  {
+    "seed": 4102,
+    "cell": "0111",
+    "method": "compensatory_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.2,
+    "brier": 0.18739337581078266,
+    "seconds": 0.0006792409999434312
+  },
+  {
+    "seed": 4102,
+    "cell": "0111",
+    "method": "pairwise_frozen",
+    "hamming": 0.31333333333333335,
+    "exact": 0.24,
+    "brier": 0.22067741162659255,
+    "seconds": 0.0006188309998833574
+  },
+  {
+    "seed": 4102,
+    "cell": "1000",
+    "method": "hyperedge_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.26,
+    "brier": 0.1829389020000152,
+    "seconds": 0.0005894269997952506
+  },
+  {
+    "seed": 4102,
+    "cell": "1000",
+    "method": "pairwise_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.28,
+    "brier": 0.19215409108139458,
+    "seconds": 0.0004649890001928725
+  },
+  {
+    "seed": 4102,
+    "cell": "1000",
+    "method": "compensatory_shared",
+    "hamming": 0.2633333333333333,
+    "exact": 0.2,
+    "brier": 0.1813001498329674,
+    "seconds": 0.000478549000035855
+  },
+  {
+    "seed": 4102,
+    "cell": "1000",
+    "method": "pairwise_frozen",
+    "hamming": 0.25666666666666665,
+    "exact": 0.32,
+    "brier": 0.18866205572017478,
+    "seconds": 0.0005948240000179794
+  },
+  {
+    "seed": 4102,
+    "cell": "1001",
+    "method": "hyperedge_shared",
+    "hamming": 0.27,
+    "exact": 0.24,
+    "brier": 0.18363697674960372,
+    "seconds": 0.0005240579998826433
+  },
+  {
+    "seed": 4102,
+    "cell": "1001",
+    "method": "pairwise_shared",
+    "hamming": 0.26,
+    "exact": 0.26,
+    "brier": 0.18457587554593882,
+    "seconds": 0.0009251410001525073
+  },
+  {
+    "seed": 4102,
+    "cell": "1001",
+    "method": "compensatory_shared",
+    "hamming": 0.26,
+    "exact": 0.22,
+    "brier": 0.17839206773635297,
+    "seconds": 0.0008463320000373642
+  },
+  {
+    "seed": 4102,
+    "cell": "1001",
+    "method": "pairwise_frozen",
+    "hamming": 0.25333333333333335,
+    "exact": 0.3,
+    "brier": 0.1835765135190802,
+    "seconds": 0.0006932019996384042
+  },
+  {
+    "seed": 4102,
+    "cell": "1010",
+    "method": "hyperedge_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.24,
+    "brier": 0.1855824695956071,
+    "seconds": 0.0005190800002310425
+  },
+  {
+    "seed": 4102,
+    "cell": "1010",
+    "method": "pairwise_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.28,
+    "brier": 0.19536901309487437,
+    "seconds": 0.0005398820003392757
+  },
+  {
+    "seed": 4102,
+    "cell": "1010",
+    "method": "compensatory_shared",
+    "hamming": 0.2633333333333333,
+    "exact": 0.2,
+    "brier": 0.1813001498329674,
+    "seconds": 0.00047943100025804597
+  },
+  {
+    "seed": 4102,
+    "cell": "1010",
+    "method": "pairwise_frozen",
+    "hamming": 0.26666666666666666,
+    "exact": 0.3,
+    "brier": 0.19566645080026712,
+    "seconds": 0.0004532920002020546
+  },
+  {
+    "seed": 4102,
+    "cell": "1011",
+    "method": "hyperedge_shared",
+    "hamming": 0.2866666666666667,
+    "exact": 0.2,
+    "brier": 0.20440127109273803,
+    "seconds": 0.0005811730002278637
+  },
+  {
+    "seed": 4102,
+    "cell": "1011",
+    "method": "pairwise_shared",
+    "hamming": 0.28,
+    "exact": 0.22,
+    "brier": 0.19633350426092633,
+    "seconds": 0.0005215539999881003
+  },
+  {
+    "seed": 4102,
+    "cell": "1011",
+    "method": "compensatory_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.2,
+    "brier": 0.18507779783444767,
+    "seconds": 0.00045981099992786767
+  },
+  {
+    "seed": 4102,
+    "cell": "1011",
+    "method": "pairwise_frozen",
+    "hamming": 0.2966666666666667,
+    "exact": 0.24,
+    "brier": 0.20929656592296636,
+    "seconds": 0.0004446180000741151
+  },
+  {
+    "seed": 4102,
+    "cell": "1100",
+    "method": "hyperedge_shared",
+    "hamming": 0.2866666666666667,
+    "exact": 0.2,
+    "brier": 0.18977611987406937,
+    "seconds": 0.0004731409999294556
+  },
+  {
+    "seed": 4102,
+    "cell": "1100",
+    "method": "pairwise_shared",
+    "hamming": 0.29,
+    "exact": 0.2,
+    "brier": 0.19815585748003006,
+    "seconds": 0.0005046189999120543
+  },
+  {
+    "seed": 4102,
+    "cell": "1100",
+    "method": "compensatory_shared",
+    "hamming": 0.26,
+    "exact": 0.18,
+    "brier": 0.18474699121263127,
+    "seconds": 0.0004533219998847926
+  },
+  {
+    "seed": 4102,
+    "cell": "1100",
+    "method": "pairwise_frozen",
+    "hamming": 0.27,
+    "exact": 0.26,
+    "brier": 0.19998185183936326,
+    "seconds": 0.0004421039998305787
+  },
+  {
+    "seed": 4102,
+    "cell": "1101",
+    "method": "hyperedge_shared",
+    "hamming": 0.27666666666666667,
+    "exact": 0.24,
+    "brier": 0.18591069972598348,
+    "seconds": 0.0006286249999902793
+  },
+  {
+    "seed": 4102,
+    "cell": "1101",
+    "method": "pairwise_shared",
+    "hamming": 0.27,
+    "exact": 0.2,
+    "brier": 0.18983059700186142,
+    "seconds": 0.0005056499999227526
+  },
+  {
+    "seed": 4102,
+    "cell": "1101",
+    "method": "compensatory_shared",
+    "hamming": 0.26,
+    "exact": 0.2,
+    "brier": 0.1824828201456487,
+    "seconds": 0.00044611099974645185
+  },
+  {
+    "seed": 4102,
+    "cell": "1101",
+    "method": "pairwise_frozen",
+    "hamming": 0.25333333333333335,
+    "exact": 0.3,
+    "brier": 0.18861944140991993,
+    "seconds": 0.0004991099999642756
+  },
+  {
+    "seed": 4102,
+    "cell": "1110",
+    "method": "hyperedge_shared",
+    "hamming": 0.2866666666666667,
+    "exact": 0.18,
+    "brier": 0.19415276571723306,
+    "seconds": 0.000512860999606346
+  },
+  {
+    "seed": 4102,
+    "cell": "1110",
+    "method": "pairwise_shared",
+    "hamming": 0.2866666666666667,
+    "exact": 0.2,
+    "brier": 0.2026893638900069,
+    "seconds": 0.0004863109998041182
+  },
+  {
+    "seed": 4102,
+    "cell": "1110",
+    "method": "compensatory_shared",
+    "hamming": 0.26,
+    "exact": 0.18,
+    "brier": 0.18474699121263127,
+    "seconds": 0.00044147399967187084
+  },
+  {
+    "seed": 4102,
+    "cell": "1110",
+    "method": "pairwise_frozen",
+    "hamming": 0.28,
+    "exact": 0.24,
+    "brier": 0.20773155659438203,
+    "seconds": 0.0007048389998089988
+  },
+  {
+    "seed": 4102,
+    "cell": "1111",
+    "method": "hyperedge_shared",
+    "hamming": 0.2966666666666667,
+    "exact": 0.2,
+    "brier": 0.20988092896466243,
+    "seconds": 0.00046247499994933605
+  },
+  {
+    "seed": 4102,
+    "cell": "1111",
+    "method": "pairwise_shared",
+    "hamming": 0.27666666666666667,
+    "exact": 0.18,
+    "brier": 0.1986716328793354,
+    "seconds": 0.0006249889997889113
+  },
+  {
+    "seed": 4102,
+    "cell": "1111",
+    "method": "compensatory_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.2,
+    "brier": 0.18887547896086065,
+    "seconds": 0.0005442579999908048
+  },
+  {
+    "seed": 4102,
+    "cell": "1111",
+    "method": "pairwise_frozen",
+    "hamming": 0.31666666666666665,
+    "exact": 0.22,
+    "brier": 0.22218686234810045,
+    "seconds": 0.0004519799999798124
+  },
+  {
+    "seed": 4103,
+    "cell": "0000",
+    "method": "hyperedge_shared",
+    "hamming": 0.21,
+    "exact": 0.2,
+    "brier": 0.15381812989244897,
+    "seconds": 0.0008699170002728351
+  },
+  {
+    "seed": 4103,
+    "cell": "0000",
+    "method": "pairwise_shared",
+    "hamming": 0.21,
+    "exact": 0.26,
+    "brier": 0.15415171128985,
+    "seconds": 0.0007601029997204023
+  },
+  {
+    "seed": 4103,
+    "cell": "0000",
+    "method": "compensatory_shared",
+    "hamming": 0.21333333333333335,
+    "exact": 0.22,
+    "brier": 0.15593463935356588,
+    "seconds": 0.0007363370000348368
+  },
+  {
+    "seed": 4103,
+    "cell": "0000",
+    "method": "pairwise_frozen",
+    "hamming": 0.23333333333333334,
+    "exact": 0.28,
+    "brier": 0.16539885492445464,
+    "seconds": 0.0007435080001414462
+  },
+  {
+    "seed": 4103,
+    "cell": "0001",
+    "method": "hyperedge_shared",
+    "hamming": 0.20666666666666667,
+    "exact": 0.26,
+    "brier": 0.15188704270566736,
+    "seconds": 0.0010594420000415994
+  },
+  {
+    "seed": 4103,
+    "cell": "0001",
+    "method": "pairwise_shared",
+    "hamming": 0.2,
+    "exact": 0.26,
+    "brier": 0.15080109165561967,
+    "seconds": 0.00046862499993949314
+  },
+  {
+    "seed": 4103,
+    "cell": "0001",
+    "method": "compensatory_shared",
+    "hamming": 0.20333333333333334,
+    "exact": 0.24,
+    "brier": 0.1522354691430305,
+    "seconds": 0.000494213000365562
+  },
+  {
+    "seed": 4103,
+    "cell": "0001",
+    "method": "pairwise_frozen",
+    "hamming": 0.23333333333333334,
+    "exact": 0.26,
+    "brier": 0.16666016710413542,
+    "seconds": 0.0004557649999696878
+  },
+  {
+    "seed": 4103,
+    "cell": "0010",
+    "method": "hyperedge_shared",
+    "hamming": 0.21333333333333335,
+    "exact": 0.18,
+    "brier": 0.155294721760863,
+    "seconds": 0.0006864019997010473
+  },
+  {
+    "seed": 4103,
+    "cell": "0010",
+    "method": "pairwise_shared",
+    "hamming": 0.21333333333333335,
+    "exact": 0.24,
+    "brier": 0.15603600477114438,
+    "seconds": 0.0005117800001244177
+  },
+  {
+    "seed": 4103,
+    "cell": "0010",
+    "method": "compensatory_shared",
+    "hamming": 0.21333333333333335,
+    "exact": 0.22,
+    "brier": 0.15593463935356588,
+    "seconds": 0.00047054700007720385
+  },
+  {
+    "seed": 4103,
+    "cell": "0010",
+    "method": "pairwise_frozen",
+    "hamming": 0.23333333333333334,
+    "exact": 0.26,
+    "brier": 0.16764175760117253,
+    "seconds": 0.0008087960000011662
+  },
+  {
+    "seed": 4103,
+    "cell": "0011",
+    "method": "hyperedge_shared",
+    "hamming": 0.22,
+    "exact": 0.24,
+    "brier": 0.15858975621883278,
+    "seconds": 0.0005770769998889591
+  },
+  {
+    "seed": 4103,
+    "cell": "0011",
+    "method": "pairwise_shared",
+    "hamming": 0.21333333333333335,
+    "exact": 0.26,
+    "brier": 0.1526282421249212,
+    "seconds": 0.0005793710001853469
+  },
+  {
+    "seed": 4103,
+    "cell": "0011",
+    "method": "compensatory_shared",
+    "hamming": 0.21,
+    "exact": 0.24,
+    "brier": 0.15011744672844615,
+    "seconds": 0.0005144930000824388
+  },
+  {
+    "seed": 4103,
+    "cell": "0011",
+    "method": "pairwise_frozen",
+    "hamming": 0.25333333333333335,
+    "exact": 0.24,
+    "brier": 0.17583532559240206,
+    "seconds": 0.0004556449998744938
+  },
+  {
+    "seed": 4103,
+    "cell": "0100",
+    "method": "hyperedge_shared",
+    "hamming": 0.22666666666666666,
+    "exact": 0.22,
+    "brier": 0.1708849573561753,
+    "seconds": 0.0005728010000893846
+  },
+  {
+    "seed": 4103,
+    "cell": "0100",
+    "method": "pairwise_shared",
+    "hamming": 0.19666666666666666,
+    "exact": 0.32,
+    "brier": 0.14943225618904513,
+    "seconds": 0.0005540829997698893
+  },
+  {
+    "seed": 4103,
+    "cell": "0100",
+    "method": "compensatory_shared",
+    "hamming": 0.19,
+    "exact": 0.32,
+    "brier": 0.1476262766633732,
+    "seconds": 0.0005649190002259274
+  },
+  {
+    "seed": 4103,
+    "cell": "0100",
+    "method": "pairwise_frozen",
+    "hamming": 0.24,
+    "exact": 0.28,
+    "brier": 0.17534208171620863,
+    "seconds": 0.00045488400019166875
+  },
+  {
+    "seed": 4103,
+    "cell": "0101",
+    "method": "hyperedge_shared",
+    "hamming": 0.22333333333333333,
+    "exact": 0.26,
+    "brier": 0.16381651886739695,
+    "seconds": 0.0004857799999626877
+  },
+  {
+    "seed": 4103,
+    "cell": "0101",
+    "method": "pairwise_shared",
+    "hamming": 0.2,
+    "exact": 0.28,
+    "brier": 0.15167185412886358,
+    "seconds": 0.0004481829996620945
+  },
+  {
+    "seed": 4103,
+    "cell": "0101",
+    "method": "compensatory_shared",
+    "hamming": 0.19666666666666666,
+    "exact": 0.28,
+    "brier": 0.15070464617352455,
+    "seconds": 0.00047067799960132106
+  },
+  {
+    "seed": 4103,
+    "cell": "0101",
+    "method": "pairwise_frozen",
+    "hamming": 0.24666666666666667,
+    "exact": 0.26,
+    "brier": 0.1737064178709091,
+    "seconds": 0.00047315099982370157
+  },
+  {
+    "seed": 4103,
+    "cell": "0110",
+    "method": "hyperedge_shared",
+    "hamming": 0.22666666666666666,
+    "exact": 0.22,
+    "brier": 0.1711443205074277,
+    "seconds": 0.0005099959998915438
+  },
+  {
+    "seed": 4103,
+    "cell": "0110",
+    "method": "pairwise_shared",
+    "hamming": 0.2,
+    "exact": 0.3,
+    "brier": 0.152204568955761,
+    "seconds": 0.0004967260001649265
+  },
+  {
+    "seed": 4103,
+    "cell": "0110",
+    "method": "compensatory_shared",
+    "hamming": 0.19,
+    "exact": 0.32,
+    "brier": 0.1476262766633732,
+    "seconds": 0.0004710680000243883
+  },
+  {
+    "seed": 4103,
+    "cell": "0110",
+    "method": "pairwise_frozen",
+    "hamming": 0.24,
+    "exact": 0.26,
+    "brier": 0.17678873240569265,
+    "seconds": 0.0004838269996980671
+  },
+  {
+    "seed": 4103,
+    "cell": "0111",
+    "method": "hyperedge_shared",
+    "hamming": 0.24333333333333335,
+    "exact": 0.2,
+    "brier": 0.16980340407948386,
+    "seconds": 0.0008180700001503283
+  },
+  {
+    "seed": 4103,
+    "cell": "0111",
+    "method": "pairwise_shared",
+    "hamming": 0.21,
+    "exact": 0.3,
+    "brier": 0.1530303085220889,
+    "seconds": 0.0007848499999454361
+  },
+  {
+    "seed": 4103,
+    "cell": "0111",
+    "method": "compensatory_shared",
+    "hamming": 0.2,
+    "exact": 0.3,
+    "brier": 0.14781031275879125,
+    "seconds": 0.0006833170000390965
+  },
+  {
+    "seed": 4103,
+    "cell": "0111",
+    "method": "pairwise_frozen",
+    "hamming": 0.26,
+    "exact": 0.24,
+    "brier": 0.1790722071239351,
+    "seconds": 0.0005040179999014072
+  },
+  {
+    "seed": 4103,
+    "cell": "1000",
+    "method": "hyperedge_shared",
+    "hamming": 0.21,
+    "exact": 0.18,
+    "brier": 0.15604689883716916,
+    "seconds": 0.0004955550002705422
+  },
+  {
+    "seed": 4103,
+    "cell": "1000",
+    "method": "pairwise_shared",
+    "hamming": 0.21,
+    "exact": 0.24,
+    "brier": 0.15368123277310614,
+    "seconds": 0.0004488849999688682
+  },
+  {
+    "seed": 4103,
+    "cell": "1000",
+    "method": "compensatory_shared",
+    "hamming": 0.20666666666666667,
+    "exact": 0.24,
+    "brier": 0.1531059853699876,
+    "seconds": 0.00047849900010987767
+  },
+  {
+    "seed": 4103,
+    "cell": "1000",
+    "method": "pairwise_frozen",
+    "hamming": 0.24,
+    "exact": 0.24,
+    "brier": 0.16842920039685333,
+    "seconds": 0.00044637100018007914
+  },
+  {
+    "seed": 4103,
+    "cell": "1001",
+    "method": "hyperedge_shared",
+    "hamming": 0.20666666666666667,
+    "exact": 0.24,
+    "brier": 0.15254918359462982,
+    "seconds": 0.0005752649999521964
+  },
+  {
+    "seed": 4103,
+    "cell": "1001",
+    "method": "pairwise_shared",
+    "hamming": 0.20333333333333334,
+    "exact": 0.22,
+    "brier": 0.15145823774855616,
+    "seconds": 0.0005970580000393966
+  },
+  {
+    "seed": 4103,
+    "cell": "1001",
+    "method": "compensatory_shared",
+    "hamming": 0.2,
+    "exact": 0.24,
+    "brier": 0.15141696025433585,
+    "seconds": 0.0006858309998278855
+  },
+  {
+    "seed": 4103,
+    "cell": "1001",
+    "method": "pairwise_frozen",
+    "hamming": 0.24,
+    "exact": 0.22,
+    "brier": 0.17097258165957094,
+    "seconds": 0.0005283039999994799
+  },
+  {
+    "seed": 4103,
+    "cell": "1010",
+    "method": "hyperedge_shared",
+    "hamming": 0.21,
+    "exact": 0.18,
+    "brier": 0.15630626198842157,
+    "seconds": 0.00045724800020252587
+  },
+  {
+    "seed": 4103,
+    "cell": "1010",
+    "method": "pairwise_shared",
+    "hamming": 0.21333333333333335,
+    "exact": 0.22,
+    "brier": 0.15645354553982202,
+    "seconds": 0.000752641999952175
+  },
+  {
+    "seed": 4103,
+    "cell": "1010",
+    "method": "compensatory_shared",
+    "hamming": 0.20666666666666667,
+    "exact": 0.24,
+    "brier": 0.1531059853699876,
+    "seconds": 0.0016498899999533023
+  },
+  {
+    "seed": 4103,
+    "cell": "1010",
+    "method": "pairwise_frozen",
+    "hamming": 0.24,
+    "exact": 0.22,
+    "brier": 0.16987585108633735,
+    "seconds": 0.0004744940001728537
+  },
+  {
+    "seed": 4103,
+    "cell": "1011",
+    "method": "hyperedge_shared",
+    "hamming": 0.22666666666666666,
+    "exact": 0.22,
+    "brier": 0.16334008626193366,
+    "seconds": 0.000497028000154387
+  },
+  {
+    "seed": 4103,
+    "cell": "1011",
+    "method": "pairwise_shared",
+    "hamming": 0.21666666666666667,
+    "exact": 0.24,
+    "brier": 0.15241608256344025,
+    "seconds": 0.0005876929999431013
+  },
+  {
+    "seed": 4103,
+    "cell": "1011",
+    "method": "compensatory_shared",
+    "hamming": 0.21,
+    "exact": 0.24,
+    "brier": 0.14987595037186344,
+    "seconds": 0.000776847999986785
+  },
+  {
+    "seed": 4103,
+    "cell": "1011",
+    "method": "pairwise_frozen",
+    "hamming": 0.26666666666666666,
+    "exact": 0.22,
+    "brier": 0.1845696703405152,
+    "seconds": 0.0006974980001359654
+  },
+  {
+    "seed": 4103,
+    "cell": "1100",
+    "method": "hyperedge_shared",
+    "hamming": 0.23,
+    "exact": 0.2,
+    "brier": 0.1730377809208909,
+    "seconds": 0.0004640780002773681
+  },
+  {
+    "seed": 4103,
+    "cell": "1100",
+    "method": "pairwise_shared",
+    "hamming": 0.2,
+    "exact": 0.3,
+    "brier": 0.15113527848411804,
+    "seconds": 0.0005835970000589441
+  },
+  {
+    "seed": 4103,
+    "cell": "1100",
+    "method": "compensatory_shared",
+    "hamming": 0.19333333333333333,
+    "exact": 0.3,
+    "brier": 0.1493292989584461,
+    "seconds": 0.0005320790000951092
+  },
+  {
+    "seed": 4103,
+    "cell": "1100",
+    "method": "pairwise_frozen",
+    "hamming": 0.24333333333333335,
+    "exact": 0.26,
+    "brier": 0.17775101018841133,
+    "seconds": 0.0005082339998807583
+  },
+  {
+    "seed": 4103,
+    "cell": "1101",
+    "method": "hyperedge_shared",
+    "hamming": 0.22333333333333333,
+    "exact": 0.24,
+    "brier": 0.16554915215813443,
+    "seconds": 0.00048760299978312105
+  },
+  {
+    "seed": 4103,
+    "cell": "1101",
+    "method": "pairwise_shared",
+    "hamming": 0.2,
+    "exact": 0.26,
+    "brier": 0.15178494987942504,
+    "seconds": 0.0004532510001808987
+  },
+  {
+    "seed": 4103,
+    "cell": "1101",
+    "method": "compensatory_shared",
+    "hamming": 0.19666666666666666,
+    "exact": 0.26,
+    "brier": 0.15187566183808263,
+    "seconds": 0.00044089199991503847
+  },
+  {
+    "seed": 4103,
+    "cell": "1101",
+    "method": "pairwise_frozen",
+    "hamming": 0.25,
+    "exact": 0.24,
+    "brier": 0.17666895875178493,
+    "seconds": 0.0009224769996762916
+  },
+  {
+    "seed": 4103,
+    "cell": "1110",
+    "method": "hyperedge_shared",
+    "hamming": 0.23,
+    "exact": 0.2,
+    "brier": 0.1732971440721433,
+    "seconds": 0.0005357549998734612
+  },
+  {
+    "seed": 4103,
+    "cell": "1110",
+    "method": "pairwise_shared",
+    "hamming": 0.20333333333333334,
+    "exact": 0.28,
+    "brier": 0.15390759125083392,
+    "seconds": 0.0005129209998813167
+  },
+  {
+    "seed": 4103,
+    "cell": "1110",
+    "method": "compensatory_shared",
+    "hamming": 0.19333333333333333,
+    "exact": 0.3,
+    "brier": 0.1493292989584461,
+    "seconds": 0.0004876030002378684
+  },
+  {
+    "seed": 4103,
+    "cell": "1110",
+    "method": "pairwise_frozen",
+    "hamming": 0.24333333333333335,
+    "exact": 0.24,
+    "brier": 0.17919766087789532,
+    "seconds": 0.0004546929999378335
+  },
+  {
+    "seed": 4103,
+    "cell": "1111",
+    "method": "hyperedge_shared",
+    "hamming": 0.25,
+    "exact": 0.2,
+    "brier": 0.17519394689037227,
+    "seconds": 0.0009659519996603194
+  },
+  {
+    "seed": 4103,
+    "cell": "1111",
+    "method": "pairwise_shared",
+    "hamming": 0.21333333333333335,
+    "exact": 0.28,
+    "brier": 0.15273791445328164,
+    "seconds": 0.000558650000130001
+  },
+  {
+    "seed": 4103,
+    "cell": "1111",
+    "method": "compensatory_shared",
+    "hamming": 0.20333333333333334,
+    "exact": 0.28,
+    "brier": 0.14907715693564175,
+    "seconds": 0.0004982189998372633
+  },
+  {
+    "seed": 4103,
+    "cell": "1111",
+    "method": "pairwise_frozen",
+    "hamming": 0.2733333333333333,
+    "exact": 0.22,
+    "brier": 0.1883526378953656,
+    "seconds": 0.00045583500013890443
+  },
+  {
+    "seed": 4104,
+    "cell": "0000",
+    "method": "hyperedge_shared",
+    "hamming": 0.19,
+    "exact": 0.28,
+    "brier": 0.13842854309203706,
+    "seconds": 0.0006267220001063833
+  },
+  {
+    "seed": 4104,
+    "cell": "0000",
+    "method": "pairwise_shared",
+    "hamming": 0.19,
+    "exact": 0.34,
+    "brier": 0.14530470040921975,
+    "seconds": 0.0004648789999919245
+  },
+  {
+    "seed": 4104,
+    "cell": "0000",
+    "method": "compensatory_shared",
+    "hamming": 0.19666666666666666,
+    "exact": 0.28,
+    "brier": 0.1520671861943033,
+    "seconds": 0.0005151939999450406
+  },
+  {
+    "seed": 4104,
+    "cell": "0000",
+    "method": "pairwise_frozen",
+    "hamming": 0.24,
+    "exact": 0.24,
+    "brier": 0.17302961789915827,
+    "seconds": 0.0004513779999797407
+  },
+  {
+    "seed": 4104,
+    "cell": "0001",
+    "method": "hyperedge_shared",
+    "hamming": 0.2,
+    "exact": 0.3,
+    "brier": 0.14097159008360113,
+    "seconds": 0.001243820000127016
+  },
+  {
+    "seed": 4104,
+    "cell": "0001",
+    "method": "pairwise_shared",
+    "hamming": 0.18666666666666668,
+    "exact": 0.36,
+    "brier": 0.14281316315508674,
+    "seconds": 0.0005416340000010678
+  },
+  {
+    "seed": 4104,
+    "cell": "0001",
+    "method": "compensatory_shared",
+    "hamming": 0.18666666666666668,
+    "exact": 0.32,
+    "brier": 0.14783533785237465,
+    "seconds": 0.0005137120001563744
+  },
+  {
+    "seed": 4104,
+    "cell": "0001",
+    "method": "pairwise_frozen",
+    "hamming": 0.23666666666666666,
+    "exact": 0.32,
+    "brier": 0.16993568342029672,
+    "seconds": 0.0008397519995924085
+  },
+  {
+    "seed": 4104,
+    "cell": "0010",
+    "method": "hyperedge_shared",
+    "hamming": 0.19,
+    "exact": 0.28,
+    "brier": 0.13842854309203706,
+    "seconds": 0.0006041679998816107
+  },
+  {
+    "seed": 4104,
+    "cell": "0010",
+    "method": "pairwise_shared",
+    "hamming": 0.19666666666666666,
+    "exact": 0.32,
+    "brier": 0.14985750508845855,
+    "seconds": 0.00163806199998362
+  },
+  {
+    "seed": 4104,
+    "cell": "0010",
+    "method": "compensatory_shared",
+    "hamming": 0.19666666666666666,
+    "exact": 0.28,
+    "brier": 0.1520671861943033,
+    "seconds": 0.0005456200001390243
+  },
+  {
+    "seed": 4104,
+    "cell": "0010",
+    "method": "pairwise_frozen",
+    "hamming": 0.25,
+    "exact": 0.24,
+    "brier": 0.17844874735608263,
+    "seconds": 0.0005728609999096079
+  },
+  {
+    "seed": 4104,
+    "cell": "0011",
+    "method": "hyperedge_shared",
+    "hamming": 0.2,
+    "exact": 0.28,
+    "brier": 0.14484179811880138,
+    "seconds": 0.0009097570000449196
+  },
+  {
+    "seed": 4104,
+    "cell": "0011",
+    "method": "pairwise_shared",
+    "hamming": 0.19,
+    "exact": 0.36,
+    "brier": 0.14511184317340128,
+    "seconds": 0.0005171679999875778
+  },
+  {
+    "seed": 4104,
+    "cell": "0011",
+    "method": "compensatory_shared",
+    "hamming": 0.19,
+    "exact": 0.36,
+    "brier": 0.1523442653738,
+    "seconds": 0.00045526500025516725
+  },
+  {
+    "seed": 4104,
+    "cell": "0011",
+    "method": "pairwise_frozen",
+    "hamming": 0.22,
+    "exact": 0.3,
+    "brier": 0.16586964154752706,
+    "seconds": 0.00047807800001464784
+  },
+  {
+    "seed": 4104,
+    "cell": "0100",
+    "method": "hyperedge_shared",
+    "hamming": 0.21,
+    "exact": 0.26,
+    "brier": 0.15370245179588268,
+    "seconds": 0.0005282839997562405
+  },
+  {
+    "seed": 4104,
+    "cell": "0100",
+    "method": "pairwise_shared",
+    "hamming": 0.20666666666666667,
+    "exact": 0.32,
+    "brier": 0.15317499963201595,
+    "seconds": 0.0006783700000596582
+  },
+  {
+    "seed": 4104,
+    "cell": "0100",
+    "method": "compensatory_shared",
+    "hamming": 0.22666666666666666,
+    "exact": 0.24,
+    "brier": 0.1654941496157293,
+    "seconds": 0.0006410339997273695
+  },
+  {
+    "seed": 4104,
+    "cell": "0100",
+    "method": "pairwise_frozen",
+    "hamming": 0.24,
+    "exact": 0.3,
+    "brier": 0.18010103339993097,
+    "seconds": 0.0006502979999822855
+  },
+  {
+    "seed": 4104,
+    "cell": "0101",
+    "method": "hyperedge_shared",
+    "hamming": 0.20666666666666667,
+    "exact": 0.3,
+    "brier": 0.153339633817459,
+    "seconds": 0.0006084749998080952
+  },
+  {
+    "seed": 4104,
+    "cell": "0101",
+    "method": "pairwise_shared",
+    "hamming": 0.18666666666666668,
+    "exact": 0.42,
+    "brier": 0.1418758857059213,
+    "seconds": 0.0008863419998306199
+  },
+  {
+    "seed": 4104,
+    "cell": "0101",
+    "method": "compensatory_shared",
+    "hamming": 0.19666666666666666,
+    "exact": 0.34,
+    "brier": 0.15112820904069926,
+    "seconds": 0.0009155259999715781
+  },
+  {
+    "seed": 4104,
+    "cell": "0101",
+    "method": "pairwise_frozen",
+    "hamming": 0.24333333333333335,
+    "exact": 0.34,
+    "brier": 0.17823921600538534,
+    "seconds": 0.0006558760001098562
+  },
+  {
+    "seed": 4104,
+    "cell": "0110",
+    "method": "hyperedge_shared",
+    "hamming": 0.21666666666666667,
+    "exact": 0.24,
+    "brier": 0.15678741637021446,
+    "seconds": 0.0005961960000604449
+  },
+  {
+    "seed": 4104,
+    "cell": "0110",
+    "method": "pairwise_shared",
+    "hamming": 0.22,
+    "exact": 0.28,
+    "brier": 0.16086389442519372,
+    "seconds": 0.0005386599996199948
+  },
+  {
+    "seed": 4104,
+    "cell": "0110",
+    "method": "compensatory_shared",
+    "hamming": 0.22666666666666666,
+    "exact": 0.24,
+    "brier": 0.1654941496157293,
+    "seconds": 0.00045362199989540386
+  },
+  {
+    "seed": 4104,
+    "cell": "0110",
+    "method": "pairwise_frozen",
+    "hamming": 0.26,
+    "exact": 0.28,
+    "brier": 0.19208764781366094,
+    "seconds": 0.0005828559997098637
+  },
+  {
+    "seed": 4104,
+    "cell": "0111",
+    "method": "hyperedge_shared",
+    "hamming": 0.21666666666666667,
+    "exact": 0.32,
+    "brier": 0.16053981521279126,
+    "seconds": 0.000519611000072473
+  },
+  {
+    "seed": 4104,
+    "cell": "0111",
+    "method": "pairwise_shared",
+    "hamming": 0.19,
+    "exact": 0.42,
+    "brier": 0.14801684282398425,
+    "seconds": 0.0005160860000614775
+  },
+  {
+    "seed": 4104,
+    "cell": "0111",
+    "method": "compensatory_shared",
+    "hamming": 0.21,
+    "exact": 0.36,
+    "brier": 0.16217928850412175,
+    "seconds": 0.0005314589998306474
+  },
+  {
+    "seed": 4104,
+    "cell": "0111",
+    "method": "pairwise_frozen",
+    "hamming": 0.22666666666666666,
+    "exact": 0.3,
+    "brier": 0.17139207448780824,
+    "seconds": 0.000502546000006987
+  },
+  {
+    "seed": 4104,
+    "cell": "1000",
+    "method": "hyperedge_shared",
+    "hamming": 0.19333333333333333,
+    "exact": 0.32,
+    "brier": 0.14821936197362964,
+    "seconds": 0.0008470029997624806
+  },
+  {
+    "seed": 4104,
+    "cell": "1000",
+    "method": "pairwise_shared",
+    "hamming": 0.19666666666666666,
+    "exact": 0.36,
+    "brier": 0.14934306660964977,
+    "seconds": 0.0004657099998439662
+  },
+  {
+    "seed": 4104,
+    "cell": "1000",
+    "method": "compensatory_shared",
+    "hamming": 0.2,
+    "exact": 0.3,
+    "brier": 0.1536361563838403,
+    "seconds": 0.0005845390001013584
+  },
+  {
+    "seed": 4104,
+    "cell": "1000",
+    "method": "pairwise_frozen",
+    "hamming": 0.24,
+    "exact": 0.28,
+    "brier": 0.18074174882637545,
+    "seconds": 0.0007855109997763066
+  },
+  {
+    "seed": 4104,
+    "cell": "1001",
+    "method": "hyperedge_shared",
+    "hamming": 0.19666666666666666,
+    "exact": 0.34,
+    "brier": 0.14549566795780478,
+    "seconds": 0.00046744200017201365
+  },
+  {
+    "seed": 4104,
+    "cell": "1001",
+    "method": "pairwise_shared",
+    "hamming": 0.18,
+    "exact": 0.4,
+    "brier": 0.1408887554120253,
+    "seconds": 0.0011492779999571212
+  },
+  {
+    "seed": 4104,
+    "cell": "1001",
+    "method": "compensatory_shared",
+    "hamming": 0.18,
+    "exact": 0.34,
+    "brier": 0.14399913483554141,
+    "seconds": 0.0009219660000781005
+  },
+  {
+    "seed": 4104,
+    "cell": "1001",
+    "method": "pairwise_frozen",
+    "hamming": 0.23,
+    "exact": 0.32,
+    "brier": 0.17197319669511593,
+    "seconds": 0.0005427860000963847
+  },
+  {
+    "seed": 4104,
+    "cell": "1010",
+    "method": "hyperedge_shared",
+    "hamming": 0.19333333333333333,
+    "exact": 0.32,
+    "brier": 0.14821936197362964,
+    "seconds": 0.0006488549997811788
+  },
+  {
+    "seed": 4104,
+    "cell": "1010",
+    "method": "pairwise_shared",
+    "hamming": 0.21,
+    "exact": 0.32,
+    "brier": 0.15703196140282752,
+    "seconds": 0.0005800419999104633
+  },
+  {
+    "seed": 4104,
+    "cell": "1010",
+    "method": "compensatory_shared",
+    "hamming": 0.2,
+    "exact": 0.3,
+    "brier": 0.1536361563838403,
+    "seconds": 0.000634864999938145
+  },
+  {
+    "seed": 4104,
+    "cell": "1010",
+    "method": "pairwise_frozen",
+    "hamming": 0.25333333333333335,
+    "exact": 0.28,
+    "brier": 0.18854342062776092,
+    "seconds": 0.0004636870003196236
+  },
+  {
+    "seed": 4104,
+    "cell": "1011",
+    "method": "hyperedge_shared",
+    "hamming": 0.20666666666666667,
+    "exact": 0.32,
+    "brier": 0.15472105489469598,
+    "seconds": 0.0005738419999943289
+  },
+  {
+    "seed": 4104,
+    "cell": "1011",
+    "method": "pairwise_shared",
+    "hamming": 0.19333333333333333,
+    "exact": 0.4,
+    "brier": 0.15375966960495419,
+    "seconds": 0.0005109480002829514
+  },
+  {
+    "seed": 4104,
+    "cell": "1011",
+    "method": "compensatory_shared",
+    "hamming": 0.19333333333333333,
+    "exact": 0.38,
+    "brier": 0.15379875798733772,
+    "seconds": 0.00044543900003191084
+  },
+  {
+    "seed": 4104,
+    "cell": "1011",
+    "method": "pairwise_frozen",
+    "hamming": 0.24,
+    "exact": 0.28,
+    "brier": 0.1825281333159585,
+    "seconds": 0.0005125409998072428
+  },
+  {
+    "seed": 4104,
+    "cell": "1100",
+    "method": "hyperedge_shared",
+    "hamming": 0.20333333333333334,
+    "exact": 0.3,
+    "brier": 0.15405756897020362,
+    "seconds": 0.0004612429997905565
+  },
+  {
+    "seed": 4104,
+    "cell": "1100",
+    "method": "pairwise_shared",
+    "hamming": 0.20333333333333334,
+    "exact": 0.34,
+    "brier": 0.1516177563981654,
+    "seconds": 0.0004776480000145966
+  },
+  {
+    "seed": 4104,
+    "cell": "1100",
+    "method": "compensatory_shared",
+    "hamming": 0.22333333333333333,
+    "exact": 0.26,
+    "brier": 0.16361180449489066,
+    "seconds": 0.0011232489996473305
+  },
+  {
+    "seed": 4104,
+    "cell": "1100",
+    "method": "pairwise_frozen",
+    "hamming": 0.24,
+    "exact": 0.34,
+    "brier": 0.18100641629770156,
+    "seconds": 0.0007081349999680242
+  },
+  {
+    "seed": 4104,
+    "cell": "1101",
+    "method": "hyperedge_shared",
+    "hamming": 0.2,
+    "exact": 0.32,
+    "brier": 0.14890226428778072,
+    "seconds": 0.00047697699983473285
+  },
+  {
+    "seed": 4104,
+    "cell": "1101",
+    "method": "pairwise_shared",
+    "hamming": 0.19,
+    "exact": 0.4,
+    "brier": 0.14299571994838758,
+    "seconds": 0.0005177680000088003
+  },
+  {
+    "seed": 4104,
+    "cell": "1101",
+    "method": "compensatory_shared",
+    "hamming": 0.20333333333333334,
+    "exact": 0.3,
+    "brier": 0.1527547154217801,
+    "seconds": 0.0004721690002043033
+  },
+  {
+    "seed": 4104,
+    "cell": "1101",
+    "method": "pairwise_frozen",
+    "hamming": 0.24666666666666667,
+    "exact": 0.32,
+    "brier": 0.18073064887971085,
+    "seconds": 0.0004847879999942961
+  },
+  {
+    "seed": 4104,
+    "cell": "1110",
+    "method": "hyperedge_shared",
+    "hamming": 0.21,
+    "exact": 0.28,
+    "brier": 0.1571425335445354,
+    "seconds": 0.00045754800021313713
+  },
+  {
+    "seed": 4104,
+    "cell": "1110",
+    "method": "pairwise_shared",
+    "hamming": 0.21333333333333335,
+    "exact": 0.3,
+    "brier": 0.15872046081972124,
+    "seconds": 0.00047845900007814635
+  },
+  {
+    "seed": 4104,
+    "cell": "1110",
+    "method": "compensatory_shared",
+    "hamming": 0.22333333333333333,
+    "exact": 0.26,
+    "brier": 0.16361180449489066,
+    "seconds": 0.0005441379998956108
+  },
+  {
+    "seed": 4104,
+    "cell": "1110",
+    "method": "pairwise_frozen",
+    "hamming": 0.26,
+    "exact": 0.32,
+    "brier": 0.19299303071143156,
+    "seconds": 0.0005073930001344706
+  },
+  {
+    "seed": 4104,
+    "cell": "1111",
+    "method": "hyperedge_shared",
+    "hamming": 0.21666666666666667,
+    "exact": 0.32,
+    "brier": 0.1598096433623331,
+    "seconds": 0.0005245289999038505
+  },
+  {
+    "seed": 4104,
+    "cell": "1111",
+    "method": "pairwise_shared",
+    "hamming": 0.19666666666666666,
+    "exact": 0.4,
+    "brier": 0.15249946221431518,
+    "seconds": 0.0006017750001774402
+  },
+  {
+    "seed": 4104,
+    "cell": "1111",
+    "method": "compensatory_shared",
+    "hamming": 0.21666666666666667,
+    "exact": 0.34,
+    "brier": 0.1656005326958013,
+    "seconds": 0.0005272829998830275
+  },
+  {
+    "seed": 4104,
+    "cell": "1111",
+    "method": "pairwise_frozen",
+    "hamming": 0.23333333333333334,
+    "exact": 0.28,
+    "brier": 0.1751531538907814,
+    "seconds": 0.0005643189997499576
+  },
+  {
+    "seed": 4105,
+    "cell": "0000",
+    "method": "hyperedge_shared",
+    "hamming": 0.2633333333333333,
+    "exact": 0.18,
+    "brier": 0.17867342334077208,
+    "seconds": 0.000683597999795893
+  },
+  {
+    "seed": 4105,
+    "cell": "0000",
+    "method": "pairwise_shared",
+    "hamming": 0.26,
+    "exact": 0.18,
+    "brier": 0.18345117614990972,
+    "seconds": 0.0004629459999705432
+  },
+  {
+    "seed": 4105,
+    "cell": "0000",
+    "method": "compensatory_shared",
+    "hamming": 0.24333333333333335,
+    "exact": 0.16,
+    "brier": 0.17393776063259836,
+    "seconds": 0.0006519900002786017
+  },
+  {
+    "seed": 4105,
+    "cell": "0000",
+    "method": "pairwise_frozen",
+    "hamming": 0.22333333333333333,
+    "exact": 0.24,
+    "brier": 0.167911124295101,
+    "seconds": 0.0007953460003591317
+  },
+  {
+    "seed": 4105,
+    "cell": "0001",
+    "method": "hyperedge_shared",
+    "hamming": 0.24333333333333335,
+    "exact": 0.24,
+    "brier": 0.17301717768020605,
+    "seconds": 0.0005396819997258717
+  },
+  {
+    "seed": 4105,
+    "cell": "0001",
+    "method": "pairwise_shared",
+    "hamming": 0.2633333333333333,
+    "exact": 0.16,
+    "brier": 0.18186640789155276,
+    "seconds": 0.0006318499999906635
+  },
+  {
+    "seed": 4105,
+    "cell": "0001",
+    "method": "compensatory_shared",
+    "hamming": 0.25,
+    "exact": 0.16,
+    "brier": 0.17765546102440236,
+    "seconds": 0.0005943930000285036
+  },
+  {
+    "seed": 4105,
+    "cell": "0001",
+    "method": "pairwise_frozen",
+    "hamming": 0.23333333333333334,
+    "exact": 0.26,
+    "brier": 0.16633475211539475,
+    "seconds": 0.0007817549999344919
+  },
+  {
+    "seed": 4105,
+    "cell": "0010",
+    "method": "hyperedge_shared",
+    "hamming": 0.27,
+    "exact": 0.16,
+    "brier": 0.1867730020341887,
+    "seconds": 0.0005152150001777045
+  },
+  {
+    "seed": 4105,
+    "cell": "0010",
+    "method": "pairwise_shared",
+    "hamming": 0.2633333333333333,
+    "exact": 0.18,
+    "brier": 0.19102321348587564,
+    "seconds": 0.0005553350001719082
+  },
+  {
+    "seed": 4105,
+    "cell": "0010",
+    "method": "compensatory_shared",
+    "hamming": 0.24333333333333335,
+    "exact": 0.16,
+    "brier": 0.17393776063259836,
+    "seconds": 0.0004605720000654401
+  },
+  {
+    "seed": 4105,
+    "cell": "0010",
+    "method": "pairwise_frozen",
+    "hamming": 0.24666666666666667,
+    "exact": 0.16,
+    "brier": 0.18419351327495073,
+    "seconds": 0.0007019750000836211
+  },
+  {
+    "seed": 4105,
+    "cell": "0011",
+    "method": "hyperedge_shared",
+    "hamming": 0.25,
+    "exact": 0.24,
+    "brier": 0.18163011055504838,
+    "seconds": 0.0004687139999077772
+  },
+  {
+    "seed": 4105,
+    "cell": "0011",
+    "method": "pairwise_shared",
+    "hamming": 0.26,
+    "exact": 0.2,
+    "brier": 0.19161204895722378,
+    "seconds": 0.0005782700000054319
+  },
+  {
+    "seed": 4105,
+    "cell": "0011",
+    "method": "compensatory_shared",
+    "hamming": 0.25,
+    "exact": 0.2,
+    "brier": 0.1822637231181175,
+    "seconds": 0.00048650099961378146
+  },
+  {
+    "seed": 4105,
+    "cell": "0011",
+    "method": "pairwise_frozen",
+    "hamming": 0.26,
+    "exact": 0.2,
+    "brier": 0.19184215584062006,
+    "seconds": 0.000609015999998519
+  },
+  {
+    "seed": 4105,
+    "cell": "0100",
+    "method": "hyperedge_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.18,
+    "brier": 0.1870394953618403,
+    "seconds": 0.0005303679999997257
+  },
+  {
+    "seed": 4105,
+    "cell": "0100",
+    "method": "pairwise_shared",
+    "hamming": 0.2633333333333333,
+    "exact": 0.18,
+    "brier": 0.1879926048533754,
+    "seconds": 0.00045337200026551727
+  },
+  {
+    "seed": 4105,
+    "cell": "0100",
+    "method": "compensatory_shared",
+    "hamming": 0.24333333333333335,
+    "exact": 0.18,
+    "brier": 0.1740323260786193,
+    "seconds": 0.0007164059998103767
+  },
+  {
+    "seed": 4105,
+    "cell": "0100",
+    "method": "pairwise_frozen",
+    "hamming": 0.23666666666666666,
+    "exact": 0.2,
+    "brier": 0.17542773389863142,
+    "seconds": 0.0004966669998793805
+  },
+  {
+    "seed": 4105,
+    "cell": "0101",
+    "method": "hyperedge_shared",
+    "hamming": 0.25,
+    "exact": 0.18,
+    "brier": 0.1798164571859724,
+    "seconds": 0.0009008840002024954
+  },
+  {
+    "seed": 4105,
+    "cell": "0101",
+    "method": "pairwise_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.14,
+    "brier": 0.18657656484811136,
+    "seconds": 0.000545820000297681
+  },
+  {
+    "seed": 4105,
+    "cell": "0101",
+    "method": "compensatory_shared",
+    "hamming": 0.25,
+    "exact": 0.14,
+    "brier": 0.1746334287767182,
+    "seconds": 0.0005590410000877455
+  },
+  {
+    "seed": 4105,
+    "cell": "0101",
+    "method": "pairwise_frozen",
+    "hamming": 0.23,
+    "exact": 0.22,
+    "brier": 0.16834977135071796,
+    "seconds": 0.0005752749998464424
+  },
+  {
+    "seed": 4105,
+    "cell": "0110",
+    "method": "hyperedge_shared",
+    "hamming": 0.27,
+    "exact": 0.16,
+    "brier": 0.18777284775409808,
+    "seconds": 0.0007854010000301059
+  },
+  {
+    "seed": 4105,
+    "cell": "0110",
+    "method": "pairwise_shared",
+    "hamming": 0.25666666666666665,
+    "exact": 0.18,
+    "brier": 0.19032590531844285,
+    "seconds": 0.0007868130001043028
+  },
+  {
+    "seed": 4105,
+    "cell": "0110",
+    "method": "compensatory_shared",
+    "hamming": 0.24333333333333335,
+    "exact": 0.18,
+    "brier": 0.1740323260786193,
+    "seconds": 0.0005864510003448231
+  },
+  {
+    "seed": 4105,
+    "cell": "0110",
+    "method": "pairwise_frozen",
+    "hamming": 0.24666666666666667,
+    "exact": 0.14,
+    "brier": 0.18829576756192584,
+    "seconds": 0.00045841900009691017
+  },
+  {
+    "seed": 4105,
+    "cell": "0111",
+    "method": "hyperedge_shared",
+    "hamming": 0.2633333333333333,
+    "exact": 0.2,
+    "brier": 0.18837384496685602,
+    "seconds": 0.0006223660002433462
+  },
+  {
+    "seed": 4105,
+    "cell": "0111",
+    "method": "pairwise_shared",
+    "hamming": 0.26,
+    "exact": 0.2,
+    "brier": 0.1887356508850056,
+    "seconds": 0.0004577280001285544
+  },
+  {
+    "seed": 4105,
+    "cell": "0111",
+    "method": "compensatory_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.24,
+    "brier": 0.1772150076712233,
+    "seconds": 0.0004915790000268316
+  },
+  {
+    "seed": 4105,
+    "cell": "0111",
+    "method": "pairwise_frozen",
+    "hamming": 0.26666666666666666,
+    "exact": 0.18,
+    "brier": 0.1984319334346288,
+    "seconds": 0.0004520990000855818
+  },
+  {
+    "seed": 4105,
+    "cell": "1000",
+    "method": "hyperedge_shared",
+    "hamming": 0.2633333333333333,
+    "exact": 0.18,
+    "brier": 0.17867342334077208,
+    "seconds": 0.0006787399997847388
+  },
+  {
+    "seed": 4105,
+    "cell": "1000",
+    "method": "pairwise_shared",
+    "hamming": 0.26,
+    "exact": 0.18,
+    "brier": 0.18345117614990972,
+    "seconds": 0.000639761999991606
+  },
+  {
+    "seed": 4105,
+    "cell": "1000",
+    "method": "compensatory_shared",
+    "hamming": 0.24333333333333335,
+    "exact": 0.16,
+    "brier": 0.17393776063259836,
+    "seconds": 0.0005060700000285578
+  },
+  {
+    "seed": 4105,
+    "cell": "1000",
+    "method": "pairwise_frozen",
+    "hamming": 0.22333333333333333,
+    "exact": 0.24,
+    "brier": 0.167911124295101,
+    "seconds": 0.0004774969997924927
+  },
+  {
+    "seed": 4105,
+    "cell": "1001",
+    "method": "hyperedge_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.22,
+    "brier": 0.17393743060532432,
+    "seconds": 0.00045611599989570095
+  },
+  {
+    "seed": 4105,
+    "cell": "1001",
+    "method": "pairwise_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.16,
+    "brier": 0.181690187383608,
+    "seconds": 0.0005528409997168637
+  },
+  {
+    "seed": 4105,
+    "cell": "1001",
+    "method": "compensatory_shared",
+    "hamming": 0.25,
+    "exact": 0.16,
+    "brier": 0.1782797635245221,
+    "seconds": 0.0004753939997499401
+  },
+  {
+    "seed": 4105,
+    "cell": "1001",
+    "method": "pairwise_frozen",
+    "hamming": 0.23666666666666666,
+    "exact": 0.26,
+    "brier": 0.16815395716034665,
+    "seconds": 0.0005884439997316804
+  },
+  {
+    "seed": 4105,
+    "cell": "1010",
+    "method": "hyperedge_shared",
+    "hamming": 0.27,
+    "exact": 0.16,
+    "brier": 0.1867730020341887,
+    "seconds": 0.0006944639999346691
+  },
+  {
+    "seed": 4105,
+    "cell": "1010",
+    "method": "pairwise_shared",
+    "hamming": 0.2633333333333333,
+    "exact": 0.18,
+    "brier": 0.19102321348587564,
+    "seconds": 0.0005295159999150201
+  },
+  {
+    "seed": 4105,
+    "cell": "1010",
+    "method": "compensatory_shared",
+    "hamming": 0.24333333333333335,
+    "exact": 0.16,
+    "brier": 0.17393776063259836,
+    "seconds": 0.0007916700001260324
+  },
+  {
+    "seed": 4105,
+    "cell": "1010",
+    "method": "pairwise_frozen",
+    "hamming": 0.24666666666666667,
+    "exact": 0.16,
+    "brier": 0.18419351327495073,
+    "seconds": 0.0007456210000782448
+  },
+  {
+    "seed": 4105,
+    "cell": "1011",
+    "method": "hyperedge_shared",
+    "hamming": 0.25333333333333335,
+    "exact": 0.22,
+    "brier": 0.18255036348016668,
+    "seconds": 0.00048449899986735545
+  },
+  {
+    "seed": 4105,
+    "cell": "1011",
+    "method": "pairwise_shared",
+    "hamming": 0.26,
+    "exact": 0.2,
+    "brier": 0.19153071423501258,
+    "seconds": 0.0005870719996892149
+  },
+  {
+    "seed": 4105,
+    "cell": "1011",
+    "method": "compensatory_shared",
+    "hamming": 0.25,
+    "exact": 0.2,
+    "brier": 0.1829676449419011,
+    "seconds": 0.0004964660001860466
+  },
+  {
+    "seed": 4105,
+    "cell": "1011",
+    "method": "pairwise_frozen",
+    "hamming": 0.25666666666666665,
+    "exact": 0.22,
+    "brier": 0.1917661728107159,
+    "seconds": 0.00060069300025134
+  },
+  {
+    "seed": 4105,
+    "cell": "1100",
+    "method": "hyperedge_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.22,
+    "brier": 0.1842428076674956,
+    "seconds": 0.0005756349996772769
+  },
+  {
+    "seed": 4105,
+    "cell": "1100",
+    "method": "pairwise_shared",
+    "hamming": 0.2633333333333333,
+    "exact": 0.2,
+    "brier": 0.1879983835999388,
+    "seconds": 0.0005539320000025327
+  },
+  {
+    "seed": 4105,
+    "cell": "1100",
+    "method": "compensatory_shared",
+    "hamming": 0.24333333333333335,
+    "exact": 0.2,
+    "brier": 0.17467132123737442,
+    "seconds": 0.0006699670002490166
+  },
+  {
+    "seed": 4105,
+    "cell": "1100",
+    "method": "pairwise_frozen",
+    "hamming": 0.23666666666666666,
+    "exact": 0.22,
+    "brier": 0.17310118934385957,
+    "seconds": 0.000502735000281973
+  },
+  {
+    "seed": 4105,
+    "cell": "1101",
+    "method": "hyperedge_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.2,
+    "brier": 0.17656799542594578,
+    "seconds": 0.0004957350001859595
+  },
+  {
+    "seed": 4105,
+    "cell": "1101",
+    "method": "pairwise_shared",
+    "hamming": 0.27666666666666667,
+    "exact": 0.16,
+    "brier": 0.1874436016842075,
+    "seconds": 0.0005998120000185736
+  },
+  {
+    "seed": 4105,
+    "cell": "1101",
+    "method": "compensatory_shared",
+    "hamming": 0.25,
+    "exact": 0.16,
+    "brier": 0.17583873377377687,
+    "seconds": 0.0005078240001239465
+  },
+  {
+    "seed": 4105,
+    "cell": "1101",
+    "method": "pairwise_frozen",
+    "hamming": 0.23333333333333334,
+    "exact": 0.24,
+    "brier": 0.1673014403815162,
+    "seconds": 0.0006881039998916094
+  },
+  {
+    "seed": 4105,
+    "cell": "1110",
+    "method": "hyperedge_shared",
+    "hamming": 0.27,
+    "exact": 0.2,
+    "brier": 0.18883847687169925,
+    "seconds": 0.000470125999981974
+  },
+  {
+    "seed": 4105,
+    "cell": "1110",
+    "method": "pairwise_shared",
+    "hamming": 0.26,
+    "exact": 0.2,
+    "brier": 0.19034819546717774,
+    "seconds": 0.0005028260002291063
+  },
+  {
+    "seed": 4105,
+    "cell": "1110",
+    "method": "compensatory_shared",
+    "hamming": 0.24333333333333335,
+    "exact": 0.2,
+    "brier": 0.17467132123737442,
+    "seconds": 0.00044463800031735445
+  },
+  {
+    "seed": 4105,
+    "cell": "1110",
+    "method": "pairwise_frozen",
+    "hamming": 0.25666666666666665,
+    "exact": 0.16,
+    "brier": 0.18989454484050264,
+    "seconds": 0.0005957759999546397
+  },
+  {
+    "seed": 4105,
+    "cell": "1111",
+    "method": "hyperedge_shared",
+    "hamming": 0.25666666666666665,
+    "exact": 0.2,
+    "brier": 0.18534984863507864,
+    "seconds": 0.0005327100002432417
+  },
+  {
+    "seed": 4105,
+    "cell": "1111",
+    "method": "pairwise_shared",
+    "hamming": 0.26,
+    "exact": 0.22,
+    "brier": 0.18745589170190619,
+    "seconds": 0.0004610430000866472
+  },
+  {
+    "seed": 4105,
+    "cell": "1111",
+    "method": "compensatory_shared",
+    "hamming": 0.25,
+    "exact": 0.22,
+    "brier": 0.17880991553439768,
+    "seconds": 0.0004977680000592954
+  },
+  {
+    "seed": 4105,
+    "cell": "1111",
+    "method": "pairwise_frozen",
+    "hamming": 0.25666666666666665,
+    "exact": 0.2,
+    "brier": 0.19317279284904923,
+    "seconds": 0.000452320000022155
+  },
+  {
+    "seed": 4106,
+    "cell": "0000",
+    "method": "hyperedge_shared",
+    "hamming": 0.17666666666666667,
+    "exact": 0.32,
+    "brier": 0.136063564461226,
+    "seconds": 0.0005253389999779756
+  },
+  {
+    "seed": 4106,
+    "cell": "0000",
+    "method": "pairwise_shared",
+    "hamming": 0.21333333333333335,
+    "exact": 0.28,
+    "brier": 0.1560818051145956,
+    "seconds": 0.0005077230002825672
+  },
+  {
+    "seed": 4106,
+    "cell": "0000",
+    "method": "compensatory_shared",
+    "hamming": 0.21666666666666667,
+    "exact": 0.26,
+    "brier": 0.15473877067012098,
+    "seconds": 0.0005860609999217559
+  },
+  {
+    "seed": 4106,
+    "cell": "0000",
+    "method": "pairwise_frozen",
+    "hamming": 0.22333333333333333,
+    "exact": 0.28,
+    "brier": 0.16286131219403813,
+    "seconds": 0.00045599600025525433
+  },
+  {
+    "seed": 4106,
+    "cell": "0001",
+    "method": "hyperedge_shared",
+    "hamming": 0.21333333333333335,
+    "exact": 0.26,
+    "brier": 0.15448320694115486,
+    "seconds": 0.000512951000018802
+  },
+  {
+    "seed": 4106,
+    "cell": "0001",
+    "method": "pairwise_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.2,
+    "brier": 0.17467575418130632,
+    "seconds": 0.0005161260000932089
+  },
+  {
+    "seed": 4106,
+    "cell": "0001",
+    "method": "compensatory_shared",
+    "hamming": 0.24333333333333335,
+    "exact": 0.2,
+    "brier": 0.17147442221529816,
+    "seconds": 0.00047331199994005146
+  },
+  {
+    "seed": 4106,
+    "cell": "0001",
+    "method": "pairwise_frozen",
+    "hamming": 0.25,
+    "exact": 0.28,
+    "brier": 0.18278496817568937,
+    "seconds": 0.0005754150001848757
+  },
+  {
+    "seed": 4106,
+    "cell": "0010",
+    "method": "hyperedge_shared",
+    "hamming": 0.18333333333333332,
+    "exact": 0.32,
+    "brier": 0.13954273932567401,
+    "seconds": 0.0005585189996963891
+  },
+  {
+    "seed": 4106,
+    "cell": "0010",
+    "method": "pairwise_shared",
+    "hamming": 0.21666666666666667,
+    "exact": 0.26,
+    "brier": 0.1616205749424983,
+    "seconds": 0.0005385990002650942
+  },
+  {
+    "seed": 4106,
+    "cell": "0010",
+    "method": "compensatory_shared",
+    "hamming": 0.21666666666666667,
+    "exact": 0.26,
+    "brier": 0.15473877067012098,
+    "seconds": 0.0004565460003504995
+  },
+  {
+    "seed": 4106,
+    "cell": "0010",
+    "method": "pairwise_frozen",
+    "hamming": 0.23333333333333334,
+    "exact": 0.28,
+    "brier": 0.17168395594518462,
+    "seconds": 0.0006353150001814356
+  },
+  {
+    "seed": 4106,
+    "cell": "0011",
+    "method": "hyperedge_shared",
+    "hamming": 0.25666666666666665,
+    "exact": 0.24,
+    "brier": 0.18252841642412113,
+    "seconds": 0.0005088050002086675
+  },
+  {
+    "seed": 4106,
+    "cell": "0011",
+    "method": "pairwise_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.22,
+    "brier": 0.19301092313524626,
+    "seconds": 0.0004870719999416906
+  },
+  {
+    "seed": 4106,
+    "cell": "0011",
+    "method": "compensatory_shared",
+    "hamming": 0.2633333333333333,
+    "exact": 0.24,
+    "brier": 0.18778457354470263,
+    "seconds": 0.00045140900010665064
+  },
+  {
+    "seed": 4106,
+    "cell": "0011",
+    "method": "pairwise_frozen",
+    "hamming": 0.2633333333333333,
+    "exact": 0.28,
+    "brier": 0.18603027084396204,
+    "seconds": 0.0007318699999814271
+  },
+  {
+    "seed": 4106,
+    "cell": "0100",
+    "method": "hyperedge_shared",
+    "hamming": 0.19666666666666666,
+    "exact": 0.26,
+    "brier": 0.151553368896797,
+    "seconds": 0.0006490959999609913
+  },
+  {
+    "seed": 4106,
+    "cell": "0100",
+    "method": "pairwise_shared",
+    "hamming": 0.20333333333333334,
+    "exact": 0.3,
+    "brier": 0.15775740201881097,
+    "seconds": 0.0004670220000662084
+  },
+  {
+    "seed": 4106,
+    "cell": "0100",
+    "method": "compensatory_shared",
+    "hamming": 0.22333333333333333,
+    "exact": 0.2,
+    "brier": 0.160982510056905,
+    "seconds": 0.0005053700001553807
+  },
+  {
+    "seed": 4106,
+    "cell": "0100",
+    "method": "pairwise_frozen",
+    "hamming": 0.24333333333333335,
+    "exact": 0.26,
+    "brier": 0.17236588904499758,
+    "seconds": 0.0005273629999464902
+  },
+  {
+    "seed": 4106,
+    "cell": "0101",
+    "method": "hyperedge_shared",
+    "hamming": 0.21,
+    "exact": 0.3,
+    "brier": 0.15398826923246153,
+    "seconds": 0.000744307999866578
+  },
+  {
+    "seed": 4106,
+    "cell": "0101",
+    "method": "pairwise_shared",
+    "hamming": 0.21333333333333335,
+    "exact": 0.28,
+    "brier": 0.15961319791080214,
+    "seconds": 0.0007197420000011334
+  },
+  {
+    "seed": 4106,
+    "cell": "0101",
+    "method": "compensatory_shared",
+    "hamming": 0.22333333333333333,
+    "exact": 0.26,
+    "brier": 0.16061015362220454,
+    "seconds": 0.0005011439998270362
+  },
+  {
+    "seed": 4106,
+    "cell": "0101",
+    "method": "pairwise_frozen",
+    "hamming": 0.25,
+    "exact": 0.3,
+    "brier": 0.1817972914077188,
+    "seconds": 0.0018858640000871674
+  },
+  {
+    "seed": 4106,
+    "cell": "0110",
+    "method": "hyperedge_shared",
+    "hamming": 0.19666666666666666,
+    "exact": 0.26,
+    "brier": 0.15461226437020073,
+    "seconds": 0.0005480230001921882
+  },
+  {
+    "seed": 4106,
+    "cell": "0110",
+    "method": "pairwise_shared",
+    "hamming": 0.21333333333333335,
+    "exact": 0.26,
+    "brier": 0.1663564401033929,
+    "seconds": 0.0008857309999257268
+  },
+  {
+    "seed": 4106,
+    "cell": "0110",
+    "method": "compensatory_shared",
+    "hamming": 0.22333333333333333,
+    "exact": 0.2,
+    "brier": 0.160982510056905,
+    "seconds": 0.0020643330003622395
+  },
+  {
+    "seed": 4106,
+    "cell": "0110",
+    "method": "pairwise_frozen",
+    "hamming": 0.23333333333333334,
+    "exact": 0.26,
+    "brier": 0.17154146425011121,
+    "seconds": 0.0006189299997458875
+  },
+  {
+    "seed": 4106,
+    "cell": "0111",
+    "method": "hyperedge_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.28,
+    "brier": 0.18007957541982725,
+    "seconds": 0.00047712800005683675
+  },
+  {
+    "seed": 4106,
+    "cell": "0111",
+    "method": "pairwise_shared",
+    "hamming": 0.25666666666666665,
+    "exact": 0.22,
+    "brier": 0.18158188980050474,
+    "seconds": 0.00048369700016337447
+  },
+  {
+    "seed": 4106,
+    "cell": "0111",
+    "method": "compensatory_shared",
+    "hamming": 0.25666666666666665,
+    "exact": 0.26,
+    "brier": 0.17963726089006185,
+    "seconds": 0.00044934600009582937
+  },
+  {
+    "seed": 4106,
+    "cell": "0111",
+    "method": "pairwise_frozen",
+    "hamming": 0.25,
+    "exact": 0.3,
+    "brier": 0.18514425520572755,
+    "seconds": 0.00047677599968665163
+  },
+  {
+    "seed": 4106,
+    "cell": "1000",
+    "method": "hyperedge_shared",
+    "hamming": 0.19333333333333333,
+    "exact": 0.28,
+    "brier": 0.14255231399636858,
+    "seconds": 0.0005754250000791217
+  },
+  {
+    "seed": 4106,
+    "cell": "1000",
+    "method": "pairwise_shared",
+    "hamming": 0.22333333333333333,
+    "exact": 0.26,
+    "brier": 0.1600523771730522,
+    "seconds": 0.0005381490000218037
+  },
+  {
+    "seed": 4106,
+    "cell": "1000",
+    "method": "compensatory_shared",
+    "hamming": 0.22333333333333333,
+    "exact": 0.22,
+    "brier": 0.15805960154360602,
+    "seconds": 0.0004895859997304797
+  },
+  {
+    "seed": 4106,
+    "cell": "1000",
+    "method": "pairwise_frozen",
+    "hamming": 0.24,
+    "exact": 0.26,
+    "brier": 0.1696612353673695,
+    "seconds": 0.0004764969999087043
+  },
+  {
+    "seed": 4106,
+    "cell": "1001",
+    "method": "hyperedge_shared",
+    "hamming": 0.23,
+    "exact": 0.22,
+    "brier": 0.16110072994071908,
+    "seconds": 0.0004556950002552185
+  },
+  {
+    "seed": 4106,
+    "cell": "1001",
+    "method": "pairwise_shared",
+    "hamming": 0.26,
+    "exact": 0.18,
+    "brier": 0.1804976363966192,
+    "seconds": 0.0008122809999804304
+  },
+  {
+    "seed": 4106,
+    "cell": "1001",
+    "method": "compensatory_shared",
+    "hamming": 0.25,
+    "exact": 0.16,
+    "brier": 0.1753702405650408,
+    "seconds": 0.0005356450001272606
+  },
+  {
+    "seed": 4106,
+    "cell": "1001",
+    "method": "pairwise_frozen",
+    "hamming": 0.2733333333333333,
+    "exact": 0.24,
+    "brier": 0.19294453742642365,
+    "seconds": 0.00045478299989554216
+  },
+  {
+    "seed": 4106,
+    "cell": "1010",
+    "method": "hyperedge_shared",
+    "hamming": 0.19666666666666666,
+    "exact": 0.28,
+    "brier": 0.14401597306064762,
+    "seconds": 0.0004954749997523322
+  },
+  {
+    "seed": 4106,
+    "cell": "1010",
+    "method": "pairwise_shared",
+    "hamming": 0.23,
+    "exact": 0.24,
+    "brier": 0.16502278971440532,
+    "seconds": 0.000559420999707072
+  },
+  {
+    "seed": 4106,
+    "cell": "1010",
+    "method": "compensatory_shared",
+    "hamming": 0.22333333333333333,
+    "exact": 0.22,
+    "brier": 0.15805960154360602,
+    "seconds": 0.001241615999788337
+  },
+  {
+    "seed": 4106,
+    "cell": "1010",
+    "method": "pairwise_frozen",
+    "hamming": 0.24,
+    "exact": 0.26,
+    "brier": 0.17301439155002143,
+    "seconds": 0.0007288450001396996
+  },
+  {
+    "seed": 4106,
+    "cell": "1011",
+    "method": "hyperedge_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.18,
+    "brier": 0.18747251051135624,
+    "seconds": 0.0005284539997774118
+  },
+  {
+    "seed": 4106,
+    "cell": "1011",
+    "method": "pairwise_shared",
+    "hamming": 0.2866666666666667,
+    "exact": 0.16,
+    "brier": 0.20028128329198647,
+    "seconds": 0.000453202000244346
+  },
+  {
+    "seed": 4106,
+    "cell": "1011",
+    "method": "compensatory_shared",
+    "hamming": 0.27,
+    "exact": 0.2,
+    "brier": 0.19156089808300142,
+    "seconds": 0.0006970270001147583
+  },
+  {
+    "seed": 4106,
+    "cell": "1011",
+    "method": "pairwise_frozen",
+    "hamming": 0.27,
+    "exact": 0.26,
+    "brier": 0.1935576616102559,
+    "seconds": 0.001574397000240424
+  },
+  {
+    "seed": 4106,
+    "cell": "1100",
+    "method": "hyperedge_shared",
+    "hamming": 0.20333333333333334,
+    "exact": 0.26,
+    "brier": 0.15316219908107984,
+    "seconds": 0.0005620950000775338
+  },
+  {
+    "seed": 4106,
+    "cell": "1100",
+    "method": "pairwise_shared",
+    "hamming": 0.20333333333333334,
+    "exact": 0.3,
+    "brier": 0.15577259205307759,
+    "seconds": 0.0005335619998732
+  },
+  {
+    "seed": 4106,
+    "cell": "1100",
+    "method": "compensatory_shared",
+    "hamming": 0.22,
+    "exact": 0.2,
+    "brier": 0.158998375159218,
+    "seconds": 0.00045355100019150996
+  },
+  {
+    "seed": 4106,
+    "cell": "1100",
+    "method": "pairwise_frozen",
+    "hamming": 0.25,
+    "exact": 0.24,
+    "brier": 0.1759867559285569,
+    "seconds": 0.0008756070001254557
+  },
+  {
+    "seed": 4106,
+    "cell": "1101",
+    "method": "hyperedge_shared",
+    "hamming": 0.22333333333333333,
+    "exact": 0.26,
+    "brier": 0.1614135176683463,
+    "seconds": 0.000547622999874875
+  },
+  {
+    "seed": 4106,
+    "cell": "1101",
+    "method": "pairwise_shared",
+    "hamming": 0.22333333333333333,
+    "exact": 0.26,
+    "brier": 0.1640481160129486,
+    "seconds": 0.0006917989999237761
+  },
+  {
+    "seed": 4106,
+    "cell": "1101",
+    "method": "compensatory_shared",
+    "hamming": 0.23,
+    "exact": 0.22,
+    "brier": 0.1656070639306356,
+    "seconds": 0.0006154550001156167
+  },
+  {
+    "seed": 4106,
+    "cell": "1101",
+    "method": "pairwise_frozen",
+    "hamming": 0.2733333333333333,
+    "exact": 0.26,
+    "brier": 0.19371031632008595,
+    "seconds": 0.0005046689998380316
+  },
+  {
+    "seed": 4106,
+    "cell": "1110",
+    "method": "hyperedge_shared",
+    "hamming": 0.2,
+    "exact": 0.26,
+    "brier": 0.1539771690767518,
+    "seconds": 0.00046828399990772596
+  },
+  {
+    "seed": 4106,
+    "cell": "1110",
+    "method": "pairwise_shared",
+    "hamming": 0.21666666666666667,
+    "exact": 0.26,
+    "brier": 0.16380327285110996,
+    "seconds": 0.0005658099998981925
+  },
+  {
+    "seed": 4106,
+    "cell": "1110",
+    "method": "compensatory_shared",
+    "hamming": 0.22,
+    "exact": 0.2,
+    "brier": 0.158998375159218,
+    "seconds": 0.0004975479996573995
+  },
+  {
+    "seed": 4106,
+    "cell": "1110",
+    "method": "pairwise_frozen",
+    "hamming": 0.23666666666666666,
+    "exact": 0.24,
+    "brier": 0.1730465806637839,
+    "seconds": 0.0005062710001766391
+  },
+  {
+    "seed": 4106,
+    "cell": "1111",
+    "method": "hyperedge_shared",
+    "hamming": 0.26,
+    "exact": 0.22,
+    "brier": 0.18770691593058134,
+    "seconds": 0.0004632760001186398
+  },
+  {
+    "seed": 4106,
+    "cell": "1111",
+    "method": "pairwise_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.18,
+    "brier": 0.18993754807881877,
+    "seconds": 0.0004831270002796373
+  },
+  {
+    "seed": 4106,
+    "cell": "1111",
+    "method": "compensatory_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.24,
+    "brier": 0.18651829714486015,
+    "seconds": 0.0004487850001169136
+  },
+  {
+    "seed": 4106,
+    "cell": "1111",
+    "method": "pairwise_frozen",
+    "hamming": 0.26666666666666666,
+    "exact": 0.24,
+    "brier": 0.1981954349911677,
+    "seconds": 0.0005886149997422763
+  },
+  {
+    "seed": 4107,
+    "cell": "0000",
+    "method": "hyperedge_shared",
+    "hamming": 0.23666666666666666,
+    "exact": 0.22,
+    "brier": 0.16425442637728335,
+    "seconds": 0.0006040079997546854
+  },
+  {
+    "seed": 4107,
+    "cell": "0000",
+    "method": "pairwise_shared",
+    "hamming": 0.21666666666666667,
+    "exact": 0.26,
+    "brier": 0.1569672686507963,
+    "seconds": 0.0005315690000315954
+  },
+  {
+    "seed": 4107,
+    "cell": "0000",
+    "method": "compensatory_shared",
+    "hamming": 0.21333333333333335,
+    "exact": 0.24,
+    "brier": 0.1588567271113757,
+    "seconds": 0.0005120299997543043
+  },
+  {
+    "seed": 4107,
+    "cell": "0000",
+    "method": "pairwise_frozen",
+    "hamming": 0.16666666666666666,
+    "exact": 0.3,
+    "brier": 0.12677608619111552,
+    "seconds": 0.0030891029996382713
+  },
+  {
+    "seed": 4107,
+    "cell": "0001",
+    "method": "hyperedge_shared",
+    "hamming": 0.24,
+    "exact": 0.24,
+    "brier": 0.16005721915604124,
+    "seconds": 0.0005160160003470082
+  },
+  {
+    "seed": 4107,
+    "cell": "0001",
+    "method": "pairwise_shared",
+    "hamming": 0.20666666666666667,
+    "exact": 0.28,
+    "brier": 0.15297570660468268,
+    "seconds": 0.0004874629998994351
+  },
+  {
+    "seed": 4107,
+    "cell": "0001",
+    "method": "compensatory_shared",
+    "hamming": 0.20666666666666667,
+    "exact": 0.26,
+    "brier": 0.1525866622269289,
+    "seconds": 0.00045222000017020036
+  },
+  {
+    "seed": 4107,
+    "cell": "0001",
+    "method": "pairwise_frozen",
+    "hamming": 0.16333333333333333,
+    "exact": 0.32,
+    "brier": 0.12309392434859946,
+    "seconds": 0.0004710480002358963
+  },
+  {
+    "seed": 4107,
+    "cell": "0010",
+    "method": "hyperedge_shared",
+    "hamming": 0.24,
+    "exact": 0.22,
+    "brier": 0.16541192654766323,
+    "seconds": 0.00045803900002283626
+  },
+  {
+    "seed": 4107,
+    "cell": "0010",
+    "method": "pairwise_shared",
+    "hamming": 0.22666666666666666,
+    "exact": 0.26,
+    "brier": 0.1610928830756031,
+    "seconds": 0.000481074000163062
+  },
+  {
+    "seed": 4107,
+    "cell": "0010",
+    "method": "compensatory_shared",
+    "hamming": 0.21333333333333335,
+    "exact": 0.24,
+    "brier": 0.1588567271113757,
+    "seconds": 0.0005227060000834172
+  },
+  {
+    "seed": 4107,
+    "cell": "0010",
+    "method": "pairwise_frozen",
+    "hamming": 0.17666666666666667,
+    "exact": 0.28,
+    "brier": 0.1323484291490197,
+    "seconds": 0.000505559999965044
+  },
+  {
+    "seed": 4107,
+    "cell": "0011",
+    "method": "hyperedge_shared",
+    "hamming": 0.22333333333333333,
+    "exact": 0.3,
+    "brier": 0.15417034407995708,
+    "seconds": 0.0011950569996770355
+  },
+  {
+    "seed": 4107,
+    "cell": "0011",
+    "method": "pairwise_shared",
+    "hamming": 0.22666666666666666,
+    "exact": 0.32,
+    "brier": 0.15988512943012348,
+    "seconds": 0.0005384890000641462
+  },
+  {
+    "seed": 4107,
+    "cell": "0011",
+    "method": "compensatory_shared",
+    "hamming": 0.22,
+    "exact": 0.26,
+    "brier": 0.15199890688636147,
+    "seconds": 0.0005477930003507936
+  },
+  {
+    "seed": 4107,
+    "cell": "0011",
+    "method": "pairwise_frozen",
+    "hamming": 0.2,
+    "exact": 0.32,
+    "brier": 0.14207446107111674,
+    "seconds": 0.0007510789996558742
+  },
+  {
+    "seed": 4107,
+    "cell": "0100",
+    "method": "hyperedge_shared",
+    "hamming": 0.23333333333333334,
+    "exact": 0.22,
+    "brier": 0.16119181901371984,
+    "seconds": 0.0006907590000082564
+  },
+  {
+    "seed": 4107,
+    "cell": "0100",
+    "method": "pairwise_shared",
+    "hamming": 0.21666666666666667,
+    "exact": 0.26,
+    "brier": 0.15555042195285335,
+    "seconds": 0.0006306079999376379
+  },
+  {
+    "seed": 4107,
+    "cell": "0100",
+    "method": "compensatory_shared",
+    "hamming": 0.20333333333333334,
+    "exact": 0.24,
+    "brier": 0.15362950033703499,
+    "seconds": 0.0005121499998494983
+  },
+  {
+    "seed": 4107,
+    "cell": "0100",
+    "method": "pairwise_frozen",
+    "hamming": 0.17666666666666667,
+    "exact": 0.28,
+    "brier": 0.13473468287799673,
+    "seconds": 0.0006571580001946131
+  },
+  {
+    "seed": 4107,
+    "cell": "0101",
+    "method": "hyperedge_shared",
+    "hamming": 0.23,
+    "exact": 0.24,
+    "brier": 0.15488817969728508,
+    "seconds": 0.00048296599970854004
+  },
+  {
+    "seed": 4107,
+    "cell": "0101",
+    "method": "pairwise_shared",
+    "hamming": 0.21333333333333335,
+    "exact": 0.26,
+    "brier": 0.1530027181624546,
+    "seconds": 0.000528755000232195
+  },
+  {
+    "seed": 4107,
+    "cell": "0101",
+    "method": "compensatory_shared",
+    "hamming": 0.20333333333333334,
+    "exact": 0.24,
+    "brier": 0.15024766313432084,
+    "seconds": 0.0008925619999899936
+  },
+  {
+    "seed": 4107,
+    "cell": "0101",
+    "method": "pairwise_frozen",
+    "hamming": 0.15333333333333332,
+    "exact": 0.36,
+    "brier": 0.12233407389824033,
+    "seconds": 0.000673242000175378
+  },
+  {
+    "seed": 4107,
+    "cell": "0110",
+    "method": "hyperedge_shared",
+    "hamming": 0.24,
+    "exact": 0.22,
+    "brier": 0.16538269749632503,
+    "seconds": 0.0006142829997770605
+  },
+  {
+    "seed": 4107,
+    "cell": "0110",
+    "method": "pairwise_shared",
+    "hamming": 0.22666666666666666,
+    "exact": 0.26,
+    "brier": 0.15967603637766015,
+    "seconds": 0.00089732800006459
+  },
+  {
+    "seed": 4107,
+    "cell": "0110",
+    "method": "compensatory_shared",
+    "hamming": 0.20333333333333334,
+    "exact": 0.24,
+    "brier": 0.15362950033703499,
+    "seconds": 0.0005353439996724774
+  },
+  {
+    "seed": 4107,
+    "cell": "0110",
+    "method": "pairwise_frozen",
+    "hamming": 0.19333333333333333,
+    "exact": 0.24,
+    "brier": 0.1447228649018257,
+    "seconds": 0.0007706090000283439
+  },
+  {
+    "seed": 4107,
+    "cell": "0111",
+    "method": "hyperedge_shared",
+    "hamming": 0.21666666666666667,
+    "exact": 0.3,
+    "brier": 0.1509357666814258,
+    "seconds": 0.0006480639999608684
+  },
+  {
+    "seed": 4107,
+    "cell": "0111",
+    "method": "pairwise_shared",
+    "hamming": 0.22333333333333333,
+    "exact": 0.3,
+    "brier": 0.15663487798673692,
+    "seconds": 0.0005154549999133451
+  },
+  {
+    "seed": 4107,
+    "cell": "0111",
+    "method": "compensatory_shared",
+    "hamming": 0.21,
+    "exact": 0.24,
+    "brier": 0.14959479863946545,
+    "seconds": 0.000452300000233663
+  },
+  {
+    "seed": 4107,
+    "cell": "0111",
+    "method": "pairwise_frozen",
+    "hamming": 0.20666666666666667,
+    "exact": 0.32,
+    "brier": 0.15022259902735488,
+    "seconds": 0.0007878549999986717
+  },
+  {
+    "seed": 4107,
+    "cell": "1000",
+    "method": "hyperedge_shared",
+    "hamming": 0.24333333333333335,
+    "exact": 0.22,
+    "brier": 0.1681781720508115,
+    "seconds": 0.0006320499996945728
+  },
+  {
+    "seed": 4107,
+    "cell": "1000",
+    "method": "pairwise_shared",
+    "hamming": 0.22,
+    "exact": 0.26,
+    "brier": 0.1580006804704496,
+    "seconds": 0.0004780279996339232
+  },
+  {
+    "seed": 4107,
+    "cell": "1000",
+    "method": "compensatory_shared",
+    "hamming": 0.22,
+    "exact": 0.24,
+    "brier": 0.15851777617270127,
+    "seconds": 0.0006786000003558001
+  },
+  {
+    "seed": 4107,
+    "cell": "1000",
+    "method": "pairwise_frozen",
+    "hamming": 0.17666666666666667,
+    "exact": 0.3,
+    "brier": 0.13036406059499175,
+    "seconds": 0.0005005130001336511
+  },
+  {
+    "seed": 4107,
+    "cell": "1001",
+    "method": "hyperedge_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.24,
+    "brier": 0.1650160463579359,
+    "seconds": 0.0005051890002505388
+  },
+  {
+    "seed": 4107,
+    "cell": "1001",
+    "method": "pairwise_shared",
+    "hamming": 0.21,
+    "exact": 0.28,
+    "brier": 0.15481413823579718,
+    "seconds": 0.000657567999951425
+  },
+  {
+    "seed": 4107,
+    "cell": "1001",
+    "method": "compensatory_shared",
+    "hamming": 0.21333333333333335,
+    "exact": 0.26,
+    "brier": 0.15305273109971568,
+    "seconds": 0.00045837900006517884
+  },
+  {
+    "seed": 4107,
+    "cell": "1001",
+    "method": "pairwise_frozen",
+    "hamming": 0.17333333333333334,
+    "exact": 0.32,
+    "brier": 0.12706818443527165,
+    "seconds": 0.0004772580000462767
+  },
+  {
+    "seed": 4107,
+    "cell": "1010",
+    "method": "hyperedge_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.22,
+    "brier": 0.1693356722211914,
+    "seconds": 0.0004571869999381306
+  },
+  {
+    "seed": 4107,
+    "cell": "1010",
+    "method": "pairwise_shared",
+    "hamming": 0.23,
+    "exact": 0.26,
+    "brier": 0.1621262948952564,
+    "seconds": 0.0006119599997873593
+  },
+  {
+    "seed": 4107,
+    "cell": "1010",
+    "method": "compensatory_shared",
+    "hamming": 0.22,
+    "exact": 0.24,
+    "brier": 0.15851777617270127,
+    "seconds": 0.0006594409996978357
+  },
+  {
+    "seed": 4107,
+    "cell": "1010",
+    "method": "pairwise_frozen",
+    "hamming": 0.18666666666666668,
+    "exact": 0.28,
+    "brier": 0.13593640355289593,
+    "seconds": 0.0005295060000207741
+  },
+  {
+    "seed": 4107,
+    "cell": "1011",
+    "method": "hyperedge_shared",
+    "hamming": 0.23,
+    "exact": 0.3,
+    "brier": 0.15999467156554792,
+    "seconds": 0.0007357159997809504
+  },
+  {
+    "seed": 4107,
+    "cell": "1011",
+    "method": "pairwise_shared",
+    "hamming": 0.21333333333333335,
+    "exact": 0.32,
+    "brier": 0.15414251077550697,
+    "seconds": 0.0004863009999098722
+  },
+  {
+    "seed": 4107,
+    "cell": "1011",
+    "method": "compensatory_shared",
+    "hamming": 0.21333333333333335,
+    "exact": 0.26,
+    "brier": 0.1481128441506626,
+    "seconds": 0.000506531000155519
+  },
+  {
+    "seed": 4107,
+    "cell": "1011",
+    "method": "pairwise_frozen",
+    "hamming": 0.21333333333333335,
+    "exact": 0.32,
+    "brier": 0.1482471807754727,
+    "seconds": 0.00045798800010743435
+  },
+  {
+    "seed": 4107,
+    "cell": "1100",
+    "method": "hyperedge_shared",
+    "hamming": 0.23666666666666666,
+    "exact": 0.24,
+    "brier": 0.16265301911646893,
+    "seconds": 0.0005104470001242589
+  },
+  {
+    "seed": 4107,
+    "cell": "1100",
+    "method": "pairwise_shared",
+    "hamming": 0.22,
+    "exact": 0.26,
+    "brier": 0.15593302655230792,
+    "seconds": 0.0004924710001432686
+  },
+  {
+    "seed": 4107,
+    "cell": "1100",
+    "method": "compensatory_shared",
+    "hamming": 0.22,
+    "exact": 0.24,
+    "brier": 0.1576373199050078,
+    "seconds": 0.0005108880000079807
+  },
+  {
+    "seed": 4107,
+    "cell": "1100",
+    "method": "pairwise_frozen",
+    "hamming": 0.18666666666666668,
+    "exact": 0.28,
+    "brier": 0.13612774637153469,
+    "seconds": 0.0006132420003268635
+  },
+  {
+    "seed": 4107,
+    "cell": "1101",
+    "method": "hyperedge_shared",
+    "hamming": 0.24,
+    "exact": 0.24,
+    "brier": 0.1606581148130062,
+    "seconds": 0.0005563860004258459
+  },
+  {
+    "seed": 4107,
+    "cell": "1101",
+    "method": "pairwise_shared",
+    "hamming": 0.21666666666666667,
+    "exact": 0.26,
+    "brier": 0.1535790342514475,
+    "seconds": 0.0007850800002415781
+  },
+  {
+    "seed": 4107,
+    "cell": "1101",
+    "method": "compensatory_shared",
+    "hamming": 0.21333333333333335,
+    "exact": 0.24,
+    "brier": 0.15107121106237245,
+    "seconds": 0.0004948040000272158
+  },
+  {
+    "seed": 4107,
+    "cell": "1101",
+    "method": "pairwise_frozen",
+    "hamming": 0.16666666666666666,
+    "exact": 0.36,
+    "brier": 0.12662859764473505,
+    "seconds": 0.0006095170001572114
+  },
+  {
+    "seed": 4107,
+    "cell": "1110",
+    "method": "hyperedge_shared",
+    "hamming": 0.24333333333333335,
+    "exact": 0.24,
+    "brier": 0.1668438975990741,
+    "seconds": 0.0010015759999078
+  },
+  {
+    "seed": 4107,
+    "cell": "1110",
+    "method": "pairwise_shared",
+    "hamming": 0.23,
+    "exact": 0.26,
+    "brier": 0.16005864097711472,
+    "seconds": 0.0005130509998707566
+  },
+  {
+    "seed": 4107,
+    "cell": "1110",
+    "method": "compensatory_shared",
+    "hamming": 0.22,
+    "exact": 0.24,
+    "brier": 0.1576373199050078,
+    "seconds": 0.0006117199995969713
+  },
+  {
+    "seed": 4107,
+    "cell": "1110",
+    "method": "pairwise_frozen",
+    "hamming": 0.20333333333333334,
+    "exact": 0.24,
+    "brier": 0.14611592839536366,
+    "seconds": 0.000730236999970657
+  },
+  {
+    "seed": 4107,
+    "cell": "1111",
+    "method": "hyperedge_shared",
+    "hamming": 0.22666666666666666,
+    "exact": 0.3,
+    "brier": 0.1575712020808431,
+    "seconds": 0.0006242979998205556
+  },
+  {
+    "seed": 4107,
+    "cell": "1111",
+    "method": "pairwise_shared",
+    "hamming": 0.21,
+    "exact": 0.3,
+    "brier": 0.14963014378999887,
+    "seconds": 0.000582996000048297
+  },
+  {
+    "seed": 4107,
+    "cell": "1111",
+    "method": "compensatory_shared",
+    "hamming": 0.20666666666666667,
+    "exact": 0.24,
+    "brier": 0.14606621495903138,
+    "seconds": 0.0005205319998822233
+  },
+  {
+    "seed": 4107,
+    "cell": "1111",
+    "method": "pairwise_frozen",
+    "hamming": 0.22333333333333333,
+    "exact": 0.32,
+    "brier": 0.15671558239153338,
+    "seconds": 0.0004626650002137467
+  },
+  {
+    "seed": 4108,
+    "cell": "0000",
+    "method": "hyperedge_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.16,
+    "brier": 0.18039083791103905,
+    "seconds": 0.00048531899983572657
+  },
+  {
+    "seed": 4108,
+    "cell": "0000",
+    "method": "pairwise_shared",
+    "hamming": 0.26,
+    "exact": 0.12,
+    "brier": 0.18005199532608773,
+    "seconds": 0.0005506279999281105
+  },
+  {
+    "seed": 4108,
+    "cell": "0000",
+    "method": "compensatory_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.12,
+    "brier": 0.18518419604772754,
+    "seconds": 0.0005970879997221346
+  },
+  {
+    "seed": 4108,
+    "cell": "0000",
+    "method": "pairwise_frozen",
+    "hamming": 0.25666666666666665,
+    "exact": 0.18,
+    "brier": 0.1868321679957619,
+    "seconds": 0.0008808739999039972
+  },
+  {
+    "seed": 4108,
+    "cell": "0001",
+    "method": "hyperedge_shared",
+    "hamming": 0.27,
+    "exact": 0.14,
+    "brier": 0.18001474985719204,
+    "seconds": 0.0005602829996860237
+  },
+  {
+    "seed": 4108,
+    "cell": "0001",
+    "method": "pairwise_shared",
+    "hamming": 0.25,
+    "exact": 0.18,
+    "brier": 0.1768481061522373,
+    "seconds": 0.00046330699979080237
+  },
+  {
+    "seed": 4108,
+    "cell": "0001",
+    "method": "compensatory_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.14,
+    "brier": 0.18353515020968797,
+    "seconds": 0.0006659809996563126
+  },
+  {
+    "seed": 4108,
+    "cell": "0001",
+    "method": "pairwise_frozen",
+    "hamming": 0.23,
+    "exact": 0.22,
+    "brier": 0.1696043283756495,
+    "seconds": 0.00046148399997036904
+  },
+  {
+    "seed": 4108,
+    "cell": "0010",
+    "method": "hyperedge_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.16,
+    "brier": 0.18039083791103905,
+    "seconds": 0.0006325609997475112
+  },
+  {
+    "seed": 4108,
+    "cell": "0010",
+    "method": "pairwise_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.12,
+    "brier": 0.18155498110931098,
+    "seconds": 0.0005076430002191046
+  },
+  {
+    "seed": 4108,
+    "cell": "0010",
+    "method": "compensatory_shared",
+    "hamming": 0.2633333333333333,
+    "exact": 0.12,
+    "brier": 0.18475114017377817,
+    "seconds": 0.001171521000287612
+  },
+  {
+    "seed": 4108,
+    "cell": "0010",
+    "method": "pairwise_frozen",
+    "hamming": 0.26666666666666666,
+    "exact": 0.14,
+    "brier": 0.19641550953990716,
+    "seconds": 0.0005981389999760722
+  },
+  {
+    "seed": 4108,
+    "cell": "0011",
+    "method": "hyperedge_shared",
+    "hamming": 0.27,
+    "exact": 0.18,
+    "brier": 0.19113977234584278,
+    "seconds": 0.0008267029998023645
+  },
+  {
+    "seed": 4108,
+    "cell": "0011",
+    "method": "pairwise_shared",
+    "hamming": 0.26,
+    "exact": 0.18,
+    "brier": 0.18981339156516866,
+    "seconds": 0.0005559059995903226
+  },
+  {
+    "seed": 4108,
+    "cell": "0011",
+    "method": "compensatory_shared",
+    "hamming": 0.25666666666666665,
+    "exact": 0.16,
+    "brier": 0.18625086404179111,
+    "seconds": 0.00045262000003276626
+  },
+  {
+    "seed": 4108,
+    "cell": "0011",
+    "method": "pairwise_frozen",
+    "hamming": 0.25,
+    "exact": 0.2,
+    "brier": 0.18853513414672102,
+    "seconds": 0.0005804320003335306
+  },
+  {
+    "seed": 4108,
+    "cell": "0100",
+    "method": "hyperedge_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.18,
+    "brier": 0.18790214181207152,
+    "seconds": 0.0005094859998280299
+  },
+  {
+    "seed": 4108,
+    "cell": "0100",
+    "method": "pairwise_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.14,
+    "brier": 0.1840527319940403,
+    "seconds": 0.0005210740000620717
+  },
+  {
+    "seed": 4108,
+    "cell": "0100",
+    "method": "compensatory_shared",
+    "hamming": 0.27,
+    "exact": 0.14,
+    "brier": 0.18893782822017047,
+    "seconds": 0.0006145130000732024
+  },
+  {
+    "seed": 4108,
+    "cell": "0100",
+    "method": "pairwise_frozen",
+    "hamming": 0.27,
+    "exact": 0.14,
+    "brier": 0.19898790923075654,
+    "seconds": 0.0004739930000141612
+  },
+  {
+    "seed": 4108,
+    "cell": "0101",
+    "method": "hyperedge_shared",
+    "hamming": 0.28,
+    "exact": 0.14,
+    "brier": 0.1896916998903311,
+    "seconds": 0.0004892349998044665
+  },
+  {
+    "seed": 4108,
+    "cell": "0101",
+    "method": "pairwise_shared",
+    "hamming": 0.2633333333333333,
+    "exact": 0.18,
+    "brier": 0.18007000718480773,
+    "seconds": 0.0004484940000111237
+  },
+  {
+    "seed": 4108,
+    "cell": "0101",
+    "method": "compensatory_shared",
+    "hamming": 0.28,
+    "exact": 0.14,
+    "brier": 0.19212028837925169,
+    "seconds": 0.0006433670000660641
+  },
+  {
+    "seed": 4108,
+    "cell": "0101",
+    "method": "pairwise_frozen",
+    "hamming": 0.23666666666666666,
+    "exact": 0.2,
+    "brier": 0.17372430290786775,
+    "seconds": 0.0007691159999012598
+  },
+  {
+    "seed": 4108,
+    "cell": "0110",
+    "method": "hyperedge_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.18,
+    "brier": 0.18790214181207152,
+    "seconds": 0.00047216999973898055
+  },
+  {
+    "seed": 4108,
+    "cell": "0110",
+    "method": "pairwise_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.14,
+    "brier": 0.1855557177772635,
+    "seconds": 0.0004832360000364133
+  },
+  {
+    "seed": 4108,
+    "cell": "0110",
+    "method": "compensatory_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.14,
+    "brier": 0.1885047723462211,
+    "seconds": 0.0004441880000740639
+  },
+  {
+    "seed": 4108,
+    "cell": "0110",
+    "method": "pairwise_frozen",
+    "hamming": 0.28,
+    "exact": 0.12,
+    "brier": 0.2082967630239834,
+    "seconds": 0.0004881239997303055
+  },
+  {
+    "seed": 4108,
+    "cell": "0111",
+    "method": "hyperedge_shared",
+    "hamming": 0.27666666666666667,
+    "exact": 0.16,
+    "brier": 0.199721938013787,
+    "seconds": 0.00045102800004315213
+  },
+  {
+    "seed": 4108,
+    "cell": "0111",
+    "method": "pairwise_shared",
+    "hamming": 0.27,
+    "exact": 0.18,
+    "brier": 0.19280453296330707,
+    "seconds": 0.000515815000198927
+  },
+  {
+    "seed": 4108,
+    "cell": "0111",
+    "method": "compensatory_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.16,
+    "brier": 0.1958348138882062,
+    "seconds": 0.0004515880000326433
+  },
+  {
+    "seed": 4108,
+    "cell": "0111",
+    "method": "pairwise_frozen",
+    "hamming": 0.25333333333333335,
+    "exact": 0.2,
+    "brier": 0.19137399067291658,
+    "seconds": 0.0005008629996154923
+  },
+  {
+    "seed": 4108,
+    "cell": "1000",
+    "method": "hyperedge_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.16,
+    "brier": 0.1833829939214936,
+    "seconds": 0.0005777989999842248
+  },
+  {
+    "seed": 4108,
+    "cell": "1000",
+    "method": "pairwise_shared",
+    "hamming": 0.26,
+    "exact": 0.12,
+    "brier": 0.18206529511706349,
+    "seconds": 0.0005324499998096144
+  },
+  {
+    "seed": 4108,
+    "cell": "1000",
+    "method": "compensatory_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.12,
+    "brier": 0.1869614661806747,
+    "seconds": 0.000574373999825184
+  },
+  {
+    "seed": 4108,
+    "cell": "1000",
+    "method": "pairwise_frozen",
+    "hamming": 0.25666666666666665,
+    "exact": 0.18,
+    "brier": 0.18992387945562622,
+    "seconds": 0.0004985499999747844
+  },
+  {
+    "seed": 4108,
+    "cell": "1001",
+    "method": "hyperedge_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.12,
+    "brier": 0.18396063585647937,
+    "seconds": 0.00045362199989540386
+  },
+  {
+    "seed": 4108,
+    "cell": "1001",
+    "method": "pairwise_shared",
+    "hamming": 0.25333333333333335,
+    "exact": 0.18,
+    "brier": 0.18063865310124824,
+    "seconds": 0.0006074729999454576
+  },
+  {
+    "seed": 4108,
+    "cell": "1001",
+    "method": "compensatory_shared",
+    "hamming": 0.27,
+    "exact": 0.14,
+    "brier": 0.1870896675006703,
+    "seconds": 0.0004979380000804667
+  },
+  {
+    "seed": 4108,
+    "cell": "1001",
+    "method": "pairwise_frozen",
+    "hamming": 0.23333333333333334,
+    "exact": 0.22,
+    "brier": 0.17485604618873563,
+    "seconds": 0.0004915389999951003
+  },
+  {
+    "seed": 4108,
+    "cell": "1010",
+    "method": "hyperedge_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.16,
+    "brier": 0.1833829939214936,
+    "seconds": 0.0004818749998776184
+  },
+  {
+    "seed": 4108,
+    "cell": "1010",
+    "method": "pairwise_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.12,
+    "brier": 0.18356828090028676,
+    "seconds": 0.0005610739999610814
+  },
+  {
+    "seed": 4108,
+    "cell": "1010",
+    "method": "compensatory_shared",
+    "hamming": 0.2633333333333333,
+    "exact": 0.12,
+    "brier": 0.18652841030672535,
+    "seconds": 0.0005062910004198784
+  },
+  {
+    "seed": 4108,
+    "cell": "1010",
+    "method": "pairwise_frozen",
+    "hamming": 0.26666666666666666,
+    "exact": 0.14,
+    "brier": 0.19950722099977147,
+    "seconds": 0.000597937999827991
+  },
+  {
+    "seed": 4108,
+    "cell": "1011",
+    "method": "hyperedge_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.16,
+    "brier": 0.19507989191394254,
+    "seconds": 0.0005270719998407003
+  },
+  {
+    "seed": 4108,
+    "cell": "1011",
+    "method": "pairwise_shared",
+    "hamming": 0.2633333333333333,
+    "exact": 0.18,
+    "brier": 0.19366956642807281,
+    "seconds": 0.0004883239998889621
+  },
+  {
+    "seed": 4108,
+    "cell": "1011",
+    "method": "compensatory_shared",
+    "hamming": 0.26,
+    "exact": 0.16,
+    "brier": 0.19010703890469524,
+    "seconds": 0.00047168900027827476
+  },
+  {
+    "seed": 4108,
+    "cell": "1011",
+    "method": "pairwise_frozen",
+    "hamming": 0.25333333333333335,
+    "exact": 0.2,
+    "brier": 0.19404334939127732,
+    "seconds": 0.0004436969998096174
+  },
+  {
+    "seed": 4108,
+    "cell": "1100",
+    "method": "hyperedge_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.18,
+    "brier": 0.1846393320084405,
+    "seconds": 0.0005787899999631918
+  },
+  {
+    "seed": 4108,
+    "cell": "1100",
+    "method": "pairwise_shared",
+    "hamming": 0.26,
+    "exact": 0.14,
+    "brier": 0.1799167176827436,
+    "seconds": 0.000458769999568176
+  },
+  {
+    "seed": 4108,
+    "cell": "1100",
+    "method": "compensatory_shared",
+    "hamming": 0.2633333333333333,
+    "exact": 0.14,
+    "brier": 0.18569783411416466,
+    "seconds": 0.0005734219998885237
+  },
+  {
+    "seed": 4108,
+    "cell": "1100",
+    "method": "pairwise_frozen",
+    "hamming": 0.26,
+    "exact": 0.16,
+    "brier": 0.19303201268219652,
+    "seconds": 0.00045128900001145666
+  },
+  {
+    "seed": 4108,
+    "cell": "1101",
+    "method": "hyperedge_shared",
+    "hamming": 0.27666666666666667,
+    "exact": 0.14,
+    "brier": 0.18907163264094326,
+    "seconds": 0.0005167969998183253
+  },
+  {
+    "seed": 4108,
+    "cell": "1101",
+    "method": "pairwise_shared",
+    "hamming": 0.26,
+    "exact": 0.2,
+    "brier": 0.18002486291342,
+    "seconds": 0.0004973880004399689
+  },
+  {
+    "seed": 4108,
+    "cell": "1101",
+    "method": "compensatory_shared",
+    "hamming": 0.27666666666666667,
+    "exact": 0.14,
+    "brier": 0.19126308211962348,
+    "seconds": 0.00046886499967513373
+  },
+  {
+    "seed": 4108,
+    "cell": "1101",
+    "method": "pairwise_frozen",
+    "hamming": 0.23333333333333334,
+    "exact": 0.22,
+    "brier": 0.1738917406073579,
+    "seconds": 0.0004442079998625559
+  },
+  {
+    "seed": 4108,
+    "cell": "1110",
+    "method": "hyperedge_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.18,
+    "brier": 0.1846393320084405,
+    "seconds": 0.0004781390002790431
+  },
+  {
+    "seed": 4108,
+    "cell": "1110",
+    "method": "pairwise_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.14,
+    "brier": 0.18141970346596684,
+    "seconds": 0.000738691000151448
+  },
+  {
+    "seed": 4108,
+    "cell": "1110",
+    "method": "compensatory_shared",
+    "hamming": 0.26,
+    "exact": 0.14,
+    "brier": 0.18526477824021526,
+    "seconds": 0.0004620549998435308
+  },
+  {
+    "seed": 4108,
+    "cell": "1110",
+    "method": "pairwise_frozen",
+    "hamming": 0.27,
+    "exact": 0.14,
+    "brier": 0.20398737161678918,
+    "seconds": 0.0004938719998790475
+  },
+  {
+    "seed": 4108,
+    "cell": "1111",
+    "method": "hyperedge_shared",
+    "hamming": 0.2733333333333333,
+    "exact": 0.16,
+    "brier": 0.1990961043332116,
+    "seconds": 0.0008147849998749734
+  },
+  {
+    "seed": 4108,
+    "cell": "1111",
+    "method": "pairwise_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.2,
+    "brier": 0.1928250166058125,
+    "seconds": 0.0006017350001457089
+  },
+  {
+    "seed": 4108,
+    "cell": "1111",
+    "method": "compensatory_shared",
+    "hamming": 0.27,
+    "exact": 0.16,
+    "brier": 0.1952792652004998,
+    "seconds": 0.000593292000303336
+  },
+  {
+    "seed": 4108,
+    "cell": "1111",
+    "method": "pairwise_frozen",
+    "hamming": 0.25,
+    "exact": 0.22,
+    "brier": 0.19179792580387692,
+    "seconds": 0.00046966599984443747
+  },
+  {
+    "seed": 4109,
+    "cell": "0000",
+    "method": "hyperedge_shared",
+    "hamming": 0.26,
+    "exact": 0.2,
+    "brier": 0.18083737587871704,
+    "seconds": 0.0005620649999400484
+  },
+  {
+    "seed": 4109,
+    "cell": "0000",
+    "method": "pairwise_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.18,
+    "brier": 0.18227816304934769,
+    "seconds": 0.0005376180001803732
+  },
+  {
+    "seed": 4109,
+    "cell": "0000",
+    "method": "compensatory_shared",
+    "hamming": 0.25,
+    "exact": 0.2,
+    "brier": 0.17500500396524038,
+    "seconds": 0.0004987000002074637
+  },
+  {
+    "seed": 4109,
+    "cell": "0000",
+    "method": "pairwise_frozen",
+    "hamming": 0.23333333333333334,
+    "exact": 0.24,
+    "brier": 0.17123877254228545,
+    "seconds": 0.000692871999945055
+  },
+  {
+    "seed": 4109,
+    "cell": "0001",
+    "method": "hyperedge_shared",
+    "hamming": 0.25333333333333335,
+    "exact": 0.24,
+    "brier": 0.1733460376859124,
+    "seconds": 0.000510317000134819
+  },
+  {
+    "seed": 4109,
+    "cell": "0001",
+    "method": "pairwise_shared",
+    "hamming": 0.22666666666666666,
+    "exact": 0.28,
+    "brier": 0.16740301733921753,
+    "seconds": 0.0006396720000338973
+  },
+  {
+    "seed": 4109,
+    "cell": "0001",
+    "method": "compensatory_shared",
+    "hamming": 0.24333333333333335,
+    "exact": 0.24,
+    "brier": 0.17067256199519937,
+    "seconds": 0.0005029859999012842
+  },
+  {
+    "seed": 4109,
+    "cell": "0001",
+    "method": "pairwise_frozen",
+    "hamming": 0.22666666666666666,
+    "exact": 0.24,
+    "brier": 0.15723821693875537,
+    "seconds": 0.0004553039998427266
+  },
+  {
+    "seed": 4109,
+    "cell": "0010",
+    "method": "hyperedge_shared",
+    "hamming": 0.26,
+    "exact": 0.2,
+    "brier": 0.18377449704319715,
+    "seconds": 0.0005562870001085685
+  },
+  {
+    "seed": 4109,
+    "cell": "0010",
+    "method": "pairwise_shared",
+    "hamming": 0.25,
+    "exact": 0.18,
+    "brier": 0.18515456721096013,
+    "seconds": 0.0005168069997125713
+  },
+  {
+    "seed": 4109,
+    "cell": "0010",
+    "method": "compensatory_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.2,
+    "brier": 0.17419023554418767,
+    "seconds": 0.0005153550000613905
+  },
+  {
+    "seed": 4109,
+    "cell": "0010",
+    "method": "pairwise_frozen",
+    "hamming": 0.24333333333333335,
+    "exact": 0.22,
+    "brier": 0.1797745501634517,
+    "seconds": 0.0009637590001148055
+  },
+  {
+    "seed": 4109,
+    "cell": "0011",
+    "method": "hyperedge_shared",
+    "hamming": 0.25666666666666665,
+    "exact": 0.24,
+    "brier": 0.18073755328237118,
+    "seconds": 0.0007732330000180809
+  },
+  {
+    "seed": 4109,
+    "cell": "0011",
+    "method": "pairwise_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.26,
+    "brier": 0.17331399662624272,
+    "seconds": 0.0008758459998716717
+  },
+  {
+    "seed": 4109,
+    "cell": "0011",
+    "method": "compensatory_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.22,
+    "brier": 0.17302530954111145,
+    "seconds": 0.0006558860000041022
+  },
+  {
+    "seed": 4109,
+    "cell": "0011",
+    "method": "pairwise_frozen",
+    "hamming": 0.25333333333333335,
+    "exact": 0.22,
+    "brier": 0.18356088133710954,
+    "seconds": 0.0005322599999999511
+  },
+  {
+    "seed": 4109,
+    "cell": "0100",
+    "method": "hyperedge_shared",
+    "hamming": 0.2633333333333333,
+    "exact": 0.18,
+    "brier": 0.1860276055690023,
+    "seconds": 0.0004694760000347742
+  },
+  {
+    "seed": 4109,
+    "cell": "0100",
+    "method": "pairwise_shared",
+    "hamming": 0.25,
+    "exact": 0.16,
+    "brier": 0.18338013794752434,
+    "seconds": 0.0004935120000482129
+  },
+  {
+    "seed": 4109,
+    "cell": "0100",
+    "method": "compensatory_shared",
+    "hamming": 0.25333333333333335,
+    "exact": 0.18,
+    "brier": 0.1774276855668537,
+    "seconds": 0.0006148639999992156
+  },
+  {
+    "seed": 4109,
+    "cell": "0100",
+    "method": "pairwise_frozen",
+    "hamming": 0.23666666666666666,
+    "exact": 0.22,
+    "brier": 0.1736210289549858,
+    "seconds": 0.0005064720003247203
+  },
+  {
+    "seed": 4109,
+    "cell": "0101",
+    "method": "hyperedge_shared",
+    "hamming": 0.25666666666666665,
+    "exact": 0.2,
+    "brier": 0.17863067812411723,
+    "seconds": 0.0004882439998254995
+  },
+  {
+    "seed": 4109,
+    "cell": "0101",
+    "method": "pairwise_shared",
+    "hamming": 0.23,
+    "exact": 0.24,
+    "brier": 0.17179194575285212,
+    "seconds": 0.0005939430002399604
+  },
+  {
+    "seed": 4109,
+    "cell": "0101",
+    "method": "compensatory_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.2,
+    "brier": 0.17141570424336852,
+    "seconds": 0.0005568569999923056
+  },
+  {
+    "seed": 4109,
+    "cell": "0101",
+    "method": "pairwise_frozen",
+    "hamming": 0.23,
+    "exact": 0.22,
+    "brier": 0.16055211481309173,
+    "seconds": 0.0005482139999912761
+  },
+  {
+    "seed": 4109,
+    "cell": "0110",
+    "method": "hyperedge_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.18,
+    "brier": 0.19023190630549963,
+    "seconds": 0.000559780999992654
+  },
+  {
+    "seed": 4109,
+    "cell": "0110",
+    "method": "pairwise_shared",
+    "hamming": 0.25666666666666665,
+    "exact": 0.16,
+    "brier": 0.18729865673114812,
+    "seconds": 0.00045397199983199243
+  },
+  {
+    "seed": 4109,
+    "cell": "0110",
+    "method": "compensatory_shared",
+    "hamming": 0.25,
+    "exact": 0.18,
+    "brier": 0.17661291714580096,
+    "seconds": 0.0005775179997726809
+  },
+  {
+    "seed": 4109,
+    "cell": "0110",
+    "method": "pairwise_frozen",
+    "hamming": 0.24666666666666667,
+    "exact": 0.2,
+    "brier": 0.18337711369850737,
+    "seconds": 0.0004677530000662955
+  },
+  {
+    "seed": 4109,
+    "cell": "0111",
+    "method": "hyperedge_shared",
+    "hamming": 0.26,
+    "exact": 0.22,
+    "brier": 0.18420812055447985,
+    "seconds": 0.0006336629999168508
+  },
+  {
+    "seed": 4109,
+    "cell": "0111",
+    "method": "pairwise_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.24,
+    "brier": 0.17458802508889326,
+    "seconds": 0.0005723200001739315
+  },
+  {
+    "seed": 4109,
+    "cell": "0111",
+    "method": "compensatory_shared",
+    "hamming": 0.25,
+    "exact": 0.18,
+    "brier": 0.17376845178928066,
+    "seconds": 0.0004610030000549159
+  },
+  {
+    "seed": 4109,
+    "cell": "0111",
+    "method": "pairwise_frozen",
+    "hamming": 0.25,
+    "exact": 0.2,
+    "brier": 0.18297133158383608,
+    "seconds": 0.0006586499998775253
+  },
+  {
+    "seed": 4109,
+    "cell": "1000",
+    "method": "hyperedge_shared",
+    "hamming": 0.2633333333333333,
+    "exact": 0.18,
+    "brier": 0.18503491326401705,
+    "seconds": 0.00047377199962284067
+  },
+  {
+    "seed": 4109,
+    "cell": "1000",
+    "method": "pairwise_shared",
+    "hamming": 0.25666666666666665,
+    "exact": 0.16,
+    "brier": 0.1848135557569403,
+    "seconds": 0.0005059810000602738
+  },
+  {
+    "seed": 4109,
+    "cell": "1000",
+    "method": "compensatory_shared",
+    "hamming": 0.25333333333333335,
+    "exact": 0.18,
+    "brier": 0.1777015035448034,
+    "seconds": 0.0005459710000650375
+  },
+  {
+    "seed": 4109,
+    "cell": "1000",
+    "method": "pairwise_frozen",
+    "hamming": 0.23333333333333334,
+    "exact": 0.22,
+    "brier": 0.17193167892597724,
+    "seconds": 0.0005029960002502776
+  },
+  {
+    "seed": 4109,
+    "cell": "1001",
+    "method": "hyperedge_shared",
+    "hamming": 0.25666666666666665,
+    "exact": 0.22,
+    "brier": 0.1758927564833727,
+    "seconds": 0.0004881239997303055
+  },
+  {
+    "seed": 4109,
+    "cell": "1001",
+    "method": "pairwise_shared",
+    "hamming": 0.23,
+    "exact": 0.26,
+    "brier": 0.16972142318793124,
+    "seconds": 0.0004766170000038983
+  },
+  {
+    "seed": 4109,
+    "cell": "1001",
+    "method": "compensatory_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.22,
+    "brier": 0.17299096784391305,
+    "seconds": 0.0006498460002148931
+  },
+  {
+    "seed": 4109,
+    "cell": "1001",
+    "method": "pairwise_frozen",
+    "hamming": 0.23,
+    "exact": 0.22,
+    "brier": 0.1601126106928623,
+    "seconds": 0.0005764570000792446
+  },
+  {
+    "seed": 4109,
+    "cell": "1010",
+    "method": "hyperedge_shared",
+    "hamming": 0.2633333333333333,
+    "exact": 0.18,
+    "brier": 0.18797203442849716,
+    "seconds": 0.0008035579999159381
+  },
+  {
+    "seed": 4109,
+    "cell": "1010",
+    "method": "pairwise_shared",
+    "hamming": 0.25666666666666665,
+    "exact": 0.16,
+    "brier": 0.1898186494279013,
+    "seconds": 0.0004643070001293381
+  },
+  {
+    "seed": 4109,
+    "cell": "1010",
+    "method": "compensatory_shared",
+    "hamming": 0.25,
+    "exact": 0.18,
+    "brier": 0.1768867351237507,
+    "seconds": 0.0005926300000282936
+  },
+  {
+    "seed": 4109,
+    "cell": "1010",
+    "method": "pairwise_frozen",
+    "hamming": 0.24333333333333335,
+    "exact": 0.2,
+    "brier": 0.1804126026534148,
+    "seconds": 0.0005750140003328852
+  },
+  {
+    "seed": 4109,
+    "cell": "1011",
+    "method": "hyperedge_shared",
+    "hamming": 0.26,
+    "exact": 0.22,
+    "brier": 0.18328427207983147,
+    "seconds": 0.0005013530003452615
+  },
+  {
+    "seed": 4109,
+    "cell": "1011",
+    "method": "pairwise_shared",
+    "hamming": 0.25,
+    "exact": 0.24,
+    "brier": 0.17563240247495643,
+    "seconds": 0.0007478039997295127
+  },
+  {
+    "seed": 4109,
+    "cell": "1011",
+    "method": "compensatory_shared",
+    "hamming": 0.25,
+    "exact": 0.2,
+    "brier": 0.17534371538982516,
+    "seconds": 0.0004544630000964389
+  },
+  {
+    "seed": 4109,
+    "cell": "1011",
+    "method": "pairwise_frozen",
+    "hamming": 0.25666666666666665,
+    "exact": 0.2,
+    "brier": 0.1864352750912165,
+    "seconds": 0.0004939620002915035
+  },
+  {
+    "seed": 4109,
+    "cell": "1100",
+    "method": "hyperedge_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.16,
+    "brier": 0.1890878908215817,
+    "seconds": 0.000588405000144121
+  },
+  {
+    "seed": 4109,
+    "cell": "1100",
+    "method": "pairwise_shared",
+    "hamming": 0.2633333333333333,
+    "exact": 0.14,
+    "brier": 0.18659143905853204,
+    "seconds": 0.0005894260002605733
+  },
+  {
+    "seed": 4109,
+    "cell": "1100",
+    "method": "compensatory_shared",
+    "hamming": 0.25666666666666665,
+    "exact": 0.18,
+    "brier": 0.17966542388259707,
+    "seconds": 0.0005376389999582898
+  },
+  {
+    "seed": 4109,
+    "cell": "1100",
+    "method": "pairwise_frozen",
+    "hamming": 0.23333333333333334,
+    "exact": 0.22,
+    "brier": 0.1722055363755176,
+    "seconds": 0.0005674429999089625
+  },
+  {
+    "seed": 4109,
+    "cell": "1101",
+    "method": "hyperedge_shared",
+    "hamming": 0.2633333333333333,
+    "exact": 0.2,
+    "brier": 0.18107716567080068,
+    "seconds": 0.0007127410003704426
+  },
+  {
+    "seed": 4109,
+    "cell": "1101",
+    "method": "pairwise_shared",
+    "hamming": 0.23333333333333334,
+    "exact": 0.24,
+    "brier": 0.17288048080037016,
+    "seconds": 0.0006856310001239763
+  },
+  {
+    "seed": 4109,
+    "cell": "1101",
+    "method": "compensatory_shared",
+    "hamming": 0.25333333333333335,
+    "exact": 0.2,
+    "brier": 0.17552255113604004,
+    "seconds": 0.0005638170000565879
+  },
+  {
+    "seed": 4109,
+    "cell": "1101",
+    "method": "pairwise_frozen",
+    "hamming": 0.23,
+    "exact": 0.22,
+    "brier": 0.1607978479923427,
+    "seconds": 0.0006985899999563117
+  },
+  {
+    "seed": 4109,
+    "cell": "1110",
+    "method": "hyperedge_shared",
+    "hamming": 0.27,
+    "exact": 0.16,
+    "brier": 0.19329219155807906,
+    "seconds": 0.0006020350001563202
+  },
+  {
+    "seed": 4109,
+    "cell": "1110",
+    "method": "pairwise_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.14,
+    "brier": 0.19263864735150435,
+    "seconds": 0.0006271529996411118
+  },
+  {
+    "seed": 4109,
+    "cell": "1110",
+    "method": "compensatory_shared",
+    "hamming": 0.25333333333333335,
+    "exact": 0.18,
+    "brier": 0.17885065546154436,
+    "seconds": 0.0005884239999431884
+  },
+  {
+    "seed": 4109,
+    "cell": "1110",
+    "method": "pairwise_frozen",
+    "hamming": 0.24333333333333335,
+    "exact": 0.2,
+    "brier": 0.18190676722531043,
+    "seconds": 0.0006057600003259722
+  },
+  {
+    "seed": 4109,
+    "cell": "1111",
+    "method": "hyperedge_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.22,
+    "brier": 0.18845503922459475,
+    "seconds": 0.0004704869998022332
+  },
+  {
+    "seed": 4109,
+    "cell": "1111",
+    "method": "pairwise_shared",
+    "hamming": 0.25333333333333335,
+    "exact": 0.24,
+    "brier": 0.17871696873852752,
+    "seconds": 0.0005820849996780453
+  },
+  {
+    "seed": 4109,
+    "cell": "1111",
+    "method": "compensatory_shared",
+    "hamming": 0.25666666666666665,
+    "exact": 0.18,
+    "brier": 0.17787529868195212,
+    "seconds": 0.0007222459998956765
+  },
+  {
+    "seed": 4109,
+    "cell": "1111",
+    "method": "pairwise_frozen",
+    "hamming": 0.25666666666666665,
+    "exact": 0.2,
+    "brier": 0.1871205123906969,
+    "seconds": 0.0007389400002466573
+  },
+  {
+    "seed": 4110,
+    "cell": "0000",
+    "method": "hyperedge_shared",
+    "hamming": 0.23,
+    "exact": 0.24,
+    "brier": 0.15843239027916672,
+    "seconds": 0.0005844279999109858
+  },
+  {
+    "seed": 4110,
+    "cell": "0000",
+    "method": "pairwise_shared",
+    "hamming": 0.20333333333333334,
+    "exact": 0.28,
+    "brier": 0.15291181504154372,
+    "seconds": 0.0005457509996631416
+  },
+  {
+    "seed": 4110,
+    "cell": "0000",
+    "method": "compensatory_shared",
+    "hamming": 0.25,
+    "exact": 0.16,
+    "brier": 0.1713733987155122,
+    "seconds": 0.0006286249999902793
+  },
+  {
+    "seed": 4110,
+    "cell": "0000",
+    "method": "pairwise_frozen",
+    "hamming": 0.26666666666666666,
+    "exact": 0.22,
+    "brier": 0.18852573079464843,
+    "seconds": 0.0005688860001100693
+  },
+  {
+    "seed": 4110,
+    "cell": "0001",
+    "method": "hyperedge_shared",
+    "hamming": 0.23333333333333334,
+    "exact": 0.28,
+    "brier": 0.16144228252935822,
+    "seconds": 0.0005149840003468853
+  },
+  {
+    "seed": 4110,
+    "cell": "0001",
+    "method": "pairwise_shared",
+    "hamming": 0.20666666666666667,
+    "exact": 0.32,
+    "brier": 0.15618750341392967,
+    "seconds": 0.0005330409999260155
+  },
+  {
+    "seed": 4110,
+    "cell": "0001",
+    "method": "compensatory_shared",
+    "hamming": 0.25333333333333335,
+    "exact": 0.16,
+    "brier": 0.17374167055376435,
+    "seconds": 0.0006007930001032946
+  },
+  {
+    "seed": 4110,
+    "cell": "0001",
+    "method": "pairwise_frozen",
+    "hamming": 0.27,
+    "exact": 0.24,
+    "brier": 0.1912730170557581,
+    "seconds": 0.00046591999989686883
+  },
+  {
+    "seed": 4110,
+    "cell": "0010",
+    "method": "hyperedge_shared",
+    "hamming": 0.23,
+    "exact": 0.24,
+    "brier": 0.15904717628087298,
+    "seconds": 0.0005969970002297487
+  },
+  {
+    "seed": 4110,
+    "cell": "0010",
+    "method": "pairwise_shared",
+    "hamming": 0.21,
+    "exact": 0.28,
+    "brier": 0.1573295615839195,
+    "seconds": 0.000563196999792126
+  },
+  {
+    "seed": 4110,
+    "cell": "0010",
+    "method": "compensatory_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.16,
+    "brier": 0.17188645519141144,
+    "seconds": 0.00048311599994121934
+  },
+  {
+    "seed": 4110,
+    "cell": "0010",
+    "method": "pairwise_frozen",
+    "hamming": 0.26,
+    "exact": 0.22,
+    "brier": 0.18830065884973118,
+    "seconds": 0.0007606829999531328
+  },
+  {
+    "seed": 4110,
+    "cell": "0011",
+    "method": "hyperedge_shared",
+    "hamming": 0.23666666666666666,
+    "exact": 0.24,
+    "brier": 0.16232248754556863,
+    "seconds": 0.0005916489999435726
+  },
+  {
+    "seed": 4110,
+    "cell": "0011",
+    "method": "pairwise_shared",
+    "hamming": 0.22666666666666666,
+    "exact": 0.28,
+    "brier": 0.16905334074852357,
+    "seconds": 0.0005054700000073353
+  },
+  {
+    "seed": 4110,
+    "cell": "0011",
+    "method": "compensatory_shared",
+    "hamming": 0.25333333333333335,
+    "exact": 0.16,
+    "brier": 0.1755311539713932,
+    "seconds": 0.00044620100015890785
+  },
+  {
+    "seed": 4110,
+    "cell": "0011",
+    "method": "pairwise_frozen",
+    "hamming": 0.25333333333333335,
+    "exact": 0.24,
+    "brier": 0.19111190870973271,
+    "seconds": 0.00047382200000356534
+  },
+  {
+    "seed": 4110,
+    "cell": "0100",
+    "method": "hyperedge_shared",
+    "hamming": 0.23,
+    "exact": 0.24,
+    "brier": 0.16327102160662424,
+    "seconds": 0.00045722699996986194
+  },
+  {
+    "seed": 4110,
+    "cell": "0100",
+    "method": "pairwise_shared",
+    "hamming": 0.20333333333333334,
+    "exact": 0.28,
+    "brier": 0.15491256025428748,
+    "seconds": 0.0004769370002577489
+  },
+  {
+    "seed": 4110,
+    "cell": "0100",
+    "method": "compensatory_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.16,
+    "brier": 0.17124496256299646,
+    "seconds": 0.0006755350000275939
+  },
+  {
+    "seed": 4110,
+    "cell": "0100",
+    "method": "pairwise_frozen",
+    "hamming": 0.26,
+    "exact": 0.24,
+    "brier": 0.19015410694519738,
+    "seconds": 0.0005483139998432307
+  },
+  {
+    "seed": 4110,
+    "cell": "0101",
+    "method": "hyperedge_shared",
+    "hamming": 0.22666666666666666,
+    "exact": 0.28,
+    "brier": 0.1612635068218241,
+    "seconds": 0.0005144130000189762
+  },
+  {
+    "seed": 4110,
+    "cell": "0101",
+    "method": "pairwise_shared",
+    "hamming": 0.19666666666666666,
+    "exact": 0.34,
+    "brier": 0.15216528800632712,
+    "seconds": 0.0008094469999377907
+  },
+  {
+    "seed": 4110,
+    "cell": "0101",
+    "method": "compensatory_shared",
+    "hamming": 0.23666666666666666,
+    "exact": 0.18,
+    "brier": 0.16799356712952204,
+    "seconds": 0.000729296999907092
+  },
+  {
+    "seed": 4110,
+    "cell": "0101",
+    "method": "pairwise_frozen",
+    "hamming": 0.25666666666666665,
+    "exact": 0.26,
+    "brier": 0.18781345201265665,
+    "seconds": 0.0005326099999365397
+  },
+  {
+    "seed": 4110,
+    "cell": "0110",
+    "method": "hyperedge_shared",
+    "hamming": 0.23333333333333334,
+    "exact": 0.24,
+    "brier": 0.16601983402503212,
+    "seconds": 0.0006615339998461423
+  },
+  {
+    "seed": 4110,
+    "cell": "0110",
+    "method": "pairwise_shared",
+    "hamming": 0.21333333333333335,
+    "exact": 0.28,
+    "brier": 0.15979058671776913,
+    "seconds": 0.0006770079999114387
+  },
+  {
+    "seed": 4110,
+    "cell": "0110",
+    "method": "compensatory_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.16,
+    "brier": 0.17124496256299646,
+    "seconds": 0.0006242480003493256
+  },
+  {
+    "seed": 4110,
+    "cell": "0110",
+    "method": "pairwise_frozen",
+    "hamming": 0.2633333333333333,
+    "exact": 0.22,
+    "brier": 0.19239122981943288,
+    "seconds": 0.0005570370003624703
+  },
+  {
+    "seed": 4110,
+    "cell": "0111",
+    "method": "hyperedge_shared",
+    "hamming": 0.22333333333333333,
+    "exact": 0.26,
+    "brier": 0.15734323942169864,
+    "seconds": 0.0006860110001980502
+  },
+  {
+    "seed": 4110,
+    "cell": "0111",
+    "method": "pairwise_shared",
+    "hamming": 0.21333333333333335,
+    "exact": 0.3,
+    "brier": 0.16270797533741568,
+    "seconds": 0.001486895000198274
+  },
+  {
+    "seed": 4110,
+    "cell": "0111",
+    "method": "compensatory_shared",
+    "hamming": 0.23333333333333334,
+    "exact": 0.2,
+    "brier": 0.16788403064839363,
+    "seconds": 0.0006992110002101981
+  },
+  {
+    "seed": 4110,
+    "cell": "0111",
+    "method": "pairwise_frozen",
+    "hamming": 0.23666666666666666,
+    "exact": 0.22,
+    "brier": 0.18042529051860826,
+    "seconds": 0.00047657599998274236
+  },
+  {
+    "seed": 4110,
+    "cell": "1000",
+    "method": "hyperedge_shared",
+    "hamming": 0.22,
+    "exact": 0.26,
+    "brier": 0.15763156608566448,
+    "seconds": 0.0005022549999011972
+  },
+  {
+    "seed": 4110,
+    "cell": "1000",
+    "method": "pairwise_shared",
+    "hamming": 0.19,
+    "exact": 0.3,
+    "brier": 0.14900888227488968,
+    "seconds": 0.0005765669998254452
+  },
+  {
+    "seed": 4110,
+    "cell": "1000",
+    "method": "compensatory_shared",
+    "hamming": 0.23666666666666666,
+    "exact": 0.16,
+    "brier": 0.16421865005217198,
+    "seconds": 0.0006306880000011006
+  },
+  {
+    "seed": 4110,
+    "cell": "1000",
+    "method": "pairwise_frozen",
+    "hamming": 0.2633333333333333,
+    "exact": 0.22,
+    "brier": 0.18753027429217148,
+    "seconds": 0.0005139529998814396
+  },
+  {
+    "seed": 4110,
+    "cell": "1001",
+    "method": "hyperedge_shared",
+    "hamming": 0.22666666666666666,
+    "exact": 0.3,
+    "brier": 0.161384908142392,
+    "seconds": 0.0005942840002717276
+  },
+  {
+    "seed": 4110,
+    "cell": "1001",
+    "method": "pairwise_shared",
+    "hamming": 0.19666666666666666,
+    "exact": 0.34,
+    "brier": 0.1549500667025015,
+    "seconds": 0.0005339530002856918
+  },
+  {
+    "seed": 4110,
+    "cell": "1001",
+    "method": "compensatory_shared",
+    "hamming": 0.24,
+    "exact": 0.18,
+    "brier": 0.16884662682842222,
+    "seconds": 0.0006699569999000232
+  },
+  {
+    "seed": 4110,
+    "cell": "1001",
+    "method": "pairwise_frozen",
+    "hamming": 0.27,
+    "exact": 0.24,
+    "brier": 0.19108323572882857,
+    "seconds": 0.000568074000057095
+  },
+  {
+    "seed": 4110,
+    "cell": "1010",
+    "method": "hyperedge_shared",
+    "hamming": 0.22,
+    "exact": 0.26,
+    "brier": 0.15824635208737073,
+    "seconds": 0.0007119100000636536
+  },
+  {
+    "seed": 4110,
+    "cell": "1010",
+    "method": "pairwise_shared",
+    "hamming": 0.2,
+    "exact": 0.3,
+    "brier": 0.15581760972797057,
+    "seconds": 0.0005263909997665905
+  },
+  {
+    "seed": 4110,
+    "cell": "1010",
+    "method": "compensatory_shared",
+    "hamming": 0.23333333333333334,
+    "exact": 0.16,
+    "brier": 0.16473170652807123,
+    "seconds": 0.00045665700008612475
+  },
+  {
+    "seed": 4110,
+    "cell": "1010",
+    "method": "pairwise_frozen",
+    "hamming": 0.26,
+    "exact": 0.22,
+    "brier": 0.18862946632392688,
+    "seconds": 0.000459841000065353
+  },
+  {
+    "seed": 4110,
+    "cell": "1011",
+    "method": "hyperedge_shared",
+    "hamming": 0.22666666666666666,
+    "exact": 0.26,
+    "brier": 0.1623525318390165,
+    "seconds": 0.0006808130001445534
+  },
+  {
+    "seed": 4110,
+    "cell": "1011",
+    "method": "pairwise_shared",
+    "hamming": 0.21666666666666667,
+    "exact": 0.3,
+    "brier": 0.16672906552438418,
+    "seconds": 0.0005118789999869477
+  },
+  {
+    "seed": 4110,
+    "cell": "1011",
+    "method": "compensatory_shared",
+    "hamming": 0.23666666666666666,
+    "exact": 0.18,
+    "brier": 0.16846572612569558,
+    "seconds": 0.0004460700001800433
+  },
+  {
+    "seed": 4110,
+    "cell": "1011",
+    "method": "pairwise_frozen",
+    "hamming": 0.25666666666666665,
+    "exact": 0.24,
+    "brier": 0.1918119948522937,
+    "seconds": 0.0004714090000561555
+  },
+  {
+    "seed": 4110,
+    "cell": "1100",
+    "method": "hyperedge_shared",
+    "hamming": 0.22666666666666666,
+    "exact": 0.26,
+    "brier": 0.1621859762922835,
+    "seconds": 0.0005031059999964782
+  },
+  {
+    "seed": 4110,
+    "cell": "1100",
+    "method": "pairwise_shared",
+    "hamming": 0.2,
+    "exact": 0.3,
+    "brier": 0.15407559119565187,
+    "seconds": 0.0005805030000374245
+  },
+  {
+    "seed": 4110,
+    "cell": "1100",
+    "method": "compensatory_shared",
+    "hamming": 0.24333333333333335,
+    "exact": 0.16,
+    "brier": 0.16935287949135977,
+    "seconds": 0.0005621450000035111
+  },
+  {
+    "seed": 4110,
+    "cell": "1100",
+    "method": "pairwise_frozen",
+    "hamming": 0.27,
+    "exact": 0.22,
+    "brier": 0.19331050947270303,
+    "seconds": 0.0005272230000628042
+  },
+  {
+    "seed": 4110,
+    "cell": "1101",
+    "method": "hyperedge_shared",
+    "hamming": 0.23666666666666666,
+    "exact": 0.26,
+    "brier": 0.1676370985239053,
+    "seconds": 0.0004611730000760872
+  },
+  {
+    "seed": 4110,
+    "cell": "1101",
+    "method": "pairwise_shared",
+    "hamming": 0.20333333333333334,
+    "exact": 0.34,
+    "brier": 0.15636329521825687,
+    "seconds": 0.0007535429999734333
+  },
+  {
+    "seed": 4110,
+    "cell": "1101",
+    "method": "compensatory_shared",
+    "hamming": 0.24333333333333335,
+    "exact": 0.16,
+    "brier": 0.17110751969518043,
+    "seconds": 0.0005971470000076806
+  },
+  {
+    "seed": 4110,
+    "cell": "1101",
+    "method": "pairwise_frozen",
+    "hamming": 0.2733333333333333,
+    "exact": 0.24,
+    "brier": 0.19569749803866654,
+    "seconds": 0.0005365859997255029
+  },
+  {
+    "seed": 4110,
+    "cell": "1110",
+    "method": "hyperedge_shared",
+    "hamming": 0.23,
+    "exact": 0.26,
+    "brier": 0.1649347887106914,
+    "seconds": 0.000509937000060745
+  },
+  {
+    "seed": 4110,
+    "cell": "1110",
+    "method": "pairwise_shared",
+    "hamming": 0.21,
+    "exact": 0.3,
+    "brier": 0.15895361765913352,
+    "seconds": 0.0004853799996453745
+  },
+  {
+    "seed": 4110,
+    "cell": "1110",
+    "method": "compensatory_shared",
+    "hamming": 0.24333333333333335,
+    "exact": 0.16,
+    "brier": 0.16935287949135977,
+    "seconds": 0.0008099669998955505
+  },
+  {
+    "seed": 4110,
+    "cell": "1110",
+    "method": "pairwise_frozen",
+    "hamming": 0.26666666666666666,
+    "exact": 0.22,
+    "brier": 0.193909211328187,
+    "seconds": 0.0005358559997148404
+  },
+  {
+    "seed": 4110,
+    "cell": "1111",
+    "method": "hyperedge_shared",
+    "hamming": 0.23,
+    "exact": 0.24,
+    "brier": 0.16439303456853735,
+    "seconds": 0.0007036779998088605
+  },
+  {
+    "seed": 4110,
+    "cell": "1111",
+    "method": "pairwise_shared",
+    "hamming": 0.22,
+    "exact": 0.28,
+    "brier": 0.16621280058114102,
+    "seconds": 0.0006035679998603882
+  },
+  {
+    "seed": 4110,
+    "cell": "1111",
+    "method": "compensatory_shared",
+    "hamming": 0.24,
+    "exact": 0.16,
+    "brier": 0.17030340417705564,
+    "seconds": 0.0005254699999568402
+  },
+  {
+    "seed": 4110,
+    "cell": "1111",
+    "method": "pairwise_frozen",
+    "hamming": 0.25,
+    "exact": 0.22,
+    "brier": 0.1884515513893696,
+    "seconds": 0.000487833000079263
+  },
+  {
+    "seed": 4111,
+    "cell": "0000",
+    "method": "hyperedge_shared",
+    "hamming": 0.23,
+    "exact": 0.24,
+    "brier": 0.1735557504773282,
+    "seconds": 0.00048755299985714373
+  },
+  {
+    "seed": 4111,
+    "cell": "0000",
+    "method": "pairwise_shared",
+    "hamming": 0.21,
+    "exact": 0.24,
+    "brier": 0.15375873474977264,
+    "seconds": 0.0006052600001567043
+  },
+  {
+    "seed": 4111,
+    "cell": "0000",
+    "method": "compensatory_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.16,
+    "brier": 0.17628465142219113,
+    "seconds": 0.0004735420002361934
+  },
+  {
+    "seed": 4111,
+    "cell": "0000",
+    "method": "pairwise_frozen",
+    "hamming": 0.18333333333333332,
+    "exact": 0.28,
+    "brier": 0.1460216115947377,
+    "seconds": 0.0005187199999454606
+  },
+  {
+    "seed": 4111,
+    "cell": "0001",
+    "method": "hyperedge_shared",
+    "hamming": 0.24,
+    "exact": 0.24,
+    "brier": 0.1752787012237337,
+    "seconds": 0.0005015840001760807
+  },
+  {
+    "seed": 4111,
+    "cell": "0001",
+    "method": "pairwise_shared",
+    "hamming": 0.23,
+    "exact": 0.22,
+    "brier": 0.1665504798877528,
+    "seconds": 0.0006501870002466603
+  },
+  {
+    "seed": 4111,
+    "cell": "0001",
+    "method": "compensatory_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.12,
+    "brier": 0.1862956512232744,
+    "seconds": 0.0007193609999376349
+  },
+  {
+    "seed": 4111,
+    "cell": "0001",
+    "method": "pairwise_frozen",
+    "hamming": 0.19333333333333333,
+    "exact": 0.28,
+    "brier": 0.15098815750703404,
+    "seconds": 0.0004586590002872981
+  },
+  {
+    "seed": 4111,
+    "cell": "0010",
+    "method": "hyperedge_shared",
+    "hamming": 0.24,
+    "exact": 0.22,
+    "brier": 0.177688186527172,
+    "seconds": 0.0005007230001865537
+  },
+  {
+    "seed": 4111,
+    "cell": "0010",
+    "method": "pairwise_shared",
+    "hamming": 0.21666666666666667,
+    "exact": 0.24,
+    "brier": 0.157561298325311,
+    "seconds": 0.0004558159998850897
+  },
+  {
+    "seed": 4111,
+    "cell": "0010",
+    "method": "compensatory_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.16,
+    "brier": 0.17628465142219113,
+    "seconds": 0.0004721299997072492
+  },
+  {
+    "seed": 4111,
+    "cell": "0010",
+    "method": "pairwise_frozen",
+    "hamming": 0.19,
+    "exact": 0.28,
+    "brier": 0.14976033999383082,
+    "seconds": 0.0005711389999305538
+  },
+  {
+    "seed": 4111,
+    "cell": "0011",
+    "method": "hyperedge_shared",
+    "hamming": 0.24,
+    "exact": 0.2,
+    "brier": 0.17651386839311112,
+    "seconds": 0.0006241989999580255
+  },
+  {
+    "seed": 4111,
+    "cell": "0011",
+    "method": "pairwise_shared",
+    "hamming": 0.23666666666666666,
+    "exact": 0.18,
+    "brier": 0.17140139191932058,
+    "seconds": 0.00046724200001335703
+  },
+  {
+    "seed": 4111,
+    "cell": "0011",
+    "method": "compensatory_shared",
+    "hamming": 0.24,
+    "exact": 0.14,
+    "brier": 0.17097524488240187,
+    "seconds": 0.000552259999949456
+  },
+  {
+    "seed": 4111,
+    "cell": "0011",
+    "method": "pairwise_frozen",
+    "hamming": 0.21333333333333335,
+    "exact": 0.26,
+    "brier": 0.16355541316479735,
+    "seconds": 0.0006221049998202943
+  },
+  {
+    "seed": 4111,
+    "cell": "0100",
+    "method": "hyperedge_shared",
+    "hamming": 0.22666666666666666,
+    "exact": 0.24,
+    "brier": 0.17158259684519558,
+    "seconds": 0.0004934110002068337
+  },
+  {
+    "seed": 4111,
+    "cell": "0100",
+    "method": "pairwise_shared",
+    "hamming": 0.20666666666666667,
+    "exact": 0.28,
+    "brier": 0.15148462493776357,
+    "seconds": 0.00048349700000471785
+  },
+  {
+    "seed": 4111,
+    "cell": "0100",
+    "method": "compensatory_shared",
+    "hamming": 0.24333333333333335,
+    "exact": 0.18,
+    "brier": 0.1758730843634398,
+    "seconds": 0.0005108680002194887
+  },
+  {
+    "seed": 4111,
+    "cell": "0100",
+    "method": "pairwise_frozen",
+    "hamming": 0.18666666666666668,
+    "exact": 0.3,
+    "brier": 0.14908161979562068,
+    "seconds": 0.000524017999850912
+  },
+  {
+    "seed": 4111,
+    "cell": "0101",
+    "method": "hyperedge_shared",
+    "hamming": 0.25333333333333335,
+    "exact": 0.2,
+    "brier": 0.18690684007447375,
+    "seconds": 0.00046239500034062075
+  },
+  {
+    "seed": 4111,
+    "cell": "0101",
+    "method": "pairwise_shared",
+    "hamming": 0.22666666666666666,
+    "exact": 0.24,
+    "brier": 0.16507750455728312,
+    "seconds": 0.00048405699999420904
+  },
+  {
+    "seed": 4111,
+    "cell": "0101",
+    "method": "compensatory_shared",
+    "hamming": 0.26,
+    "exact": 0.16,
+    "brier": 0.18368248140848129,
+    "seconds": 0.00044957499994779937
+  },
+  {
+    "seed": 4111,
+    "cell": "0101",
+    "method": "pairwise_frozen",
+    "hamming": 0.19333333333333333,
+    "exact": 0.28,
+    "brier": 0.15958273778894105,
+    "seconds": 0.0007633979998900031
+  },
+  {
+    "seed": 4111,
+    "cell": "0110",
+    "method": "hyperedge_shared",
+    "hamming": 0.23666666666666666,
+    "exact": 0.22,
+    "brier": 0.1757150328950394,
+    "seconds": 0.0006446990000767983
+  },
+  {
+    "seed": 4111,
+    "cell": "0110",
+    "method": "pairwise_shared",
+    "hamming": 0.21,
+    "exact": 0.28,
+    "brier": 0.15363707512702385,
+    "seconds": 0.0005390110000007553
+  },
+  {
+    "seed": 4111,
+    "cell": "0110",
+    "method": "compensatory_shared",
+    "hamming": 0.24333333333333335,
+    "exact": 0.18,
+    "brier": 0.1758730843634398,
+    "seconds": 0.0005339130002539605
+  },
+  {
+    "seed": 4111,
+    "cell": "0110",
+    "method": "pairwise_frozen",
+    "hamming": 0.19333333333333333,
+    "exact": 0.3,
+    "brier": 0.15282034819471382,
+    "seconds": 0.0004544130001704616
+  },
+  {
+    "seed": 4111,
+    "cell": "0111",
+    "method": "hyperedge_shared",
+    "hamming": 0.23,
+    "exact": 0.2,
+    "brier": 0.17340900160256978,
+    "seconds": 0.0006003630001032434
+  },
+  {
+    "seed": 4111,
+    "cell": "0111",
+    "method": "pairwise_shared",
+    "hamming": 0.21,
+    "exact": 0.2,
+    "brier": 0.1614831490199509,
+    "seconds": 0.00045937999993839185
+  },
+  {
+    "seed": 4111,
+    "cell": "0111",
+    "method": "compensatory_shared",
+    "hamming": 0.22333333333333333,
+    "exact": 0.18,
+    "brier": 0.16281822839730103,
+    "seconds": 0.0005979789998491469
+  },
+  {
+    "seed": 4111,
+    "cell": "0111",
+    "method": "pairwise_frozen",
+    "hamming": 0.21,
+    "exact": 0.26,
+    "brier": 0.16829533219278753,
+    "seconds": 0.0004595109999172564
+  },
+  {
+    "seed": 4111,
+    "cell": "1000",
+    "method": "hyperedge_shared",
+    "hamming": 0.23333333333333334,
+    "exact": 0.22,
+    "brier": 0.1780561912758924,
+    "seconds": 0.00048033200027930434
+  },
+  {
+    "seed": 4111,
+    "cell": "1000",
+    "method": "pairwise_shared",
+    "hamming": 0.21,
+    "exact": 0.24,
+    "brier": 0.15484993007449782,
+    "seconds": 0.0005468009999276546
+  },
+  {
+    "seed": 4111,
+    "cell": "1000",
+    "method": "compensatory_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.16,
+    "brier": 0.17710474356713435,
+    "seconds": 0.00045128800002203207
+  },
+  {
+    "seed": 4111,
+    "cell": "1000",
+    "method": "pairwise_frozen",
+    "hamming": 0.18333333333333332,
+    "exact": 0.3,
+    "brier": 0.14917450313846772,
+    "seconds": 0.0004829159997825627
+  },
+  {
+    "seed": 4111,
+    "cell": "1001",
+    "method": "hyperedge_shared",
+    "hamming": 0.24333333333333335,
+    "exact": 0.22,
+    "brier": 0.17982305750074506,
+    "seconds": 0.0007141439996303234
+  },
+  {
+    "seed": 4111,
+    "cell": "1001",
+    "method": "pairwise_shared",
+    "hamming": 0.23,
+    "exact": 0.22,
+    "brier": 0.16904220777479878,
+    "seconds": 0.0005041280001023551
+  },
+  {
+    "seed": 4111,
+    "cell": "1001",
+    "method": "compensatory_shared",
+    "hamming": 0.26666666666666666,
+    "exact": 0.14,
+    "brier": 0.18814059438975833,
+    "seconds": 0.00044713300030707614
+  },
+  {
+    "seed": 4111,
+    "cell": "1001",
+    "method": "pairwise_frozen",
+    "hamming": 0.19333333333333333,
+    "exact": 0.3,
+    "brier": 0.15494681226018794,
+    "seconds": 0.0004766170000038983
+  },
+  {
+    "seed": 4111,
+    "cell": "1010",
+    "method": "hyperedge_shared",
+    "hamming": 0.24333333333333335,
+    "exact": 0.2,
+    "brier": 0.18218862732573618,
+    "seconds": 0.0004971570001544023
+  },
+  {
+    "seed": 4111,
+    "cell": "1010",
+    "method": "pairwise_shared",
+    "hamming": 0.21666666666666667,
+    "exact": 0.24,
+    "brier": 0.15865249365003617,
+    "seconds": 0.0005724200000258861
+  },
+  {
+    "seed": 4111,
+    "cell": "1010",
+    "method": "compensatory_shared",
+    "hamming": 0.24666666666666667,
+    "exact": 0.16,
+    "brier": 0.17710474356713435,
+    "seconds": 0.00045008600000073784
+  },
+  {
+    "seed": 4111,
+    "cell": "1010",
+    "method": "pairwise_frozen",
+    "hamming": 0.19333333333333333,
+    "exact": 0.28,
+    "brier": 0.15405396107189578,
+    "seconds": 0.0006124609999460517
+  },
+  {
+    "seed": 4111,
+    "cell": "1011",
+    "method": "hyperedge_shared",
+    "hamming": 0.24,
+    "exact": 0.18,
+    "brier": 0.1786677523147208,
+    "seconds": 0.0005112579997330613
+  },
+  {
+    "seed": 4111,
+    "cell": "1011",
+    "method": "pairwise_shared",
+    "hamming": 0.23,
+    "exact": 0.18,
+    "brier": 0.1705296968808085,
+    "seconds": 0.0004546929999378335
+  },
+  {
+    "seed": 4111,
+    "cell": "1011",
+    "method": "compensatory_shared",
+    "hamming": 0.23666666666666666,
+    "exact": 0.16,
+    "brier": 0.1703233601413758,
+    "seconds": 0.0004693050000241783
+  },
+  {
+    "seed": 4111,
+    "cell": "1011",
+    "method": "pairwise_frozen",
+    "hamming": 0.21666666666666667,
+    "exact": 0.26,
+    "brier": 0.1664919794457857,
+    "seconds": 0.0004482730000745505
+  },
+  {
+    "seed": 4111,
+    "cell": "1100",
+    "method": "hyperedge_shared",
+    "hamming": 0.23,
+    "exact": 0.24,
+    "brier": 0.17482714985456074,
+    "seconds": 0.000515844999881665
+  },
+  {
+    "seed": 4111,
+    "cell": "1100",
+    "method": "pairwise_shared",
+    "hamming": 0.20666666666666667,
+    "exact": 0.26,
+    "brier": 0.15310505180051323,
+    "seconds": 0.0006514399997286091
+  },
+  {
+    "seed": 4111,
+    "cell": "1100",
+    "method": "compensatory_shared",
+    "hamming": 0.24,
+    "exact": 0.18,
+    "brier": 0.17614497285877104,
+    "seconds": 0.00067717799993261
+  },
+  {
+    "seed": 4111,
+    "cell": "1100",
+    "method": "pairwise_frozen",
+    "hamming": 0.18333333333333332,
+    "exact": 0.3,
+    "brier": 0.1523707428024035,
+    "seconds": 0.0006353449998641736
+  },
+  {
+    "seed": 4111,
+    "cell": "1101",
+    "method": "hyperedge_shared",
+    "hamming": 0.25,
+    "exact": 0.24,
+    "brier": 0.18639221208425932,
+    "seconds": 0.00047542499987685005
+  },
+  {
+    "seed": 4111,
+    "cell": "1101",
+    "method": "pairwise_shared",
+    "hamming": 0.23,
+    "exact": 0.24,
+    "brier": 0.166783487726708,
+    "seconds": 0.0005513590003829449
+  },
+  {
+    "seed": 4111,
+    "cell": "1101",
+    "method": "compensatory_shared",
+    "hamming": 0.2633333333333333,
+    "exact": 0.16,
+    "brier": 0.18625721014065838,
+    "seconds": 0.0006775179999749525
+  },
+  {
+    "seed": 4111,
+    "cell": "1101",
+    "method": "pairwise_frozen",
+    "hamming": 0.2,
+    "exact": 0.28,
+    "brier": 0.1643452506116779,
+    "seconds": 0.0013491880004039558
+  },
+  {
+    "seed": 4111,
+    "cell": "1110",
+    "method": "hyperedge_shared",
+    "hamming": 0.24,
+    "exact": 0.22,
+    "brier": 0.17895958590440453,
+    "seconds": 0.0007057510001686751
+  },
+  {
+    "seed": 4111,
+    "cell": "1110",
+    "method": "pairwise_shared",
+    "hamming": 0.21,
+    "exact": 0.26,
+    "brier": 0.15525750198977348,
+    "seconds": 0.000510057000155939
+  },
+  {
+    "seed": 4111,
+    "cell": "1110",
+    "method": "compensatory_shared",
+    "hamming": 0.24,
+    "exact": 0.18,
+    "brier": 0.17614497285877104,
+    "seconds": 0.0005134719999659865
+  },
+  {
+    "seed": 4111,
+    "cell": "1110",
+    "method": "pairwise_frozen",
+    "hamming": 0.19333333333333333,
+    "exact": 0.28,
+    "brier": 0.15725020073583157,
+    "seconds": 0.0006156360000204586
+  },
+  {
+    "seed": 4111,
+    "cell": "1111",
+    "method": "hyperedge_shared",
+    "hamming": 0.23666666666666666,
+    "exact": 0.2,
+    "brier": 0.17849887925073876,
+    "seconds": 0.0006036169997969409
+  },
+  {
+    "seed": 4111,
+    "cell": "1111",
+    "method": "pairwise_shared",
+    "hamming": 0.22333333333333333,
+    "exact": 0.2,
+    "brier": 0.16725282773096745,
+    "seconds": 0.0006044079996172513
+  },
+  {
+    "seed": 4111,
+    "cell": "1111",
+    "method": "compensatory_shared",
+    "hamming": 0.23,
+    "exact": 0.18,
+    "brier": 0.16689160791223326,
+    "seconds": 0.0006029760002093099
+  },
+  {
+    "seed": 4111,
+    "cell": "1111",
+    "method": "pairwise_frozen",
+    "hamming": 0.21666666666666667,
+    "exact": 0.24,
+    "brier": 0.17320082467948766,
+    "seconds": 0.0008339140003954526
+  }
+]

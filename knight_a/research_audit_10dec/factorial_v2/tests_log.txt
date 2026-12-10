@@ -1,0 +1,10 @@
+test_budget_and_normalization (test_factorial.Tests.test_budget_and_normalization) ... ok
+test_factorial_effects (test_factorial.Tests.test_factorial_effects) ... ok
+test_response_switch (test_factorial.Tests.test_response_switch) ... ok
+test_root_unchanged (test_factorial.Tests.test_root_unchanged) ... ok
+test_seed_replay (test_factorial.Tests.test_seed_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.016s
+
+OK
