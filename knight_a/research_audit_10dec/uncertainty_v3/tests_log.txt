@@ -1,0 +1,13 @@
+test_dense_equivalence (test_refine.Tests.test_dense_equivalence) ... ok
+test_fit_history (test_refine.Tests.test_fit_history) ... ok
+test_gradient (test_refine.Tests.test_gradient) ... ok
+test_graph_space (test_refine.Tests.test_graph_space) ... ok
+test_replay_isolation (test_refine.Tests.test_replay_isolation) ... ok
+test_risk (test_refine.Tests.test_risk) ... ok
+test_single_family (test_refine.Tests.test_single_family) ... ok
+test_weights (test_refine.Tests.test_weights) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.069s
+
+OK

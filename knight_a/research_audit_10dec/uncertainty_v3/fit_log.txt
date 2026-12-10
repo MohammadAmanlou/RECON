@@ -1,0 +1,12 @@
+Mixture False 500 False
+Mixture True 147 True
+MIRT iter 10 16175.903929820983
+MIRT iter 20 16175.41992612657
+MIRT iter 30 16175.386287958181
+MIRT iter 40 16175.3861252598
+independent True 42 0.0010459920884770824 [{'nodes': 1024, 'seed': 7321, 'mean_log_likelihood': -5.385083340013887, 'prediction_mae_vs_2048': 0.0026563245886941566, 'dev_brier': 0.18166749229636475}, {'nodes': 2048, 'seed': 7321, 'mean_log_likelihood': -5.384836698600713, 'prediction_mae_vs_2048': 0.0, 'dev_brier': 0.18164139003846963}, {'nodes': 4096, 'seed': 7322, 'mean_log_likelihood': -5.38497794906753, 'prediction_mae_vs_2048': 0.0013634740530625547, 'dev_brier': 0.1816186267709495}]
+MIRT iter 10 16005.369146428018
+MIRT iter 20 16005.257085607907
+MIRT iter 30 16005.256746337927
+correlated True 31 0.0026410456445464803 [{'nodes': 1024, 'seed': 7321, 'mean_log_likelihood': -5.329278496754243, 'prediction_mae_vs_2048': 0.0028910101067099003, 'dev_brier': 0.1697278701695825}, {'nodes': 2048, 'seed': 7321, 'mean_log_likelihood': -5.329009699379297, 'prediction_mae_vs_2048': 0.0, 'dev_brier': 0.1696777657947923}, {'nodes': 4096, 'seed': 7322, 'mean_log_likelihood': -5.329044116916369, 'prediction_mae_vs_2048': 0.0023159787743580605, 'dev_brier': 0.16968045507732293}]
+FIT c476785c5cc7af1702c4ebeb9435eb06797d5e784355b1e0b6e7285df99ad68b
