@@ -72,13 +72,13 @@ Positive differences favor Hyperedge IG. Twenty independent worlds per regime, 1
 | runtime | -0.003109 | [-0.003725, -0.002575] | -2.339 |
 | mean_error_over_questions_1_to_8 | -0.024865 | [-0.037125, -0.012875] | -0.885 |
 
-![Paired Hamming effects](paired_hamming.svg)
+![Paired Hamming effects](paired_hamming.png)
 
 ## Exploratory mismatch diagnostic
 
 The original comparison changes prior form and fitted parameters simultaneously. Holding the full tuple fixed changes only the conditional function, but does not force identical marginal priors; hence this is a parameter sensitivity check, not a complete isolation of structural effects. The original mismatch effect is +0.7917 pp [0.1583, 1.3833]; shared pairwise tuple yields -1.6583 pp [-2.2000, -1.1083]; shared hyperedge tuple yields +0.0583 pp [-0.2417, 0.3583]. This undermines an explanation based on conjunctive structure alone. The generator mismatch also combines parent deletion, additive latent dependence, compensatory response likelihood and learner heterogeneity, so their separate contributions are not identified. A follow-up should freeze a factorial design varying these separately, match prior marginal prevalence where possible, fit on development worlds, and evaluate on new seeds.
 
-![Parameter sensitivity](mismatch_ablation.svg)
+![Parameter sensitivity](mismatch_ablation.png)
 
 ## Reproduction
 
@@ -95,4 +95,4 @@ To analyze the original raw data once recovered, run `python paired_from_origina
 
 ## Remaining gates
 
-Original `KNIGHT_A_reproducibility_v1_1.zip` (especially `per_world.json`, `fit_manifest.json`, `histories.jsonl`); original repository validation and browser walkthrough; fair distinct multi-skill comparator; fresh confirmatory diagnostics; rerun the documented scale and extraction pilots (source code available in existing Notion tasks, not the frozen GitHub branch). No human-learning, universal hypergraph superiority, admission or funding claim. At the time of the numerical audit, no repository write or email had been made. This branch publishes the audit only.
+Original `KNIGHT_A_reproducibility_v1_1.zip` (especially `per_world.json`, `fit_manifest.json`, `histories.jsonl`); original repository validation and browser walkthrough; fair distinct multi-skill comparator; fresh confirmatory diagnostics; rerun the documented scale and extraction pilots (source code available in existing Notion tasks, not the frozen GitHub branch). No human-learning, universal hypergraph superiority, admission or funding claim. No repository write or email sent.
