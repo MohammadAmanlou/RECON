@@ -1,0 +1,2 @@
+graph {'iterations': 3, 'converged': True, 'tangent_gradient_per_learner': 3.3848361150982477e-13, 'objective': [16058.031331244743, 16058.026871966716, 16058.026867530913, 16058.026867530893], 'max_weight_change': 0.005561072452022323}
+full {'iterations': 1, 'converged': True, 'tangent_gradient_per_learner': 7.331349024752854e-09, 'objective': [15989.861239162867, 15989.861207919792], 'max_weight_change': 0.0003942701528515391}
