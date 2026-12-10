@@ -1,0 +1,81 @@
+PASS 39 archived hash and fit-lineage checks
+test_deterministic_world (test_replay.ReplayChecks.test_deterministic_world) ... ok
+test_graph_and_bank (test_replay.ReplayChecks.test_graph_and_bank) ... ok
+test_normalization_and_likelihood (test_replay.ReplayChecks.test_normalization_and_likelihood) ... ok
+test_paired_rows (test_replay.ReplayChecks.test_paired_rows) ... ok
+test_primary_contrast (test_replay.ReplayChecks.test_primary_contrast) ... ok
+test_replay_endpoint_checks (test_replay.ReplayChecks.test_replay_endpoint_checks) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.011s
+
+OK
+test_budget_and_no_leakage (test_compare.Checks.test_budget_and_no_leakage) ... ok
+test_likelihood (test_compare.Checks.test_likelihood) ... ok
+test_old_code_equivalence (test_compare.Checks.test_old_code_equivalence) ... ok
+test_seed_separation (test_compare.Checks.test_seed_separation) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.022s
+
+OK
+test_conditional (test_engine.Tests.test_conditional) ... ok
+test_endpoint_likelihood (test_engine.Tests.test_endpoint_likelihood) ... ok
+test_exact_frozen (test_engine.Tests.test_exact_frozen) ... ok
+test_graph_validation (test_engine.Tests.test_graph_validation) ... ok
+test_replay_and_budget (test_engine.Tests.test_replay_and_budget) ... ok
+test_resample_move_trigger (test_engine.Tests.test_resample_move_trigger) ... ok
+test_systematic (test_engine.Tests.test_systematic) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.022s
+
+OK
+test_budget_and_normalization (test_factorial.Tests.test_budget_and_normalization) ... ok
+test_factorial_effects (test_factorial.Tests.test_factorial_effects) ... ok
+test_response_switch (test_factorial.Tests.test_response_switch) ... ok
+test_root_unchanged (test_factorial.Tests.test_root_unchanged) ... ok
+test_seed_replay (test_factorial.Tests.test_seed_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.016s
+
+OK
+test_conservative (test_extract.Tests.test_conservative) ... ok
+test_cycle (test_extract.Tests.test_cycle) ... ok
+test_direction (test_extract.Tests.test_direction) ... ok
+test_engine_integration (test_extract.Tests.test_engine_integration) ... ok
+test_joint (test_extract.Tests.test_joint) ... ok
+test_no_implicit_union (test_extract.Tests.test_no_implicit_union) ... ok
+test_offsets (test_extract.Tests.test_offsets) ... ok
+test_review_gate (test_extract.Tests.test_review_gate) ... ok
+test_unknown (test_extract.Tests.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.003s
+
+OK
+test_counts (test_mirt.Tests.test_counts) ... ok
+test_em (test_mirt.Tests.test_em) ... EM 1 -163.02503533692587
+EM 2 -162.9215566475634
+EM 3 -162.88570810711278
+EM 4 -162.86688171502522
+ok
+test_mapping (test_mirt.Tests.test_mapping) ... ok
+test_policy (test_mirt.Tests.test_policy) ... ok
+test_quadrature (test_mirt.Tests.test_quadrature) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.019s
+
+OK
+test_custom_graph (test_cli.Tests.test_custom_graph) ... ok
+test_hashes (test_cli.Tests.test_hashes) ... ok
+test_manual_no_oracle (test_cli.Tests.test_manual_no_oracle) ... ok
+test_session_and_output (test_cli.Tests.test_session_and_output) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.026s
+
+OK
+PASS all requested Python suites
