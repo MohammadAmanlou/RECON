@@ -1,0 +1,12 @@
+test_conditional (test_engine.Tests.test_conditional) ... ok
+test_endpoint_likelihood (test_engine.Tests.test_endpoint_likelihood) ... ok
+test_exact_frozen (test_engine.Tests.test_exact_frozen) ... ok
+test_graph_validation (test_engine.Tests.test_graph_validation) ... ok
+test_replay_and_budget (test_engine.Tests.test_replay_and_budget) ... ok
+test_resample_move_trigger (test_engine.Tests.test_resample_move_trigger) ... ok
+test_systematic (test_engine.Tests.test_systematic) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.042s
+
+OK

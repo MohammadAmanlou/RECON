@@ -1,0 +1,7 @@
+Completed K= 6
+Completed K= 10
+Completed K= 14
+Completed K= 20
+Completed K= 50
+Completed K= 100
+Rows: 150

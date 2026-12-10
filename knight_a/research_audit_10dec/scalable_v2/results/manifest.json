@@ -1,0 +1,34 @@
+{
+  "sizes": [
+    6,
+    10,
+    14,
+    20,
+    50,
+    100
+  ],
+  "seeds": [
+    3100,
+    3101,
+    3102,
+    3103,
+    3104,
+    3105,
+    3106,
+    3107,
+    3108,
+    3109
+  ],
+  "particles": 512,
+  "threshold": 0.5,
+  "sweeps": 2,
+  "budget": 8,
+  "numpy": "2.3.5",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "hashes": {
+    "engine.py": "4f9d3a2ba1abe7967354d177589c8ccf9c92786b3fafde5a6d2d3ea6b1e24063",
+    "benchmark.py": "dc047ec817a5dabfc495adedb05c769819030cfe167f6bee6a1e4d31b7fb918c",
+    "PROTOCOL.md": "351b5ffd1b74a8c3c41dbb6ffb80b98034d877811b6556642a21521e0afb78ef",
+    "replay_audit.py": "0f1313cc06b733c91cb18efce4bf2f9c50c379293fa468dc53ddbbd400789744"
+  }
+}
