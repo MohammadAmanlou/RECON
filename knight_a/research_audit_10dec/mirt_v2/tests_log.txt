@@ -1,0 +1,14 @@
+test_counts (test_mirt.Tests.test_counts) ... ok
+test_em (test_mirt.Tests.test_em) ... EM 1 -163.02503533692587
+EM 2 -162.9215566475634
+EM 3 -162.88570810711278
+EM 4 -162.86688171502522
+ok
+test_mapping (test_mirt.Tests.test_mapping) ... ok
+test_policy (test_mirt.Tests.test_policy) ... ok
+test_quadrature (test_mirt.Tests.test_quadrature) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.026s
+
+OK
