@@ -1,0 +1,24 @@
+Q1: Which theorem in linear algebra utilizes determinants to solve systems of linear equations with a unique solution? | P(correct)=0.472; expected_marginal_Hamming_risk_reduction=0.07609
+  Simulated response observed
+  Mastery: [0.599, 0.642, 0.502, 0.688, 0.512, 0.655]
+Q2: In the field of linear algebra, which mathematical concept is defined as non-zero vectors that result in a scalar multiple of themselves when a linear transformation is applied? | P(correct)=0.558; expected_marginal_Hamming_risk_reduction=0.04913
+  Simulated response observed
+  Mastery: [0.549, 0.565, 0.407, 0.616, 0.26, 0.592]
+Q3: Which key concept in linear algebra involves the arrangement of numbers in rows and columns? | P(correct)=0.562; expected_marginal_Hamming_risk_reduction=0.02372
+  Simulated response observed
+  Mastery: [0.582, 0.742, 0.455, 0.692, 0.299, 0.647]
+Q4: What mathematical concept is defined as a function between two vector spaces that preserves vector addition and scalar multiplication, and is a key topic within linear algebra? | P(correct)=0.514; expected_marginal_Hamming_risk_reduction=0.01782
+  Simulated response observed
+  Mastery: [0.608, 0.776, 0.604, 0.73, 0.349, 0.68]
+Q5: What mathematical concept is represented by matrices and is essential for understanding transformations in vector spaces? | P(correct)=0.630; expected_marginal_Hamming_risk_reduction=0.00874
+  Simulated response observed
+  Mastery: [0.568, 0.681, 0.429, 0.665, 0.278, 0.627]
+Q6: What is the significance of the properties of matrices in relation to solving systems of linear equations? | P(correct)=0.592; expected_marginal_Hamming_risk_reduction=0.00716
+  Simulated response observed
+  Mastery: [0.587, 0.738, 0.453, 0.707, 0.301, 0.75]
+Q7: Which mathematical concept is essential for understanding the properties of linear transformations and is a key topic within the study of linear algebra? | P(correct)=0.404; expected_marginal_Hamming_risk_reduction=0.00000
+  Simulated response observed
+  Mastery: [0.61, 0.765, 0.498, 0.741, 0.452, 0.77]
+Q8: In the context of mathematics and algebra, particularly concerning linear algebra, what role do determinants play in relation to matrix properties and linear transformations? | P(correct)=0.645; expected_marginal_Hamming_risk_reduction=0.00451
+  Simulated response observed
+  Mastery: [0.629, 0.795, 0.521, 0.849, 0.476, 0.794]

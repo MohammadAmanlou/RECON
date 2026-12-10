@@ -1,0 +1,175 @@
+{
+  "model": "mirt_correlated_risk",
+  "mode": "illustrative synthetic session",
+  "initial": {
+    "mastery": [
+      0.5358793163111076,
+      0.5149732130259653,
+      0.40986434977237307,
+      0.5024288477087845,
+      0.41541723015562915,
+      0.4523284852233544
+    ]
+  },
+  "history": [
+    {
+      "item": 10,
+      "family": "cramer",
+      "predicted": 0.471532377619031,
+      "score": 0.07609180386995984,
+      "criterion": "expected_marginal_Hamming_risk_reduction",
+      "correct": true,
+      "mastery": [
+        0.5986555173785469,
+        0.6422175427491147,
+        0.5019151860868155,
+        0.6877337615519827,
+        0.5118685549946317,
+        0.6547196294964123
+      ],
+      "id": "87332632-bd80-4f72-b9e1-b54b036d77a9"
+    },
+    {
+      "item": 9,
+      "family": "eigenvector",
+      "predicted": 0.5578081690577963,
+      "score": 0.04912615742539106,
+      "criterion": "expected_marginal_Hamming_risk_reduction",
+      "correct": false,
+      "mastery": [
+        0.5486528774195707,
+        0.5648401992220177,
+        0.4066652179024549,
+        0.6160980057706634,
+        0.26004397488804515,
+        0.592068490044894
+      ],
+      "id": "796dac23-c09a-4b75-956c-11f5368b5cb4"
+    },
+    {
+      "item": 4,
+      "family": "matrix_definition",
+      "predicted": 0.561807879607628,
+      "score": 0.023724498599690724,
+      "criterion": "expected_marginal_Hamming_risk_reduction",
+      "correct": true,
+      "mastery": [
+        0.5818343600267741,
+        0.742100013114951,
+        0.45473685388991764,
+        0.6924480230120168,
+        0.29854615553524005,
+        0.6471962317276124
+      ],
+      "id": "31f6a676-cd94-4657-8d4e-031b58ea799d"
+    },
+    {
+      "item": 1,
+      "family": "linear_map_axioms",
+      "predicted": 0.5139347879478349,
+      "score": 0.017819253365036702,
+      "criterion": "expected_marginal_Hamming_risk_reduction",
+      "correct": true,
+      "mastery": [
+        0.6081200011354716,
+        0.7755810219412036,
+        0.604016621074766,
+        0.7302331030688897,
+        0.3486019402947986,
+        0.6803114309943235
+      ],
+      "id": "15a990d5-dc9b-434e-b263-a9e131663462"
+    },
+    {
+      "item": 6,
+      "family": "matrix_representation",
+      "predicted": 0.6301230036300399,
+      "score": 0.008737195341080084,
+      "criterion": "expected_marginal_Hamming_risk_reduction",
+      "correct": false,
+      "mastery": [
+        0.567999498551003,
+        0.6810764377319801,
+        0.4291343168661867,
+        0.6645649406223331,
+        0.2775434502955286,
+        0.6265914047873641
+      ],
+      "id": "4e75afbb-c29c-4667-a3d7-6f2eb958f957"
+    },
+    {
+      "item": 16,
+      "family": "matrix_systems",
+      "predicted": 0.5923483806352651,
+      "score": 0.007155528949895906,
+      "criterion": "expected_marginal_Hamming_risk_reduction",
+      "correct": true,
+      "mastery": [
+        0.5871727207572872,
+        0.7379006720140892,
+        0.4529536402794462,
+        0.7072670771791508,
+        0.3011874347361691,
+        0.7499508675591672
+      ],
+      "id": "b29d28e7-cdeb-49a2-a852-23144d57ca03"
+    },
+    {
+      "item": 0,
+      "family": "eigenvalue",
+      "predicted": 0.40410438868071374,
+      "score": 0.0,
+      "criterion": "expected_marginal_Hamming_risk_reduction",
+      "correct": true,
+      "mastery": [
+        0.6102429572365226,
+        0.7647486685878255,
+        0.497623370117296,
+        0.7406477767047543,
+        0.4519265380236928,
+        0.7703115414996078
+      ],
+      "id": "13626cee-ed9b-4605-a5d8-c8ade2489bee"
+    },
+    {
+      "item": 15,
+      "family": "det_invertibility",
+      "predicted": 0.6454961798740859,
+      "score": 0.00450617936494091,
+      "criterion": "expected_marginal_Hamming_risk_reduction",
+      "correct": true,
+      "mastery": [
+        0.6290300352838052,
+        0.7954756920862607,
+        0.5209428630506523,
+        0.8490096327487285,
+        0.4763865871649851,
+        0.7944224410759
+      ],
+      "id": "ae460c30-37ce-4658-80b3-86248a907ccf"
+    }
+  ],
+  "final": {
+    "mastery": [
+      0.6290300352838052,
+      0.7954756920862607,
+      0.5209428630506523,
+      0.8490096327487285,
+      0.4763865871649851,
+      0.7944224410759
+    ]
+  },
+  "simulation": {
+    "regime": "mismatch",
+    "seed": 17,
+    "truth": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "hamming": 0.3333333333333333
+  }
+}
