@@ -1,0 +1,11 @@
+test_deterministic_world (test_replay.ReplayChecks.test_deterministic_world) ... ok
+test_graph_and_bank (test_replay.ReplayChecks.test_graph_and_bank) ... ok
+test_normalization_and_likelihood (test_replay.ReplayChecks.test_normalization_and_likelihood) ... ok
+test_paired_rows (test_replay.ReplayChecks.test_paired_rows) ... ok
+test_primary_contrast (test_replay.ReplayChecks.test_primary_contrast) ... ok
+test_replay_endpoint_checks (test_replay.ReplayChecks.test_replay_endpoint_checks) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.017s
+
+OK
