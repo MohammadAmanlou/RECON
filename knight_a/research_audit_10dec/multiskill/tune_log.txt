@@ -1,0 +1,1 @@
+FROZEN FIT bffc05b129301024e1d7fc8fc2a029cd30557af2052abd6ac4f39f77e2cf199a {'pairwise_dina': [0.6, -1.5, 2.5, 0.12, 0.25], 'hyperedge_dina': [0.45, -0.8, 1.5, 0.22, 0.25], 'pairwise_compensatory': [0.45, -1.5, 2.5, 0.22, 0.25]}
