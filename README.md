@@ -19,6 +19,18 @@ The browser opens the local workbench at `http://127.0.0.1:8765/`. No external A
 
 [**Workbench guide and meeting walkthrough**](knight_a/research_audit_10dec/workbench/README.md) · [Verification instructions](knight_a/research_audit_10dec/workbench/README.md#verify-the-actual-checkout) · [Offline fallback HTML](knight_a/research_audit_10dec/demo_v2/demo.html)
 
+## Workbench preview
+
+The screenshots below are from an actual Ubuntu CI browser run at `1104b573`, using the real Python engines and archived results (resized for documentation). The subsequent portability fix did not change the UI.
+
+![Research Workbench assessment, real synthetic session](docs/workbench/assessment.png)
+
+[View the archived research-evidence screen](docs/workbench/evidence.png).
+
+## Release acceptance
+
+**Passed on both Windows and Ubuntu, Python 3.10**, at code commit [807a4ef](https://github.com/MohammadAmanlou/RECON/commit/807a4ef57c13b60584f97c980ac08a6af529bc93): 66 Python tests, 85 hash/fit-lineage checks, all 14 live modes on the same simulated learner, 64 V3 direct-API parity steps, manual no-oracle/replay checks, K=6/100 numerical benchmark, review gate, actual Chromium localhost browser flows, three JSON exports and mobile layout. No browser page errors or external requests. [CI run and screenshots](https://github.com/MohammadAmanlou/RECON/actions/runs/48649706166). Initial Windows verification failed on path-key portability; corrected by normalizing keys without weakening byte-level SHA-256 checks and adding Git attributes for exact frozen bytes. The local fixture test is supplementary, not the basis for release acceptance. Applicant's personal computer still needs its own quick launch check.
+
 ## What's inside
 
 | Module | What is implemented / evaluated |
