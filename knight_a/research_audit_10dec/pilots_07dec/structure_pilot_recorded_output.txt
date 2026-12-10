@@ -1,0 +1,7 @@
+1 [('E', (0, 11)), ('M', (17, 23)), ('P', (34, 59))]  using  ('P', 'E')
+2 [('P', (0, 25)), ('D', (46, 57))]  means computing  ('D', 'P')
+topological order ['D', 'P', 'E']
+mention adjacency [('E', 'M'), ('M', 'P'), ('P', 'D')] evidence [('D', 'P'), ('P', 'E')]
+existing S5-tagged IDs [('13626cee-ed9b-4605-a5d8-c8ade2489bee', 'eigenvalue'), ('796dac23-c09a-4b75-956c-11f5368b5cb4', 'eigenvector'), ('a77a6a89-673c-4eae-a95e-7da494e088fa', 'eigenvector'), ('ddc448d2-a566-48f6-85e6-718c5bf0005f', 'eigenvalue')]
+independent P(correct) 0.5335 S4,S5 following correct [0.45    0.74227]
+extracted path P(correct) 0.52047 S4,S5 following correct [0.61436 0.72588]
